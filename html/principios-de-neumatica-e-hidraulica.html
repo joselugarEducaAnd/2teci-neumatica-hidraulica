@@ -119,7 +119,7 @@
 <p>A continuación, vamos a estudiar las propiedades más importantes que necesitaremos conocer de los fluidos:</p>
 <div class="exe-fx exe-tabs">
 <h2>Densidad (ρ)</h2>
-<p>Suponiendo el fluido homogéneo, la densidad se define como:</p>
+<p>Suponiendo el fluido homogéneo, la densidad se define como:</p>
 <div class="marco-formula"><p class="formula-bloque">\[\rho =\frac{m}{V}\]</p></div>
 <p>Donde:</p>
 <ul>
@@ -178,16 +178,16 @@
 <p><img src="../content/resources/p-relativa.jpeg" alt="" width="400" height="309" style="display: block; margin-left: auto; margin-right: auto;"></p>
 <p>Se cumplirá, por tanto:</p>
 <div class="marco-formula"><p class="formula-bloque">\[p_{man}=p_{abs}-p_{atm}=\frac{F}{S}-1 \ atm\]</p></div>
-<h3>Presión de vapor</h3>
-<p>Es la presión que ejercen las moléculas de un líquido al vaporizarse sobre la superficie del líquido. Esta presión depende de la temperatura. Si la presión de vapor se iguala a la del ambiente, el fluido hierve (cambia de fase).</p>
-<h3>Cavitación</h3>
-<p>Fenómeno que produce que en un fluido se forme una bolsa de vapor (de ese fluido) que vuelve a condensarse. Este fenómeno erosiona las partes metálicas que tiene a su alrededor, al someterlas a grandes gradientes de presión, por lo que es indeseable. Se produce cuando la presión en algún punto del fluido es inferior a la presión de vapor, algo que hay que evitar al diseñar la instalación.</p>
+<h3>Presión de vapor</h3>
+<p>Es la presión que ejercen las moléculas de un líquido al vaporizarse sobre la superficie del líquido. Esta presión depende de la temperatura. Si la presión de vapor se iguala a la del ambiente, el fluido hierve (cambia de fase).</p>
+<h3>Cavitación</h3>
+<p>Fenómeno que produce que en un fluido se forme una bolsa de vapor (de ese fluido) que vuelve a condensarse. Este fenómeno erosiona las partes metálicas que tiene a su alrededor, al someterlas a grandes gradientes de presión, por lo que es indeseable. Se produce cuando la presión en algún punto del fluido es inferior a la presión de vapor, algo que hay que evitar al diseñar la instalación.</p>
 <h2>Viscosidad</h2>
-<p>Es debida al roce entre las moléculas de un fluido. Por lo tanto, representa una medida de la <strong>resistencia del fluido a su movimiento.</strong> En todos los líquidos, <strong>la viscosidad disminuye con el aumento de la temperatura</strong>.</p>
+<p>Es debida al roce entre las moléculas de un fluido. Por lo tanto, representa una medida de la <strong>resistencia del fluido a su movimiento.</strong> En todos los líquidos, <strong>la viscosidad disminuye con el aumento de la temperatura</strong>.</p>
 <p>La viscosidad de un fluido se suele medir mediante alguna de estas dos magnitudes:</p>
 <ul>
 <li><strong>Viscosidad dinámica (μ):</strong> se mide en <strong>p</strong><span style="font-size: 1.05em;"><strong>ascales-segundo (Pa·s)</strong> </span><span style="font-size: 1.05em;">en el Sistema Internacional. Sin embargo, por tradición, es muy habitual tener la viscosidad expresada en una unidad propia del sistema cegesimal, llamada <strong>poise (P)</strong>. La equivalencia con el Sistema Internacional es la siguiente:&nbsp;</span><strong style="text-align: center; font-size: 1.05em;">1 P = 0,1 Pa·s</strong></li>
-<li><strong style="text-align: center; font-size: 1.05em;">Viscosidad cinemática (ν): </strong>no es más que la viscosidad dinámica dividida entre la densidad del fluido: <strong>\(\nu =\frac{\mu}{\rho }\)</strong>. En el Sistema Internacional se mide en <strong>metros cuadrados por segundo (m<sup>2</sup>/s)</strong>, aunque también es habitual expresarla en una unidad del sistema cegesimal llamada <strong>stokes (St)</strong>. La equivalencia es: <strong>1 St = 0,0001 m<sup>2</sup>/s</strong></li>
+<li><strong style="text-align: center; font-size: 1.05em;">Viscosidad cinemática (ν): </strong>no es más que la viscosidad dinámica dividida entre la densidad del fluido: <strong>\(\nu =\frac{\mu}{\rho }\)</strong>. En el Sistema Internacional se mide en <strong>metros cuadrados por segundo (m<sup>2</sup>/s)</strong>, aunque también es habitual expresarla en una unidad del sistema cegesimal llamada <strong>stokes (St)</strong>. La equivalencia es: <strong>1 St = 1 cm<sup>2</sup>/s = 0,0001 m<sup>2</sup>/s</strong></li>
 </ul>
 <h3>Número de Reynolds (Re)</h3>
 <p>El <strong>número de Reynolds (Re)</strong> es un valor adimensional que relaciona las <strong>fuerzas de inercia</strong> que tienden a mover un fluido con las <strong>fuerzas resistentes o viscosas</strong>, que tienden a detenerlo:</p>
@@ -204,20 +204,38 @@
 </ul>
 <p>También se podría expresar el Reynolds directamente en función de la viscosidad cinemática:</p>
 <div class="marco-formula"><p class="formula-bloque">\[Re =\frac{ v\cdot D}{\nu }\]</p></div>
-<p>Cuando las <strong>fuerzas de inercia predominan (reynolds alto)</strong> en el movimiento del fluido, las diferentes capas del mismo pierden adherencia entre sí y aparecen turbulencias. El fluido tiene un movimiento no estacionario y desordenado. Se dice que el fluido está en <strong>régimen turbulento.</strong></p>
-<p>Por contra, cuando las <strong>fuerzas viscosas son dominantes (reynolds bajo)</strong>, las diferentes capas del fluido permanecen adheridas entre sí y se mueven de una forma suave, ordenada y continua denominada <strong>régimen laminar</strong>.&nbsp;</p>
+<p>Cuando las <strong>fuerzas de inercia predominan (Reynolds alto)</strong> en el movimiento del fluido, las diferentes capas del mismo pierden adherencia entre sí y aparecen turbulencias. El fluido tiene un movimiento no estacionario y desordenado. Se dice que el fluido está en <strong>régimen turbulento.</strong></p>
+<p>Por contra, cuando las <strong>fuerzas viscosas son dominantes (Reynolds bajo)</strong>, las diferentes capas del fluido permanecen adheridas entre sí y se mueven de una forma suave, ordenada y continua denominada <strong>régimen laminar</strong>.&nbsp;</p>
 <p>Se ha establecido empíricamente que, para un flujo interno en tubería circular:</p>
 <ul>
 <li><strong>Si Re < 2300&nbsp;⇒ régimen laminar.</strong></li>
 <li><strong>Si Re > 4000 ⇒ régimen turbulento.</strong></li>
 <li><strong>Si está entre esos dos valores, está en régimen de transición.</strong></li>
 </ul>
+<div class="bloque bloque-resuelto"><p class="marco-titulo">Ejemplo resuelto. Régimen de un aceite hidráulico</p>
+<p>Por la tubería de una prensa circula aceite a 2,4 m/s. La tubería tiene 16 mm de diámetro interior y el aceite, a la temperatura de trabajo, tiene una densidad de 870 kg/m<sup>3</sup> y una viscosidad cinemática de 0,46 St.</p>
+<p><strong>a)</strong> ¿En qué régimen circula el aceite?</p>
+<p><strong>b)</strong> ¿Hasta qué velocidad podría circular por esa tubería sin dejar de ser laminar?</p>
+<p><strong><em>Solución</em></strong></p>
+<p><strong>Datos en unidades del SI.</strong> La viscosidad cinemática viene en stokes, y 1 St = 1 cm<sup>2</sup>/s = 10<sup>−4</sup> m<sup>2</sup>/s:</p>
+<p class="formula-bloque">\[\nu=\text{0,46}\ \text{St}=\text{0,46}\cdot 10^{-4}\ \text{m}^{2}/\text{s}\]</p>
+<p class="formula-bloque">\[D=16\ \text{mm}=\text{0,016}\ \text{m}\]</p>
+<p><strong>a)</strong> Como el dato es la viscosidad cinemática, usamos la forma del número de Reynolds con ν:</p>
+<p class="formula-bloque">\[Re=\frac{v·D}{\nu}\]</p>
+<p class="formula-bloque">\[Re=\frac{\text{2,4}\ \text{m/s}·\text{0,016}\ \text{m}}{\text{0,46}\cdot 10^{-4}\ \text{m}^{2}/\text{s}}=\text{834,8}\]</p>
+<p>El número de Reynolds no tiene unidades: todas se simplifican. Como 834,8 es menor que 2 300, el régimen es <strong>laminar</strong>.</p>
+<p>Si en lugar de ν te dieran la viscosidad dinámica, se usa la otra forma y sale lo mismo. Aquí sería \(\mu=\nu·\rho=\text{0,46}\cdot 10^{-4}·870=\text{0,0400}\ \text{Pa·s}\), y \(Re=\rho·v·D/\mu\) vuelve a dar 834,8.</p>
+<p><strong>b)</strong> El régimen deja de ser laminar cuando Re llega a 2 300. Despejamos la velocidad:</p>
+<p class="formula-bloque">\[v_{max}=\frac{Re·\nu}{D}\]</p>
+<p class="formula-bloque">\[v_{max}=\frac{2\,300·\text{0,46}\cdot 10^{-4}\ \text{m}^{2}/\text{s}}{\text{0,016}\ \text{m}}=\text{6,61}\ \text{m/s}\]</p>
+<p><strong>Resultado:</strong> a) Re = 834,8: régimen laminar; b) hasta unos 6,61 m/s.</p>
+</div>
 <p>En este vídeo puedes ampliar información sobre el régimen laminar y, sobre todo, el <strong>régimen turbulento</strong>:</p>
 <p style="text-align: center;"><iframe width="560" height="314" src="https://www.youtube.com/embed/3bkh3HkKL8w" allowfullscreen="allowfullscreen" referrerpolicy="strict-origin-when-cross-origin"></iframe></p>
 <p style="text-align: left;">Os dejo otro vídeo centrado esta vez en el <strong>flujo laminar</strong>:</p>
 <p style="text-align: center;"><iframe width="560" height="314" src="https://www.youtube.com/embed/y7Hyc3MRKno" allowfullscreen="allowfullscreen" referrerpolicy="strict-origin-when-cross-origin"></iframe></p>
-<h2 style="text-align: left;">Caudal</h2>
-<p>El caudal r<span style="font-size: 1.05em;">epresenta el volumen de un fluido </span><span style="font-size: 1.05em;">V </span><span style="font-size: 1.05em;">que pasa por una sección </span><span style="font-size: 1.05em;">S</span><span style="font-size: 1.05em;">, transversal a la&nbsp;</span><span style="font-size: 1.05em;">corriente, en una unidad de tiempo </span><span style="font-size: 1.05em;">t:</span></p>
+<h2>Caudal</h2>
+<p>El caudal r<span style="font-size: 1.05em;">epresenta el volumen de un fluido </span><span style="font-size: 1.05em;">V </span><span style="font-size: 1.05em;">que pasa por una sección </span><span style="font-size: 1.05em;">S</span><span style="font-size: 1.05em;">, transversal a la&nbsp;</span><span style="font-size: 1.05em;">corriente, en una unidad de tiempo </span><span style="font-size: 1.05em;">t:</span></p>
 <div class="marco-formula"><p class="formula-bloque">\[Q=\frac{V}{t}\]</p></div>
 <p>Donde:</p>
 <ul>
@@ -236,6 +254,23 @@
 <div class="marco-formula"><p class="formula-bloque">\[P=p·Q\]</p></div>
 <p>En el caso de querer mover el fluido con una bomba o compresor que tenga un rendimiento&nbsp;η, la potencia absorbida por la máquina será:</p>
 <div class="marco-formula"><p class="formula-bloque">\[P_{abs}=\frac{p·Q}{\eta}\]</p></div>
+<div class="bloque bloque-resuelto"><p class="marco-titulo">Ejemplo resuelto. Caudal y potencia de una bomba</p>
+<p>La bomba de un circuito oleohidráulico impulsa aceite por una tubería de 2 cm de diámetro, a una velocidad de 2,5 m/s y con una presión de trabajo de 6 MPa. Su rendimiento es del 70 %. Calcula el caudal en dm<sup>3</sup>/min y la potencia que absorbe la bomba.</p>
+<p><strong><em>Solución</em></strong></p>
+<p><strong>Datos:</strong> D = 0,02 m; v = 2,5 m/s; p = 6 MPa = 6·10<sup>6</sup> Pa; η = 0,70.</p>
+<p><strong>Caudal.</strong> Primero, la sección de la tubería:</p>
+<p class="formula-bloque">\[S=\frac{\pi·\text{0,02}^{2}\ \text{m}^{2}}{4}=\text{3,142}\cdot 10^{-4}\ \text{m}^{2}\]</p>
+<p class="formula-bloque">\[Q=S·v=\text{3,142}\cdot 10^{-4}\ \text{m}^{2}·\text{2,5}\ \text{m/s}\]</p>
+<p class="formula-bloque">\[Q=\text{7,854}\cdot 10^{-4}\ \text{m}^{3}/\text{s}\]</p>
+<p>Para pasarlo a dm<sup>3</sup>/min, como 1 m<sup>3</sup> = 1 000 dm<sup>3</sup> y 1 min = 60 s:</p>
+<p class="formula-bloque">\[Q=\text{7,854}\cdot 10^{-4}·1\,000·60=\text{47,12}\ \text{dm}^{3}/\text{min}\]</p>
+<p><strong>Potencia.</strong> La potencia que recibe el aceite es la útil, p·Q. La bomba absorbe más, porque una parte se pierde; el rendimiento η es la fracción de la potencia absorbida que llega al aceite. (Aquí P<sub>abs</sub> es la potencia absorbida, no la presión absoluta p<sub>abs</sub>.)</p>
+<p class="formula-bloque">\[P_{util}=p·Q=6\cdot 10^{6}\ \text{Pa}·\text{7,854}\cdot 10^{-4}\ \text{m}^{3}/\text{s}\]</p>
+<p class="formula-bloque">\[P_{util}=\text{4 712,4}\ \text{W}\]</p>
+<p class="formula-bloque">\[P_{abs}=\frac{P_{util}}{\eta}=\frac{\text{4 712,4}\ \text{W}}{\text{0,70}}=\text{6 732,0}\ \text{W}\]</p>
+<p>(Las unidades cuadran: 1 Pa · 1 m<sup>3</sup>/s = 1 N·m/s = 1 W.)</p>
+<p><strong>Resultado:</strong> Q = 47,12 dm<sup>3</sup>/min; la bomba absorbe 6 732 W, unos 6,73 kW, de los que 4,71 kW llegan al aceite.</p>
+</div>
 </div>
 </div>
 </div>
@@ -256,7 +291,7 @@
 <li>La <strong>temperatura</strong> tiene que estar en <strong>kelvin</strong>: \(T\ (\text{K})=t\ (\text{°C})+\text{273,15}\), donde \(t\) es la temperatura en grados Celsius.</li>
 </ul>
 <p>¿Por qué no vale la lectura del manómetro? Piensa en una rueda desinflada: su manómetro marca 0 bar, pero dentro sigue habiendo aire que empuja con la presión atmosférica. Si metieras ese 0 como presión en una ley de los gases, al comprimir ese aire la ley te daría un volumen cero, lo cual es absurdo. Con los grados Celsius pasa lo mismo: el aire a 0 °C no tiene «temperatura cero», y con temperaturas bajo cero las fórmulas pueden dar volúmenes negativos.</p>
-<p>Salvo que el enunciado diga otra cosa, en los problemas tomaremos \(p_{atm}=1\ \text{bar}=10^{5}\ \text{Pa}\).</p>
+<p>Salvo que el enunciado diga otra cosa, en los problemas de gases y de cilindros tomaremos \(p_{atm}=1\ \text{bar}=10^{5}\ \text{Pa}\).</p>
 </div>
 <div class="exe-fx exe-tabs">
 <h2>Ley de Boyle-Mariotte</h2>
@@ -340,6 +375,21 @@
 <p>También vimos antes que el caudal puede ponerse en función de la velocidad del fluido y la sección de paso: \(Q = v·S\).</p>
 <p>Por lo tanto, podemos concluir que:</p>
 <div class="marco-formula"><p class="formula-bloque">\[v_{1}·S_{1}=v_{2}·S_{2}\]</p></div>
+<div class="bloque bloque-resuelto"><p class="marco-titulo">Ejemplo resuelto. Caudal y velocidad en un estrechamiento</p>
+<p>Por una tubería horizontal de 9 cm de diámetro circula agua a 1,6 m/s. Más adelante, la tubería se estrecha hasta 6 cm de diámetro. Calcula el caudal, en l/s y en l/min, y la velocidad del agua en el estrechamiento.</p>
+<p><strong><em>Solución</em></strong></p>
+<p><strong>Secciones</strong>, con \(S=\pi·D^{2}/4\) y los diámetros en metros:</p>
+<p class="formula-bloque">\[S_{1}=\frac{\pi·\text{0,09}^{2}\ \text{m}^{2}}{4}=\text{6,362}\cdot 10^{-3}\ \text{m}^{2}\]</p>
+<p class="formula-bloque">\[S_{2}=\frac{\pi·\text{0,06}^{2}\ \text{m}^{2}}{4}=\text{2,827}\cdot 10^{-3}\ \text{m}^{2}\]</p>
+<p><strong>Caudal</strong>, con los datos del tramo ancho:</p>
+<p class="formula-bloque">\[Q=S_{1}·v_{1}=\text{6,362}\cdot 10^{-3}\ \text{m}^{2}·\text{1,6}\ \text{m/s}\]</p>
+<p class="formula-bloque">\[Q=\text{1,0179}\cdot 10^{-2}\ \text{m}^{3}/\text{s}\]</p>
+<p>Como 1 m<sup>3</sup> = 1 000 l, son 10,18 l/s, y multiplicando por 60, 610,7 l/min.</p>
+<p><strong>Velocidad en el estrechamiento.</strong> Por la ley de continuidad, el mismo caudal pasa por la sección estrecha:</p>
+<p class="formula-bloque">\[v_{2}=\frac{Q}{S_{2}}=\frac{\text{1,0179}\cdot 10^{-2}\ \text{m}^{3}/\text{s}}{\text{2,827}\cdot 10^{-3}\ \text{m}^{2}}=\text{3,6}\ \text{m/s}\]</p>
+<p>Con tuberías circulares hay un atajo: como las secciones van con el diámetro al cuadrado, \(v_{2}=v_{1}·(D_{1}/D_{2})^{2}=\text{1,6}·(9/6)^{2}=\text{1,6}·\text{2,25}=\text{3,6}\ \text{m/s}\).</p>
+<p><strong>Resultado:</strong> Q = 10,18 l/s = 610,7 l/min; en el estrechamiento el agua va a 3,6 m/s, más deprisa porque la sección es menor.</p>
+</div>
 <h2>Principio de Pascal</h2>
 <p>La <strong>presión</strong> aplicada a un <strong>fluido confinado</strong> se transmite íntegramente y por igual en todas las direcciones.</p>
 <p>Este principio se utiliza en la llamada <strong>prensa hidráulica</strong>, que es un dispositivo con dos cilindros de secciones diferentes S<sub>1</sub> y S<sub>2</sub> unidos por un conducto y rellenos de un fluido hidráulico:</p>
@@ -355,14 +405,33 @@
 <p>Eso sí, todo tiene un precio y es que, aunque nos multiplique la fuerza, lo hará a costa de disminuir el desplazamiento del pistón en el cilindro. Dado que el líquido es incompresible, el volumen que sale del cilindro 1 es igual al que entra en el cilindro 2. Por lo tanto:</p>
 <div class="marco-formula"><p class="formula-bloque">\[l_{1}·S_{1}=l_{2}·S_{2}\]</p></div>
 <p>Donde l<sub>1</sub> y l<sub>2</sub> son los recorridos del cilindro 1 y 2, respectivamente.</p>
-<h3>Otras aplicaciones del Principio de Pascal</h3>
-<p>Además de la <strong>prensa hidráulica</strong>, el principio de Pascal también tiene otras aplicaciones importantes, como:</p>
+<div class="bloque bloque-resuelto"><p class="marco-titulo">Ejemplo resuelto. Prensa hidráulica: fuerza y recorrido</p>
+<p>Los émbolos de una prensa hidráulica tienen 2 cm y 12 cm de diámetro. Sobre el pequeño se empuja con una fuerza de 125 N.</p>
+<p><strong>a)</strong> ¿Qué fuerza se obtiene en el émbolo grande? ¿A qué presión (manométrica) está el aceite?</p>
+<p><strong>b)</strong> Para subir la carga 3 cm, ¿cuánto tiene que bajar el émbolo pequeño?</p>
+<p><strong><em>Solución</em></strong></p>
+<p><strong>a)</strong> Por el principio de Pascal, la presión es la misma en los dos émbolos, así que las fuerzas están en la relación de los diámetros al cuadrado:</p>
+<p class="formula-bloque">\[F_{2}=F_{1}·\left(\frac{D_{2}}{D_{1}}\right)^{2}\]</p>
+<p class="formula-bloque">\[F_{2}=125\ \text{N}·\left(\frac{12\ \text{cm}}{2\ \text{cm}}\right)^{2}\]</p>
+<p class="formula-bloque">\[F_{2}=125\ \text{N}·36=\text{4 500}\ \text{N}\]</p>
+<p>Aquí los diámetros pueden ir en centímetros, porque en el cociente las unidades se simplifican. Para la presión, en cambio, hace falta la sección en m<sup>2</sup>:</p>
+<p class="formula-bloque">\[S_{1}=\frac{\pi·\text{0,02}^{2}\ \text{m}^{2}}{4}=\text{3,142}\cdot 10^{-4}\ \text{m}^{2}\]</p>
+<p class="formula-bloque">\[p=\frac{F_{1}}{S_{1}}=\frac{125\ \text{N}}{\text{3,142}\cdot 10^{-4}\ \text{m}^{2}}=\text{3,98}\cdot 10^{5}\ \text{Pa}\]</p>
+<p>Es decir, unos 3,98 bar. Es presión manométrica: la que el émbolo añade al aceite por encima de la atmosférica, que también actúa por fuera de los dos émbolos y se compensa.</p>
+<p><strong>b)</strong> El volumen de aceite que sale del cilindro pequeño es el que entra en el grande:</p>
+<p class="formula-bloque">\[l_{1}·S_{1}=l_{2}·S_{2}\;\Rightarrow\;l_{1}=l_{2}·\frac{S_{2}}{S_{1}}=l_{2}·\left(\frac{D_{2}}{D_{1}}\right)^{2}\]</p>
+<p class="formula-bloque">\[l_{1}=3\ \text{cm}·36=108\ \text{cm}=\text{1,08}\ \text{m}\]</p>
+<p><strong>Resultado:</strong> F<sub>2</sub> = 4 500 N, con el aceite a unos 3,98·10<sup>5</sup> Pa de presión manométrica; el émbolo pequeño tiene que recorrer 1,08 m (en una prensa real, repartidos en varios bombeos).</p>
+<p>Fíjate en que el trabajo es el mismo en los dos émbolos: 125 N · 1,08 m = 135 J y 4 500 N · 0,03 m = 135 J. La prensa multiplica la fuerza, pero no la energía: lo que se gana en fuerza se pierde en recorrido.</p>
+</div>
+<h3>Otras aplicaciones del principio de Pascal</h3>
+<p>Además de la <strong>prensa hidráulica</strong>, el principio de Pascal se aprovecha siempre que un líquido encerrado transmite la presión de un émbolo pequeño, o de una bomba, a un émbolo o un cilindro mayor:</p>
 <ul>
-<li><strong>Sistemas de frenado:</strong> estos sistemas usan el principio de Pascal para transmitir la fuerza de frenado a los neumáticos. Al presionar el pedal del freno, se genera una presión que se transmite por un sistema de tubos con líquido de frenos a los neumáticos, lo que los hace frenar. Debido al principio de Pascal, cuando se aplica presión en un lado del sistema, se aplica la misma presión en los neumáticos.</li>
-<li><strong>Sistemas de riego:</strong> estos sistemas usan presión para impulsar el agua a través de tubos a los campos de cultivo, lo que permite regar de forma uniforme. Debido al principio de Pascal, el agua se mantiene a la misma presión en todo el sistema, independientemente de la altura a la que se encuentre.</li>
-<li><strong>Sistemas de suministro de agua:</strong> estos sistemas usan la presión de agua para alimentar los grifos y duchas. Esto se debe a que el principio de Pascal permite que el agua se mueva con la misma presión a través de los tubos, lo que permite que el agua salga con la misma presión en todos los grifos.</li>
-<li><strong>Sistemas de almacenamiento de agua:</strong> estos sistemas usan presión para almacenar el agua en grandes tanques, lo que permite que el agua sea suministrada a las casas y edificios con la misma presión. Debido al principio de Pascal, la presión del agua se mantiene constante a lo largo del sistema.</li>
+<li><strong>Frenos hidráulicos:</strong> al pisar el pedal, un émbolo pequeño (la bomba de freno) presiona el líquido de frenos. Esa presión llega por los tubos, con el mismo valor, a los émbolos de cada rueda: los de las pinzas, que aprietan las pastillas contra los discos, o los de los bombines, que empujan las zapatas contra los tambores. Como esos émbolos son mayores que el de la bomba, la fuerza del pie se multiplica.</li>
+<li><strong>Gatos y elevadores hidráulicos de taller:</strong> con una palanca se bombea aceite desde un émbolo pequeño, y el émbolo grande levanta el coche.</li>
+<li><strong>Maquinaria de obra y agrícola:</strong> en excavadoras, grúas o tractores, una bomba da presión al aceite y los cilindros hidráulicos la convierten en fuerzas muy grandes.</li>
 </ul>
+<p>Ojo: el principio de Pascal vale para un líquido <strong>encerrado y en reposo</strong>. Si hay diferencias de altura, la presión cambia con la profundidad (lo ves en la pestaña de presión hidrostática), y si el líquido se mueve, cambia también con la velocidad (teorema de Bernoulli).</p>
 <h2>Presión hidrostática</h2>
 <p>En el caso de tener un <strong>fluido en reposo</strong>, la presión total en un punto será la que haya <strong>en la superficie del fluido</strong>, más la debida al <strong>peso del propio fluido que esté por encima</strong>.</p>
 <p><img src="../content/resources/p-hidrostatica.png" width="300" height="275" style="display: block; margin-left: auto; margin-right: auto;"></p>
@@ -376,6 +445,23 @@
 <li><strong>g:</strong> aceleración de la gravedad (<strong>9,81 m/s<sup>2</sup></strong>)</li>
 <li><strong>h:</strong> profundidad del punto considerado, medida desde la superficie del fluido, en metros (<strong>m</strong>)</li>
 </ul>
+<p>Si en la superficie actúa la presión atmosférica, la fórmula da la presión <strong>absoluta</strong>. Lo que marcaría un manómetro en ese punto es solo la parte debida al líquido, \(\rho·g·h\).</p>
+<div class="bloque bloque-resuelto"><p class="marco-titulo">Ejemplo resuelto. Presión en el fondo de un depósito</p>
+<p>Un depósito tiene agua hasta una altura de 6 m.</p>
+<p><strong>a)</strong> Si el depósito está abierto a la atmósfera, ¿qué presión hay en el fondo? Da la que marcaría un manómetro y la absoluta.</p>
+<p><strong>b)</strong> Si el depósito está cerrado y el aire que queda sobre el agua está a 0,5 bar de presión manométrica, ¿qué marcaría el manómetro del fondo?</p>
+<p>Toma ρ = 1 000 kg/m<sup>3</sup>, g = 9,81 m/s<sup>2</sup> y p<sub>atm</sub> = 101 300 Pa, los valores que usamos en hidráulica (101 300 Pa es la atmósfera normal, 101 325 Pa, redondeada).</p>
+<p><strong><em>Solución</em></strong></p>
+<p><strong>a)</strong> Presión debida al agua:</p>
+<p class="formula-bloque">\[\rho·g·h=1\,000\ \tfrac{\text{kg}}{\text{m}^{3}}·\text{9,81}\ \tfrac{\text{m}}{\text{s}^{2}}·6\ \text{m}=\text{58 860}\ \text{Pa}\]</p>
+<p>(Las unidades cuadran: kg/m<sup>3</sup> · m/s<sup>2</sup> · m = N/m<sup>2</sup> = Pa.) Esa es la presión que marca el manómetro, que mide por encima de la atmosférica. Para la absoluta se suma la presión de la superficie, que aquí es la atmosférica:</p>
+<p class="formula-bloque">\[p_{abs}=p_{atm}+\rho·g·h\]</p>
+<p class="formula-bloque">\[p_{abs}=\text{101 300}\ \text{Pa}+\text{58 860}\ \text{Pa}=\text{160 160}\ \text{Pa}\]</p>
+<p><strong>b)</strong> Ahora la superficie del agua está a 0,5 bar = 50 000 Pa por encima de la atmosférica. Trabajando todo en presión manométrica, con p<sub>a,man</sub> la presión manométrica en la superficie:</p>
+<p class="formula-bloque">\[p_{man}=p_{a,man}+\rho·g·h\]</p>
+<p class="formula-bloque">\[p_{man}=\text{50 000}\ \text{Pa}+\text{58 860}\ \text{Pa}=\text{108 860}\ \text{Pa}\]</p>
+<p><strong>Resultado:</strong> a) el manómetro marca 58 860 Pa (unos 0,59 bar) y la presión absoluta es de 160 160 Pa; b) el manómetro marca 108 860 Pa (unos 1,09 bar).</p>
+</div>
 <h2>Teorema de Bernoulli</h2>
 <p>El teorema de Bernoulli consiste en aplicar el principio de conservación de la energía al flujo de un fluido a través de un conducto.</p>
 <p>En el caso más general, consideramos un conducto con sección variable y altura también variable como el de la figura:</p>
@@ -390,6 +476,44 @@
 <p class="formula-bloque">\[m·g·h_{1}+p_{1}·S_{1}·l_{1}+\frac{1}{2}·m·v^{2}_{1}=m·g·h_{2}+p_{2}·S_{2}·l_{2}+\frac{1}{2}·m·v^{2}_{2}\]</p>
 <p>Como, por la ley de continuidad, S<sub>1</sub>·l<sub>1</sub> = S<sub>2</sub>·l<sub>2</sub> = V, podemos dividir toda la ecuación anterior entre V y obtenemos la expresión del<strong> teorema de Bernoulli para un líquido</strong>, que es la siguiente:</p>
 <div class="marco-formula"><p class="formula-bloque">\[\rho·g·h_{1}+p_{1}+\frac{1}{2}·\rho·v^{2}_{1}=\rho·g·h_{2}+p_{2}+\frac{1}{2}·\rho·v^{2}_{2}\]</p></div>
+<p>En una tubería horizontal, \(h_{1}=h_{2}\) y los términos \(\rho·g·h\) se van, igual que en el efecto Venturi de la pestaña siguiente. Las presiones \(p_{1}\) y \(p_{2}\) pueden ir las dos en manométrica o las dos en absoluta: lo que cuenta es su diferencia.</p>
+<div class="bloque bloque-resuelto"><p class="marco-titulo">Ejemplo resuelto. Presión en un estrechamiento, sin y con desnivel</p>
+<p>Volvemos a la tubería del ejemplo de la ley de continuidad: el agua va a 1,6 m/s por el tramo de 9 cm y a 3,6 m/s por el estrechamiento de 6 cm. En el tramo ancho, la presión es de 150 kPa.</p>
+<p><strong>a)</strong> Si la tubería es horizontal, ¿qué presión hay en el estrechamiento?</p>
+<p><strong>b)</strong> ¿Y si el estrechamiento está 3 m más alto que el tramo ancho?</p>
+<p><strong><em>Solución</em></strong></p>
+<p>Aplicamos el teorema de Bernoulli entre el punto 1 (tramo ancho) y el punto 2 (estrechamiento), con ρ = 1 000 kg/m<sup>3</sup>.</p>
+<p><strong>a)</strong> Tubería horizontal: los términos de altura se anulan y despejamos \(p_{2}\):</p>
+<p class="formula-bloque">\[p_{1}+\frac{1}{2}·\rho·v_{1}^{2}=p_{2}+\frac{1}{2}·\rho·v_{2}^{2}\]</p>
+<p class="formula-bloque">\[p_{2}=p_{1}+\frac{1}{2}·\rho·(v_{1}^{2}-v_{2}^{2})\]</p>
+<p class="formula-bloque">\[p_{2}=\text{150 000}\ \text{Pa}+\frac{1}{2}·1\,000\ \tfrac{\text{kg}}{\text{m}^{3}}·(\text{1,6}^{2}-\text{3,6}^{2})\ \tfrac{\text{m}^{2}}{\text{s}^{2}}\]</p>
+<p class="formula-bloque">\[p_{2}=\text{150 000}\ \text{Pa}-\text{5 200}\ \text{Pa}=\text{144 800}\ \text{Pa}\]</p>
+<p>(Con todo en unidades del SI, el resultado sale en pascales: kg/m<sup>3</sup> · m<sup>2</sup>/s<sup>2</sup> = Pa.) Donde el agua va más deprisa, la presión es menor.</p>
+<p><strong>b)</strong> Ahora tomamos \(h_{1}=0\) y \(h_{2}=3\ \text{m}\). Despejando \(p_{2}\) del teorema completo:</p>
+<p class="formula-bloque">\[p_{2}=p_{1}+\frac{1}{2}·\rho·(v_{1}^{2}-v_{2}^{2})-\rho·g·(h_{2}-h_{1})\]</p>
+<p class="formula-bloque">\[p_{2}=\text{144 800}\ \text{Pa}-1\,000\ \tfrac{\text{kg}}{\text{m}^{3}}·\text{9,81}\ \tfrac{\text{m}}{\text{s}^{2}}·3\ \text{m}\]</p>
+<p class="formula-bloque">\[p_{2}=\text{144 800}\ \text{Pa}-\text{29 430}\ \text{Pa}=\text{115 370}\ \text{Pa}\]</p>
+<p><strong>Resultado:</strong> a) 144 800 Pa (144,8 kPa); b) 115 370 Pa (115,4 kPa). Subir el agua 3 m le cuesta otros 29 430 Pa de presión.</p>
+</div>
+<h3>Salida de un líquido por un orificio: teorema de Torricelli</h3>
+<p>Un caso particular muy útil del teorema de Bernoulli es el de un depósito abierto que se vacía por un orificio situado una altura h por debajo de la superficie libre. Tomamos el punto 1 en la superficie y el punto 2 en el orificio:</p>
+<ul>
+<li>Los dos están en contacto con el aire, así que \(p_{1}=p_{2}=p_{atm}\) y las presiones se anulan.</li>
+<li>Si el depósito es grande, el nivel baja muy despacio y podemos tomar \(v_{1}\approx 0\).</li>
+<li>Midiendo las alturas desde el orificio, \(h_{1}=h\) y \(h_{2}=0\).</li>
+</ul>
+<p>Bernoulli queda \(\rho·g·h=\frac{1}{2}·\rho·v^{2}\), y despejando la velocidad de salida:</p>
+<div class="marco-formula"><p class="formula-bloque">\[v=\sqrt{2·g·h}\]</p></div>
+<div class="bloque bloque-resuelto"><p class="marco-titulo">Ejemplo resuelto. Agua que sale por un grifo de depósito</p>
+<p>Un depósito abierto tiene un grifo de 2 cm de diámetro situado 3,2 m por debajo de la superficie del agua. Con el grifo abierto del todo, ¿a qué velocidad sale el agua y qué caudal da?</p>
+<p><strong><em>Solución</em></strong></p>
+<p class="formula-bloque">\[v=\sqrt{2·g·h}=\sqrt{2·\text{9,81}\ \text{m/s}^{2}·\text{3,2}\ \text{m}}\]</p>
+<p class="formula-bloque">\[v=\sqrt{\text{62,78}}\ \text{m/s}=\text{7,92}\ \text{m/s}\]</p>
+<p class="formula-bloque">\[S=\frac{\pi·\text{0,02}^{2}\ \text{m}^{2}}{4}=\text{3,142}\cdot 10^{-4}\ \text{m}^{2}\]</p>
+<p class="formula-bloque">\[Q=S·v=\text{3,142}\cdot 10^{-4}\ \text{m}^{2}·\text{7,92}\ \text{m/s}\]</p>
+<p class="formula-bloque">\[Q=\text{2,49}\cdot 10^{-3}\ \text{m}^{3}/\text{s}\]</p>
+<p><strong>Resultado:</strong> el agua sale a 7,92 m/s y el grifo da unos 2,49 l/s (1 m<sup>3</sup> = 1 000 l). Es el caso ideal, sin rozamientos y mientras el nivel siga 3,2 m por encima del grifo; un grifo real da algo menos. En ese caso ideal, la velocidad no depende del líquido: es la misma que alcanzaría un objeto al caer libremente desde 3,2 m.</p>
+</div>
 <h2>Efecto Venturi</h2>
 <p>El efecto Venturi consiste en que un&nbsp;fluido en movimiento dentro de un conducto cerrado <strong>disminuye su&nbsp;presión&nbsp;cuando aumenta la&nbsp;velocidad&nbsp;</strong>al pasar por una zona de <strong>sección menor</strong>.</p>
 <p>En ciertas condiciones, cuando el aumento de velocidad es muy grande, se llegan a producir grandes diferencias de presión y entonces, si en este punto del conducto se introduce el extremo de otro conducto, se produce una <strong>aspiración</strong> del fluido de este conducto, que se <strong>mezclará</strong> con el que circula por el primer conducto.</p>
@@ -401,10 +525,30 @@
 <p>Por otra parte, aplicando la ley de continuidad podemos ver claramente que la velocidad en el estrechamiento (punto 2) es mayor que en el punto 1:</p>
 <p class="formula-bloque">\[S_{1}·v_{1}=S_{2}·v_{2} \ \Rightarrow \ v_{1}=v_{2}\frac{S_{2}}{S_{1}} \ \Rightarrow \ v_{1}< v_{2}\]</p>
 <p>Por tanto, de Bernoulli se puede ver que, como \(v_{1}< v_{2}\), entonces&nbsp; \(p_{1}> p_{2}\)</p>
+<h3>El tubo de Venturi: medir un caudal</h3>
+<p>Un <strong>tubo de Venturi</strong> es un tramo de tubería que se estrecha (la garganta) y vuelve a ensancharse, con una toma de presión en la parte ancha y otra en la garganta. Como se conocen sus dos diámetros, basta con medir la diferencia de presión entre las dos tomas para calcular la velocidad del fluido y, con ella, el caudal. Es un caudalímetro sin piezas móviles. El cálculo combina las dos leyes que ya conoces: la de continuidad relaciona las dos velocidades y el teorema de Bernoulli, la diferencia de presión.</p>
+<div class="bloque bloque-resuelto"><p class="marco-titulo">Ejemplo resuelto. Caudalímetro de Venturi</p>
+<p>Por un tubo de Venturi horizontal circula agua. La parte ancha tiene 10 cm de diámetro y la garganta, 6 cm. Entre las dos tomas de presión se mide una diferencia de 12 kPa. Calcula la velocidad del agua en las dos secciones y el caudal.</p>
+<p><strong><em>Solución</em></strong></p>
+<p><strong>1. Continuidad.</strong> Relacionamos las dos velocidades:</p>
+<p class="formula-bloque">\[v_{2}=v_{1}·\left(\frac{D_{1}}{D_{2}}\right)^{2}=v_{1}·\left(\frac{10}{6}\right)^{2}=\text{2,778}·v_{1}\]</p>
+<p><strong>2. Bernoulli</strong> con tubería horizontal, sustituyendo \(v_{2}\):</p>
+<p class="formula-bloque">\[p_{1}-p_{2}=\frac{1}{2}·\rho·(v_{2}^{2}-v_{1}^{2})\]</p>
+<p class="formula-bloque">\[p_{1}-p_{2}=\frac{1}{2}·\rho·v_{1}^{2}·(\text{2,778}^{2}-1)\]</p>
+<p class="formula-bloque">\[\text{12 000}\ \text{Pa}=\frac{1}{2}·1\,000\ \tfrac{\text{kg}}{\text{m}^{3}}·\text{6,716}·v_{1}^{2}\]</p>
+<p class="formula-bloque">\[v_{1}^{2}=\frac{\text{12 000}}{\text{3 358}}\ \tfrac{\text{m}^{2}}{\text{s}^{2}}=\text{3,574}\ \tfrac{\text{m}^{2}}{\text{s}^{2}}\]</p>
+<p class="formula-bloque">\[v_{1}=\sqrt{\text{3,574}}\ \text{m/s}=\text{1,890}\ \text{m/s}\]</p>
+<p class="formula-bloque">\[v_{2}=\text{2,778}·\text{1,890}\ \text{m/s}=\text{5,25}\ \text{m/s}\]</p>
+<p><strong>3. Caudal</strong>, con la parte ancha:</p>
+<p class="formula-bloque">\[S_{1}=\frac{\pi·\text{0,1}^{2}\ \text{m}^{2}}{4}=\text{7,854}\cdot 10^{-3}\ \text{m}^{2}\]</p>
+<p class="formula-bloque">\[Q=S_{1}·v_{1}=\text{7,854}\cdot 10^{-3}\ \text{m}^{2}·\text{1,890}\ \text{m/s}\]</p>
+<p class="formula-bloque">\[Q=\text{1,484}\cdot 10^{-2}\ \text{m}^{3}/\text{s}\]</p>
+<p><strong>Resultado:</strong> v<sub>1</sub> = 1,890 m/s en la parte ancha y v<sub>2</sub> = 5,25 m/s en la garganta; el caudal es de unos 14,8 l/s (1 m<sup>3</sup> = 1 000 l). Puedes comprobarlo con la garganta: S<sub>2</sub>·v<sub>2</sub> da el mismo caudal.</p>
+</div>
 <h3>Ejemplos de aplicación del efecto Venturi</h3>
 <ul>
 <li><strong>Atomizadores:</strong>&nbsp;dispositivos como los pulverizadores de perfume utilizan el efecto Venturi. Al presionar el pulverizador, se acelera el aire, disminuyendo su presión y succionando el líquido, que se mezcla con el aire y se dispersa en forma de pequeñas gotas.</li>
-<li><strong>Fertirrigación:</strong>&nbsp;un sistema por el cual se disuelve de forma más efectiva un fertilizante en agua para poder regar. No se produce una disolución en sí, sino una inyección directa del soluto en el disolvente, el agua. Lo veremos más adelante al hablar del tubo Venturi.</li>
+<li><strong>Fertirrigación:</strong>&nbsp;un sistema por el cual se disuelve de forma más efectiva un fertilizante en agua para poder regar. No se produce una disolución en sí, sino una inyección directa del soluto en el disolvente, el agua.</li>
 <li><strong>Sistemas de aireación:</strong>&nbsp;En acuarios y sistemas de cultivo hidropónicos, se utilizan dispositivos basados en el efecto Venturi para introducir aire en el agua.</li>
 <li><strong>Medición de flujos:</strong>&nbsp;Los caudalímetros basados en el principio Venturi miden el caudal de un fluido en un conducto basándose en la variación de presión.</li>
 </ul>

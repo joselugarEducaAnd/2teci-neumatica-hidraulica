@@ -107,6 +107,7 @@
 <h1><img src="../content/resources/Cilindros-D-d-L.png" alt="" width="799" height="201" style="display: block; margin-left: auto; margin-right: auto;">Presión de trabajo</h1>
 <p>Normalmente la presión de trabajo del cilindro será un dato conocido que nos vendrá dado en bares, en atmósferas o en pascales. Las presiones más habituales de los cilindros neumáticos suelen estar entre los 6 y, como máximo, los 10 bar.</p>
 <p>Al analizar los cilindros <strong>hablaremos siempre de presiones relativas (manométricas),</strong> para no tener que estar restando siempre las fuerzas producidas por la presión del ambiente sobre las diferentes piezas del cilindro.</p>
+<p>Eso vale para calcular <strong>fuerzas</strong>. Para calcular el <strong>aire consumido</strong> medido en condiciones normales se usa la ley de Boyle-Mariotte, y en ella, como en todas las leyes de los gases, la presión tiene que ser <strong>absoluta</strong>: a la presión de trabajo hay que sumarle la atmosférica. Lo verás más abajo, en «Volumen de aire en el cilindro».</p>
 <h1>Volumen de aire en el cilindro</h1>
 <p>El volumen de aire que entra en un cilindro viene determinado por el volumen disponible dentro del mismo. Este volumen no es el mismo en la carrera de avance y en la de retroceso en un cilindro de doble efecto.</p>
 <p>En la <strong>carrera de avance</strong> de un cilindro (tanto de <strong>simple</strong> como de <strong>doble efecto</strong>), el volumen máximo disponible es el que queda entre el pistón y las paredes del cilindro cuando se ha avanzado toda la carrera. Es decir:</p>
@@ -115,15 +116,16 @@
 <p class="formula-bloque">\[V_{retroceso}=V_{cilindro}-V_{vástago}=\frac{\pi·D^{2}}{4}·L-\frac{\pi·d^{2}}{4}·L=\frac{\pi·(D^{2}-d^{2})}{4}·L\]</p>
 <div class="marco-formula"><p class="formula-bloque">\[V_{retroceso}=\frac{\pi·(D^{2}-d^{2})}{4}·L\]</p></div>
 <p><img src="../content/resources/v-retroceso.jpeg" alt="" width="319" height="161" style="display: block; margin-left: auto; margin-right: auto;"></p>
-<p>En un <strong>cilindro de doble efecto</strong>, el aire consumido en una <strong>embolada completa</strong><strong> (una carrera de avance más otra retroceso)</strong> será, por lo tanto:</p>
+<p>En un <strong>cilindro de doble efecto</strong>, el aire consumido en una <strong>embolada completa</strong><strong> (una carrera de avance más otra de retroceso)</strong> será, por lo tanto:</p>
 <p class="formula-bloque">\[V_{embolada}=V_{avance}+V_{retroceso}=\frac{\pi·D^{2}}{4}·L+\frac{\pi·(D^{2}-d^{2})}{4}·L=\frac{\pi·(2D^{2}-d^{2})}{4}·L\]</p>
 <div class="marco-formula"><p class="formula-bloque">\[V_{embolada}=\frac{\pi·(2D^{2}-d^{2})}{4}·L\]</p></div>
 <p>En un <strong>cilindro de simple efecto</strong>, el aire consumido en una embolada completa será simplemente el consumido en el avance:</p>
 <div class="marco-formula"><p class="formula-bloque">\[V_{embolada}=V_{avance}=\frac{\pi·D^{2}}{4}·L\]</p></div>
-<p>Hay que tener en cuenta que, como el aire es compresible, este volumen es la <strong>cantidad de aire que entra a la presión de trabajo</strong>. Si queremos calcular a cuánto volumen de aire equivale&nbsp;<strong>medido en condiciones normales (una atmósfera de presión)</strong>, tenemos que utilizar la <strong>ley de Boyle-Mariotte</strong>:</p>
-<p class="formula-bloque">\[p_{cn}·V_{cn}=p_{trabajo}·V_{trabajo}\]</p>
-<p>Como la presión en condiciones normales es 1 atm por definición, el <strong>volumen de aire, medido en condiciones normales</strong>, será:</p>
-<div class="marco-formula"><p class="formula-bloque">\[V_{cn}=V_{trabajo}·\frac{p_{trabajo}}{1\ atm}\]</p></div>
+<p>Hay que tener en cuenta que, como el aire es compresible, este volumen es la <strong>cantidad de aire que entra a la presión de trabajo</strong>. Si queremos calcular a cuánto volumen de aire equivale&nbsp;<strong>medido en condiciones normales (a la presión atmosférica)</strong>, tenemos que utilizar la <strong>ley de Boyle-Mariotte</strong>, con presiones <strong>absolutas</strong>:</p>
+<p class="formula-bloque">\[p_{atm}·V_{cn}=p_{abs}·V_{trabajo}\]</p>
+<p>Aquí V<sub>trabajo</sub> es el volumen calculado arriba (V<sub>avance</sub>, V<sub>retroceso</sub> o V<sub>embolada</sub>), y se supone que el aire no cambia de temperatura. La presión de trabajo que nos dan es relativa (manométrica), así que la presión absoluta del aire dentro del cilindro es \(p_{abs}=p_{trabajo}+p_{atm}\). Por lo tanto, el <strong>volumen de aire, medido en condiciones normales</strong>, será:</p>
+<div class="marco-formula"><p class="formula-bloque">\[V_{cn}=V_{trabajo}·\frac{p_{trabajo}+p_{atm}}{p_{atm}}\]</p></div>
+<p>Salvo que se diga otra cosa, tomaremos \(p_{atm}=1\ \text{bar}\). Por ejemplo, con una presión de trabajo de 8 bar, cada litro de aire del cilindro equivale a (8 + 1)/1 = 9 litros en condiciones normales, no a 8.</p>
 <h1>Caudal de aire necesario</h1>
 <p>El caudal de aire sabemos que es el volumen que entra en el cilindro dividido entre el tiempo que tarda en entrar. Conociendo el tiempo en que debe actuar el cilindro y sus dimensiones, podemos calcular el caudal de aire que necesitaremos aportarle.</p>
 <p>En general, para el avance necesitaremos un caudal de aire y para el retroceso (en el caso de cilindro de doble efecto) otro:</p>
@@ -135,7 +137,7 @@
 <p style="text-align: center;">Cilindro de doble efecto</p>
 <p class="formula-bloque">\[Q_{embolada}=(V_{avance}+V_{retroceso})·f\]</p>
 </div>
-<p>Recuerda que estos caudales son siempre <strong>medidos en las condiciones de trabajo del cilindro</strong>. Para calcularlos <strong>en condiciones normales</strong>, hay que <strong>multiplicarlos por la presión de trabajo en atmósferas</strong> (ley de Boyle-Mariotte).</p>
+<p>Recuerda que estos caudales son siempre <strong>medidos en las condiciones de trabajo del cilindro</strong>. Para calcularlos <strong>en condiciones normales</strong>, hay que <strong>multiplicarlos por \(\frac{p_{trabajo}+p_{atm}}{p_{atm}}\)</strong>, igual que los volúmenes (ley de Boyle-Mariotte con presiones absolutas).</p>
 <h1>Fuerza ejercida por el cilindro</h1>
 <p>Distinguiremos entre cilindros de doble efecto y cilindros de simple efecto:</p>
 <div class="exe-fx exe-tabs">
