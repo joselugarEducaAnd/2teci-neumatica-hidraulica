@@ -130,14 +130,34 @@
 <p>El caudal de aire sabemos que es el volumen que entra en el cilindro dividido entre el tiempo que tarda en entrar. Conociendo el tiempo en que debe actuar el cilindro y sus dimensiones, podemos calcular el caudal de aire que necesitaremos aportarle.</p>
 <p>En general, para el avance necesitaremos un caudal de aire y para el retroceso (en el caso de cilindro de doble efecto) otro:</p>
 <p class="formula-bloque">\[Q_{avance}=\frac{V_{avance}}{t_{avance}}; \ \ Q_{retroceso}=\frac{V_{retroceso}}{t_{retroceso}}\]</p>
-<p>Normalmente no tendremos como dato directamente el tiempo sino la <strong>frecuencia de funcionamiento del cilindro (f), en emboladas por minuto</strong>. En este caso, el caudal de aire consumido en una embolada será el siguiente:</p>
+<p>Normalmente no tendremos como dato directamente el tiempo sino la <strong>frecuencia de funcionamiento del cilindro (f), en ciclos por minuto</strong>. Un <strong>ciclo</strong> es una embolada completa: un avance y su retroceso. En este caso, el <strong>caudal de aire que consume el cilindro</strong> (el volumen de aire que gasta por minuto) será el siguiente:</p>
 <div class="marco-formula">
 <p style="text-align: center;">Cilindro de simple efecto</p>
-<p class="formula-bloque">\[Q_{embolada}=V_{avance}·f\]</p>
+<p class="formula-bloque">\[Q=V_{avance}·f\]</p>
 <p style="text-align: center;">Cilindro de doble efecto</p>
-<p class="formula-bloque">\[Q_{embolada}=(V_{avance}+V_{retroceso})·f\]</p>
+<p class="formula-bloque">\[Q=(V_{avance}+V_{retroceso})·f\]</p>
 </div>
-<p>Recuerda que estos caudales son siempre <strong>medidos en las condiciones de trabajo del cilindro</strong>. Para calcularlos <strong>en condiciones normales</strong>, hay que <strong>multiplicarlos por \(\frac{p_{trabajo}+p_{atm}}{p_{atm}}\)</strong>, igual que los volúmenes (ley de Boyle-Mariotte con presiones absolutas).</p>
+<p>Recuerda que estos caudales están medidos siempre <strong>en las condiciones de trabajo del cilindro</strong>. Para calcularlos <strong>en condiciones normales</strong>, hay que <strong>multiplicarlos por \(\frac{p_{trabajo}+p_{atm}}{p_{atm}}\)</strong>, igual que los volúmenes (ley de Boyle-Mariotte con presiones absolutas).</p>
+<div class="bloque bloque-resuelto"><p class="marco-titulo">Ejemplo resuelto. Aire que consume un cilindro de doble efecto</p>
+<p>Un cilindro de doble efecto tiene un émbolo de 32 mm de diámetro, un vástago de 12 mm y una carrera de 160 mm. Trabaja a 8 bar y completa 20 ciclos por minuto. Calcula el caudal de aire que consume, en l/min, a la presión de trabajo y en condiciones normales, y el volumen de aire en condiciones normales que gasta en una hora.</p>
+<p><strong><em>Solución</em></strong></p>
+<p><strong>Datos:</strong> D = 0,032 m; d = 0,012 m; L = 0,16 m; p<sub>trabajo</sub> = 8 bar; p<sub>atm</sub> = 1 bar; f = 20 ciclos/min.</p>
+<p><strong>1. Volumen de aire de un ciclo</strong> (una embolada completa: avance más retroceso), a la presión de trabajo. Recuerda que 1 m<sup>3</sup> = 1 000 l:</p>
+<p class="formula-bloque">\[V_{avance}=\frac{\pi·\text{0,032}^{2}\ \text{m}^{2}}{4}·\text{0,16}\ \text{m}\]</p>
+<p class="formula-bloque">\[V_{avance}=\text{1,2868}\cdot 10^{-4}\ \text{m}^{3}=\text{0,12868}\ \text{l}\]</p>
+<p class="formula-bloque">\[V_{retroceso}=\frac{\pi·(\text{0,032}^{2}-\text{0,012}^{2})\ \text{m}^{2}}{4}·\text{0,16}\ \text{m}\]</p>
+<p class="formula-bloque">\[V_{retroceso}=\text{1,1058}\cdot 10^{-4}\ \text{m}^{3}=\text{0,11058}\ \text{l}\]</p>
+<p class="formula-bloque">\[V_{embolada}=\text{0,12868}\ \text{l}+\text{0,11058}\ \text{l}=\text{0,23926}\ \text{l}\]</p>
+<p><strong>2. Caudal a la presión de trabajo:</strong></p>
+<p class="formula-bloque">\[Q_{trabajo}=V_{embolada}·f=\text{0,23926}\ \tfrac{\text{l}}{\text{ciclo}}·20\ \tfrac{\text{ciclos}}{\text{min}}\]</p>
+<p class="formula-bloque">\[Q_{trabajo}=\text{4,785}\ \text{l/min}\]</p>
+<p><strong>3. Paso a condiciones normales.</strong> La presión absoluta del aire en el cilindro es 8 + 1 = 9 bar:</p>
+<p class="formula-bloque">\[Q_{cn}=Q_{trabajo}·\frac{p_{trabajo}+p_{atm}}{p_{atm}}\]</p>
+<p class="formula-bloque">\[Q_{cn}=\text{4,785}\ \tfrac{\text{l}}{\text{min}}·\frac{8+1}{1}=\text{43,07}\ \text{l/min}\]</p>
+<p><strong>4. En una hora</strong> (60 minutos):</p>
+<p class="formula-bloque">\[V_{cn}=\text{43,07}\ \tfrac{\text{l}}{\text{min}}·60\ \text{min}=\text{2 584}\ \text{l}\]</p>
+<p><strong>Resultado:</strong> el cilindro consume 4,785 l/min a 8 bar, que son 43,07 l/min en condiciones normales, y gasta unos 2 584 l (2,58 m<sup>3</sup>) de aire en condiciones normales cada hora. A la presión atmosférica, el mismo aire ocupa 9 veces el volumen que ocupaba dentro del cilindro.</p>
+</div>
 <h1>Fuerza ejercida por el cilindro</h1>
 <p>Distinguiremos entre cilindros de doble efecto y cilindros de simple efecto:</p>
 <div class="exe-fx exe-tabs">
@@ -149,8 +169,25 @@
 <h3>Fuerza en el retroceso</h3>
 <p>A la hora de realizar el retroceso, la superficie disponible para empujar es menor, pues <strong>hay una zona ocupada por el vástago cuya superficie hay que restar</strong>. La expresión de la fuerza queda así:</p>
 <div class="marco-formula"><p class="formula-bloque">\[F_{retroceso}=p·\frac{\pi·(D^{2}-d^{2})}{4}-F_{R}\]</p></div>
-<p>La <strong>fuerza de rozamiento</strong> <span>depende de la velocidad del pistón, la presión de funcionamiento y los materiales del cilindro. P</span>uede venir dada por un valor en newtons, pero, normalmente, nos la darán como porcentaje de la fuerza teórica (la que se daría de no haber rozamiento). Así, por ejemplo, si nos dicen que la fuerza de rozamiento es el 15 % de la fuerza teórica de avance, tendríamos que:</p>
-<p class="formula-bloque">\[F_{avance}=F_{T avance}-F_{R}=F_{Tavance}-\text{0,15}·F_{Tavance}=\text{0,85}·F_{Tavance}=\text{0,85}·p·\frac{\pi·D^{2}}{4}\]</p>
+<p>La <strong>fuerza de rozamiento</strong> <span>depende de la velocidad del pistón, la presión de funcionamiento y los materiales del cilindro. P</span>uede venir dada por un valor en newtons, pero, normalmente, nos la darán como porcentaje de la fuerza teórica (la que se daría de no haber rozamiento). Así, por ejemplo, si nos dicen que la fuerza de rozamiento es el 15 % de la fuerza teórica de avance, F<sub>T,avance</sub>, tendríamos que:</p>
+<p class="formula-bloque">\[F_{avance}=F_{T,avance}-F_{R}=F_{T,avance}-\text{0,15}·F_{T,avance}=\text{0,85}·F_{T,avance}=\text{0,85}·p·\frac{\pi·D^{2}}{4}\]</p>
+<div class="bloque bloque-resuelto"><p class="marco-titulo">Ejemplo resuelto. Fuerzas de un cilindro de doble efecto con rozamiento</p>
+<p>El cilindro del ejemplo del consumo de aire (émbolo de 32 mm, vástago de 12 mm, 8 bar) tiene unas pérdidas por rozamiento del 12 % de la fuerza teórica de cada carrera: en el avance, de la fuerza teórica de avance, y en el retroceso, de la de retroceso. Calcula las fuerzas netas de avance y de retroceso.</p>
+<p><strong><em>Solución</em></strong></p>
+<p><strong>Datos:</strong> p = 8 bar = 8·10<sup>5</sup> Pa, porque 1 bar = 10<sup>5</sup> Pa (para las fuerzas se usa la presión relativa); D = 0,032 m; d = 0,012 m.</p>
+<p><strong>1. Secciones</strong> del émbolo en el avance y en el retroceso:</p>
+<p class="formula-bloque">\[S_{av}=\frac{\pi·\text{0,032}^{2}\ \text{m}^{2}}{4}=\text{8,0425}\cdot 10^{-4}\ \text{m}^{2}\]</p>
+<p class="formula-bloque">\[S_{ret}=\frac{\pi·(\text{0,032}^{2}-\text{0,012}^{2})\ \text{m}^{2}}{4}=\text{6,9115}\cdot 10^{-4}\ \text{m}^{2}\]</p>
+<p><strong>2. Fuerzas teóricas</strong> (sin rozamiento):</p>
+<p class="formula-bloque">\[F_{T,avance}=p·S_{av}=8\cdot 10^{5}\ \text{Pa}·\text{8,0425}\cdot 10^{-4}\ \text{m}^{2}\]</p>
+<p class="formula-bloque">\[F_{T,avance}=\text{643,40}\ \text{N}\]</p>
+<p class="formula-bloque">\[F_{T,retroceso}=p·S_{ret}=8\cdot 10^{5}\ \text{Pa}·\text{6,9115}\cdot 10^{-4}\ \text{m}^{2}\]</p>
+<p class="formula-bloque">\[F_{T,retroceso}=\text{552,92}\ \text{N}\]</p>
+<p><strong>3. Fuerzas netas.</strong> Si el rozamiento se lleva el 12 % de la fuerza teórica, queda el 88 %:</p>
+<p class="formula-bloque">\[F_{avance}=\text{0,88}·\text{643,40}\ \text{N}=\text{566,19}\ \text{N}\]</p>
+<p class="formula-bloque">\[F_{retroceso}=\text{0,88}·\text{552,92}\ \text{N}=\text{486,57}\ \text{N}\]</p>
+<p><strong>Resultado:</strong> F<sub>avance</sub> = 566,19 N y F<sub>retroceso</sub> = 486,57 N. El retroceso empuja menos porque el vástago le quita superficie al émbolo.</p>
+</div>
 <h2>Cilindro de simple efecto</h2>
 <p>En este caso, además de la fuerza de rozamiento, tenemos que tener en cuenta la <strong>fuerza que produce el muelle (F<sub>M</sub>)</strong> que tiene el cilindro para retroceder al cesar la presión de avance. La expresión de la fuerza será:</p>
 <h3>Fuerza en el avance</h3>
@@ -159,7 +196,72 @@
 <h3>Fuerza en el retroceso</h3>
 <p>Al producirse el retroceso por efecto del muelle, la presión del aire no solo no contribuye al movimiento sino que se opondría a él si es mayor que la presión atmosférica. Como, normalmente, al retroceder se abrirá la válvula totalmente y la presión pasará a ser la atmosférica (<strong>presión manométrica igual a cero</strong>), no influirá en el movimiento. Por tanto, la fuerza en el retroceso será la que proporcione el muelle (ahora positiva porque va según el movimiento), menos la fuerza de rozamiento (que siempre se opone al movimiento):</p>
 <div class="marco-formula"><p class="formula-bloque">\[F_{retroceso}=F_{M}-F_{R}\]</p></div>
-<p>La <strong>fuerza del muelle</strong> puede calcularse conociendo su constante elástica y aplicando la ley de Hooke, aunque es posible que sea variable durante la carrera de avance. Se consideraría la máxima, que sería cuando el muelle estuviera comprimido al máximo (al final de la carrera, es decir: \( F_{M}=k·L\) . De todas formas, también será muy habitual que nos la den como <strong>porcentaje de la fuerza teórica de avance</strong>, al igual que la fuerza de rozamiento.</p>
+<p>La <strong>fuerza del muelle</strong> puede calcularse conociendo su constante elástica y aplicando la ley de Hooke, aunque es posible que sea variable durante la carrera de avance. Se consideraría la máxima, que sería cuando el muelle estuviera comprimido al máximo (al final de la carrera, es decir: \(F_{M}=k·L\)). De todas formas, también será muy habitual que nos la den como <strong>porcentaje de la fuerza teórica de avance</strong>, al igual que la fuerza de rozamiento.</p>
+<div class="bloque bloque-resuelto"><p class="marco-titulo">Ejemplo resuelto. Cilindro de simple efecto con muelle</p>
+<p>Un cilindro de simple efecto tiene un émbolo de 63 mm de diámetro y una carrera de 80 mm, y trabaja a 5 bar. Su muelle tiene una constante de 5 N/mm y el rozamiento supone el 6 % de la fuerza teórica. Calcula la fuerza neta del vástago al final de la carrera de avance y la fuerza con la que empieza a retroceder.</p>
+<p><strong><em>Solución</em></strong></p>
+<p><strong>Datos:</strong> p = 5 bar = 5·10<sup>5</sup> Pa (1 bar = 10<sup>5</sup> Pa); D = 0,063 m; L = 80 mm; k = 5 N/mm.</p>
+<p><strong>1. Fuerza teórica y rozamiento:</strong></p>
+<p class="formula-bloque">\[S=\frac{\pi·\text{0,063}^{2}\ \text{m}^{2}}{4}=\text{3,1172}\cdot 10^{-3}\ \text{m}^{2}\]</p>
+<p class="formula-bloque">\[F_{T}=p·S=5\cdot 10^{5}\ \text{Pa}·\text{3,1172}\cdot 10^{-3}\ \text{m}^{2}\]</p>
+<p class="formula-bloque">\[F_{T}=\text{1 558,6}\ \text{N}\]</p>
+<p class="formula-bloque">\[F_{R}=\text{0,06}·\text{1 558,6}\ \text{N}=\text{93,5}\ \text{N}\]</p>
+<p><strong>2. Fuerza del muelle.</strong> Al final de la carrera el muelle está comprimido del todo, así que su fuerza es la máxima. Por la ley de Hooke:</p>
+<p class="formula-bloque">\[F_{M}=k·L=5\ \tfrac{\text{N}}{\text{mm}}·80\ \text{mm}=400\ \text{N}\]</p>
+<p><strong>3. Avance.</strong> El muelle y el rozamiento se oponen al aire:</p>
+<p class="formula-bloque">\[F_{avance}=F_{T}-F_{R}-F_{M}\]</p>
+<p class="formula-bloque">\[F_{avance}=\text{1 558,6}\ \text{N}-\text{93,5}\ \text{N}-400\ \text{N}=\text{1 065,1}\ \text{N}\]</p>
+<p><strong>4. Retroceso.</strong> Ya no hay presión: el vástago lo devuelve el muelle, frenado por el rozamiento (suponemos el mismo que en el avance):</p>
+<p class="formula-bloque">\[F_{retroceso}=F_{M}-F_{R}=400\ \text{N}-\text{93,5}\ \text{N}=\text{306,5}\ \text{N}\]</p>
+<p><strong>Resultado:</strong> el vástago empuja con 1 065,1 N al final del avance y empieza a retroceder con 306,5 N. Si el enunciado diera el muelle como un porcentaje de la fuerza teórica, se calcula igual que el rozamiento: F<sub>M</sub> = porcentaje · F<sub>T</sub>, la fuerza teórica de avance.</p>
+</div>
+</div>
+<h1>Elegir un compresor</h1>
+<p>En algunos problemas hay que elegir, de una tabla, el compresor adecuado y justificar la elección. Un compresor se elige por dos datos:</p>
+<ul>
+<li><strong>Presión máxima:</strong> tiene que superar la presión de trabajo que necesita la instalación.</li>
+<li><strong>Caudal:</strong> los fabricantes dan el <strong>caudal de aire aspirado</strong>, que es el aire que el compresor toma de la atmósfera, medido en condiciones normales. Por eso se compara con el consumo de la instalación <strong>en condiciones normales</strong>, nunca con el caudal a la presión de trabajo.</li>
+</ul>
+<p>Entre los compresores que cumplen las dos condiciones se elige el más pequeño, pero dejando algo de margen: un compresor real da algo menos aire del que aspira y no debe trabajar sin parar. Uno mucho mayor, en cambio, cuesta más y gasta más energía sin necesidad.</p>
+<div class="bloque bloque-resuelto"><p class="marco-titulo">Ejemplo resuelto. Elegir el compresor de una estación de marcado</p>
+<p>Una estación de marcado de piezas usa un cilindro de doble efecto que tiene que empujar con 1 000 N en el avance. El émbolo mide 40 mm, el vástago 16 mm y la carrera 150 mm, y el cilindro completa 25 ciclos por minuto. El rozamiento es despreciable.</p>
+<p><strong>a)</strong> Calcula la presión mínima de trabajo.</p>
+<p><strong>b)</strong> Si la red se regula a 8 bar, calcula el consumo de aire en condiciones normales.</p>
+<p><strong>c)</strong> Elige uno de estos compresores y justifica la elección:</p>
+<table border="1" style="margin-left: auto; margin-right: auto;" class="exe-table">
+<thead>
+<tr>
+<td style="text-align: center;"><strong>Modelo</strong></td>
+<td style="text-align: center;"><strong>Presión máx. (bar)</strong></td>
+<td style="text-align: center;"><strong>Caudal aspirado (l/min)</strong></td>
+</tr>
+</thead>
+<tbody>
+<tr><td style="text-align: center;">A</td><td style="text-align: center;">10</td><td style="text-align: center;">60</td></tr>
+<tr><td style="text-align: center;">B</td><td style="text-align: center;">7</td><td style="text-align: center;">150</td></tr>
+<tr><td style="text-align: center;">C</td><td style="text-align: center;">10</td><td style="text-align: center;">110</td></tr>
+<tr><td style="text-align: center;">D</td><td style="text-align: center;">12</td><td style="text-align: center;">400</td></tr>
+</tbody>
+</table>
+<p><strong><em>Solución</em></strong></p>
+<p><strong>a)</strong> Sin rozamiento, toda la fuerza teórica de avance está disponible, así que la presión mínima es la que da justo 1 000 N:</p>
+<p class="formula-bloque">\[S_{av}=\frac{\pi·\text{0,04}^{2}\ \text{m}^{2}}{4}=\text{1,2566}\cdot 10^{-3}\ \text{m}^{2}\]</p>
+<p class="formula-bloque">\[p_{min}=\frac{F}{S_{av}}=\frac{\text{1 000}\ \text{N}}{\text{1,2566}\cdot 10^{-3}\ \text{m}^{2}}=\text{7,96}\cdot 10^{5}\ \text{Pa}\]</p>
+<p>Es decir, 7,96 bar de presión relativa. Regulando la red a 8 bar, el cilindro alcanza los 1 000 N.</p>
+<p><strong>b)</strong> Volumen de aire de un ciclo (una embolada completa de doble efecto):</p>
+<p class="formula-bloque">\[V_{embolada}=\frac{\pi·(2D^{2}-d^{2})}{4}·L\]</p>
+<p class="formula-bloque">\[V_{embolada}=\frac{\pi·(2·\text{0,04}^{2}-\text{0,016}^{2})\ \text{m}^{2}}{4}·\text{0,15}\ \text{m}\]</p>
+<p class="formula-bloque">\[V_{embolada}=\text{3,468}\cdot 10^{-4}\ \text{m}^{3}=\text{0,3468}\ \text{l}\]</p>
+<p class="formula-bloque">\[Q_{trabajo}=\text{0,3468}\ \tfrac{\text{l}}{\text{ciclo}}·25\ \tfrac{\text{ciclos}}{\text{min}}=\text{8,67}\ \text{l/min}\]</p>
+<p class="formula-bloque">\[Q_{cn}=\text{8,67}\ \tfrac{\text{l}}{\text{min}}·\frac{8+1}{1}=\text{78,0}\ \text{l/min}\]</p>
+<p><strong>c)</strong> El compresor tiene que dar al menos 8 bar y aspirar al menos 78,0 l/min:</p>
+<ul>
+<li><strong>A:</strong> llega a 10 bar, pero sus 60 l/min no cubren los 78,0 l/min. No vale.</li>
+<li><strong>B:</strong> le sobra caudal, pero solo llega a 7 bar, menos de los 8 que hacen falta. No vale.</li>
+<li><strong>C:</strong> 10 bar &gt; 8 bar y 110 l/min &gt; 78,0 l/min. Cumple las dos condiciones, con margen.</li>
+<li><strong>D:</strong> también cumple, pero da unas cinco veces el caudal necesario: está sobredimensionado, y costaría y gastaría más sin necesidad.</li>
+</ul>
+<p><strong>Resultado:</strong> p<sub>min</sub> = 7,96·10<sup>5</sup> Pa (red a 8 bar); Q<sub>cn</sub> = 78,0 l/min; se elige el compresor <strong>C</strong>, el más pequeño que cumple presión y caudal, con un margen de unos 32 l/min.</p>
 </div>
 </div>
 </div>
