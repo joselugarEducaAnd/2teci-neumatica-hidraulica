@@ -248,32 +248,78 @@
 <div class="box-content">
 <div id="idevice-msbkixks-ecrze7tzr" class="idevice_node text" data-idevice-path="../idevices/text/" data-idevice-type="text" data-idevice-component-type="json" data-idevice-json-data="{&quot;ideviceId&quot;:&quot;idevice-msbkixks-ecrze7tzr&quot;}">
 <p>Los fluidos cumplen una serie de principios físicos que nos permiten calcular cómo será su evolución y el valor de algunas de sus propiedades a partir de otras. Algunos de estos principios son de aplicación para cualquier tipo de fluido, pero otros son exclusivos de líquidos (pues requieren que la densidad sea constante) o de gases.</p>
-<p>En esta sección veremos algunos principios físicos propios de los gases:</p>
-<div class="exe-fx exe-tabs">
-<h2>Ley de Boyle-Mariott</h2>
-<p>Si consideramos un <strong>gas perfecto</strong> encerrado en un cilindro en el que provocamos una expansión <strong>isotérmica</strong>, es decir, a temperatura constante, se cumple.</p>
-<div class="marco-formula"><p class="formula-bloque">\[p_{1}·V_{1}=p_{2}·V_{2}=k\]</p></div>
-<h2>Ley de Charles</h2>
-<p>Si consideramos un <strong>gas perfecto</strong> encerrado en un cilindro en el que provocamos una expansión <strong>isobárica</strong>, es decir, a presión constante, se cumple:</p>
-<div class="marco-formula"><p class="formula-bloque">\[\frac{V_{1}}{T_{1}}=\frac{V_{2}}{T_{2}}=k\]</p></div>
-<h2>Ley de Gay-Lussac</h2>
-<p>Esta ley establece que la presión de un volumen fijo de un gas es directamente proporcional a la temperatura. Es decir, en un <strong>gas ideal</strong> que sufre una transformación <strong>isócora</strong>, es decir, a volumen constante, se cumple:</p>
-<div class="marco-formula"><p class="formula-bloque">\[\frac{p_{1}}{T_{1}}=\frac{p_{2}}{T_{2}}=k\]</p></div>
+<p>En esta sección veremos algunos principios físicos propios de los gases. Antes, una regla que vale para todas estas leyes:</p>
+<div class="bloque bloque-nota"><p class="marco-titulo">Leyes de los gases: presión absoluta y temperatura en kelvin</p>
+<p>Las leyes de los gases relacionan la presión que tiene realmente el gas con su volumen y su temperatura. Por eso, cada vez que apliques una de ellas:</p>
+<ul>
+<li>La <strong>presión</strong> tiene que ser <strong>absoluta</strong>. Un manómetro marca la presión relativa (manométrica), así que, antes de usar la ley, le sumas la presión atmosférica: \(p_{abs}=p_{man}+p_{atm}\). Si el problema te pregunta qué marcará el manómetro, al final se la vuelves a restar.</li>
+<li>La <strong>temperatura</strong> tiene que estar en <strong>kelvin</strong>: \(T\ (\text{K})=t\ (\text{°C})+\text{273,15}\), donde \(t\) es la temperatura en grados Celsius.</li>
+</ul>
+<p>¿Por qué no vale la lectura del manómetro? Piensa en una rueda desinflada: su manómetro marca 0 bar, pero dentro sigue habiendo aire que empuja con la presión atmosférica. Si metieras ese 0 como presión en una ley de los gases, al comprimir ese aire la ley te daría un volumen cero, lo cual es absurdo. Con los grados Celsius pasa lo mismo: el aire a 0 °C no tiene «temperatura cero», y con temperaturas bajo cero las fórmulas pueden dar volúmenes negativos.</p>
+<p>Salvo que el enunciado diga otra cosa, en los problemas tomaremos \(p_{atm}=1\ \text{bar}=10^{5}\ \text{Pa}\).</p>
 </div>
-<p>Combinando estas leyes o principios, podemos obtener la <strong>ecuación de los gases perfectos</strong>, que es la siguiente:</p>
+<div class="exe-fx exe-tabs">
+<h2>Ley de Boyle-Mariotte</h2>
+<p>Si consideramos una cantidad fija de <strong>gas perfecto</strong> encerrada en un cilindro en el que provocamos una expansión o una compresión <strong>isotérmica</strong>, es decir, a temperatura constante, se cumple:</p>
+<div class="marco-formula"><p class="formula-bloque">\[p_{1}·V_{1}=p_{2}·V_{2}=k\]</p></div>
+<p>Las presiones \(p_{1}\) y \(p_{2}\) son <strong>absolutas</strong>, y \(k\) es una constante (cada ley tiene la suya). Si la presión absoluta se duplica, el volumen se reduce a la mitad.</p>
+<h2>Ley de Charles</h2>
+<p>Si consideramos una cantidad fija de <strong>gas perfecto</strong> encerrada en un cilindro en el que provocamos una expansión o una compresión <strong>isobárica</strong>, es decir, a presión constante, se cumple:</p>
+<div class="marco-formula"><p class="formula-bloque">\[\frac{V_{1}}{T_{1}}=\frac{V_{2}}{T_{2}}=k\]</p></div>
+<p>Las temperaturas \(T_{1}\) y \(T_{2}\) van en <strong>kelvin</strong>. Si la temperatura absoluta se duplica, el volumen también se duplica.</p>
+<h2>Ley de Gay-Lussac</h2>
+<p>Esta ley establece que la presión de una cantidad fija de gas encerrada en un volumen fijo es directamente proporcional a su temperatura. Es decir, en un <strong>gas perfecto</strong> que sufre una transformación <strong>isócora</strong> (a volumen constante), se cumple:</p>
+<div class="marco-formula"><p class="formula-bloque">\[\frac{p_{1}}{T_{1}}=\frac{p_{2}}{T_{2}}=k\]</p></div>
+<p>Las presiones van en valor <strong>absoluto</strong> y las temperaturas, en <strong>kelvin</strong>. Esta ley explica, por ejemplo, por qué sube la presión de un depósito cerrado cuando se calienta.</p>
+</div>
+<h3>Ecuación general de los gases</h3>
+<p>Muchas veces cambian a la vez la presión, el volumen y la temperatura del gas. Para una misma cantidad de gas, las tres leyes anteriores se resumen en una sola, la <strong>ecuación general de los gases</strong>:</p>
+<div class="marco-formula"><p class="formula-bloque">\[\frac{p_{1}·V_{1}}{T_{1}}=\frac{p_{2}·V_{2}}{T_{2}}\]</p></div>
+<p>Como siempre, con presiones absolutas y temperaturas en kelvin. Las tres leyes anteriores son casos particulares de esta ecuación: si la temperatura no cambia (\(T_{1}=T_{2}\)), se simplifica y queda la ley de Boyle-Mariotte; si no cambia la presión, la de Charles; y si no cambia el volumen, la de Gay-Lussac. Así que, si recuerdas la ecuación general, te basta con tachar en ella lo que se mantenga constante.</p>
+<h3>Ecuación de los gases perfectos</h3>
+<p>Para una cantidad fija de gas, el cociente \(p·V/T\) no cambia. Su valor depende de cuánto gas haya: es \(n·R\). Así se obtiene la <strong>ecuación de los gases perfectos</strong>:</p>
 <div class="marco-formula"><p class="formula-bloque">\[p·V=n·R·T\]</p></div>
 <p>Donde:</p>
 <ul>
-<li><strong>p:</strong> presión, en atmósferas (<strong>atm</strong>) o en pascales (<strong>Pa</strong>)</li>
+<li><strong>p:</strong> presión absoluta, en atmósferas (<strong>atm</strong>) o en pascales (<strong>Pa</strong>)</li>
 <li><strong>V:</strong> volumen, en litros (<strong>l</strong>) o en metros cúbicos (<strong>m<sup>3</sup></strong>)</li>
 <li><strong>n:</strong> número de moles del gas, en moles (<strong>mol</strong>)</li>
-<li><strong>T:</strong> temperatura, en kelvins (<strong>K</strong>)</li>
+<li><strong>T:</strong> temperatura, en kelvin (<strong>K</strong>)</li>
 <li><strong>R</strong>: constante de los gases. Dependiendo de las unidades utilizadas valdrá:
 <ul>
-<li><strong>\(\text{0,082}\ \frac{atm·l}{K·mol}\)&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</strong><strong>\(\text{8,314}\ \frac{J}{K·mol}\)</strong></li>
+<li><strong>\(\text{0,082}\ \frac{\text{atm·l}}{\text{K·mol}}\)</strong> si la presión va en atmósferas y el volumen en litros.</li>
+<li><strong>\(\text{8,314}\ \frac{\text{J}}{\text{K·mol}}\)</strong> si la presión va en pascales y el volumen en metros cúbicos (1 J = 1 Pa·m<sup>3</sup>).</li>
+<li>Si te dan la presión en bar, pásala antes a una de esas unidades: 1 bar = 10<sup>5</sup> Pa, y 1 atm = 1,01325 bar.</li>
 </ul>
 </li>
 </ul>
+<div class="bloque bloque-resuelto"><p class="marco-titulo">Ejemplo resuelto. Un depósito de aire que se calienta</p>
+<p>El depósito de un compresor de taller tiene 100 l de capacidad. Con el aire de su interior a 15 °C, el manómetro marca 5 bar. El compresor está parado y la llave cerrada, pero el depósito está junto a un horno de secado y el aire se calienta hasta 40 °C.</p>
+<p><strong>a)</strong> ¿Qué presión marca ahora el manómetro?</p>
+<p><strong>b)</strong> ¿Qué volumen ocuparía todo ese aire a la presión atmosférica y a 20 °C?</p>
+<p><strong><em>Solución</em></strong></p>
+<p><strong>Datos, en las unidades que piden las leyes.</strong> El manómetro marca presión relativa: para pasarla a absoluta le sumamos la atmosférica. Las temperaturas, a kelvin.</p>
+<p class="formula-bloque">\[p_{1}=p_{man,1}+p_{atm}\]</p>
+<p class="formula-bloque">\[p_{1}=5\ \text{bar}+1\ \text{bar}=6\ \text{bar}\]</p>
+<p class="formula-bloque">\[T_{1}=15+\text{273,15}=\text{288,15}\ \text{K}\]</p>
+<p class="formula-bloque">\[T_{2}=40+\text{273,15}=\text{313,15}\ \text{K}\]</p>
+<p><strong>a)</strong> El aire sigue encerrado en el depósito, así que su volumen no cambia: es una transformación a volumen constante y se aplica la ley de Gay-Lussac.</p>
+<p class="formula-bloque">\[\frac{p_{1}}{T_{1}}=\frac{p_{2}}{T_{2}}\;\Rightarrow\;p_{2}=p_{1}·\frac{T_{2}}{T_{1}}\]</p>
+<p class="formula-bloque">\[p_{2}=6\ \text{bar}·\frac{\text{313,15}\ \text{K}}{\text{288,15}\ \text{K}}\]</p>
+<p class="formula-bloque">\[p_{2}=\text{6,52}\ \text{bar}\]</p>
+<p>La ley da la presión absoluta. El manómetro marca la relativa, así que le restamos la atmosférica:</p>
+<p class="formula-bloque">\[p_{man,2}=p_{2}-p_{atm}\]</p>
+<p class="formula-bloque">\[p_{man,2}=\text{6,52}\ \text{bar}-1\ \text{bar}=\text{5,52}\ \text{bar}\]</p>
+<p><strong>Resultado:</strong> el manómetro marca 5,52 bar.</p>
+<p>Si hubieras metido en la ley la lectura del manómetro y los grados Celsius, te saldría 5 · 40/15 = 13,3 bar: el manómetro pasaría de 5 a más de 13 bar por calentar el aire 25 grados, y eso no ocurre. <strong>En las leyes de los gases, presión absoluta y temperatura en kelvin, siempre.</strong></p>
+<p><strong>b)</strong> Ahora cambian a la vez la presión y la temperatura, así que usamos la ecuación general. Partimos del estado inicial del depósito, porque es el mismo aire y sus datos son exactos. «A la presión atmosférica» significa presión manométrica 0, es decir, \(p_{3}=1\ \text{bar}\) absoluto; y \(T_{3}=20+\text{273,15}=\text{293,15}\ \text{K}\).</p>
+<p class="formula-bloque">\[\frac{p_{1}·V_{1}}{T_{1}}=\frac{p_{3}·V_{3}}{T_{3}}\]</p>
+<p class="formula-bloque">\[V_{3}=V_{1}·\frac{p_{1}}{p_{3}}·\frac{T_{3}}{T_{1}}\]</p>
+<p class="formula-bloque">\[V_{3}=100\ \text{l}·\frac{6\ \text{bar}}{1\ \text{bar}}·\frac{\text{293,15}\ \text{K}}{\text{288,15}\ \text{K}}\]</p>
+<p class="formula-bloque">\[V_{3}=\text{610,41}\ \text{l}\]</p>
+<p><strong>Resultado:</strong> ese aire ocuparía 610,41 l, unos 0,61 m<sup>3</sup>. Puedes comprobarlo partiendo del estado a 40 °C con \(p_{2}\) con más decimales (6,5206 bar): sale lo mismo.</p>
+</div>
+<p>Para practicar las leyes de los gases tienes los problemas 25 a 28 de la <a href="../content/resources/coleccion_cilindros_neumaticos.pdf" target="_blank" rel="noopener noreferrer" download="coleccion_cilindros_neumaticos.pdf">colección de problemas de cilindros neumáticos (PDF)</a>, en su apartado «Leyes de los gases y presión absoluta».</p>
 </div>
 </div>
 </article><article id="block-msbkixks-mwsq9l3yt" class="box">
@@ -287,7 +333,7 @@
 <p>En esta sección vamos a estudiar algunos principios que se pueden aplicar directamente a los <strong>líquidos</strong>. Son los siguientes:</p>
 <div class="exe-fx exe-tabs">
 <h2>Ley de continuidad</h2>
-<p>Considerando a los líquidos como <strong>incomprensibles</strong> y con <strong>densidades constantes</strong>, la ley de continuidad nos dice que <strong>por cada sección de un tubo pasará siempre el mismo caudal</strong>.</p>
+<p>Considerando a los líquidos como <strong>incompresibles</strong> y con <strong>densidades constantes</strong>, la ley de continuidad nos dice que <strong>por cada sección de un tubo pasará siempre el mismo caudal</strong>.</p>
 <p><img src="../content/resources/continuidad.png" width="401" height="163" style="display: block; margin-left: auto; margin-right: auto;"></p>
 <p>En efecto, los caudales serán: \(Q_{1}=\frac{V_{1}}{t}\) y \(Q_{2}=\frac{V_{2}}{t}\).</p>
 <p>Como el líquido es incompresible, V<sub>1</sub> = V<sub>2</sub>. Por lo tanto, <strong>Q<sub>1</sub> = Q<sub>2</sub></strong>.</p>
@@ -295,7 +341,7 @@
 <p>Por lo tanto, podemos concluir que:</p>
 <div class="marco-formula"><p class="formula-bloque">\[v_{1}·S_{1}=v_{2}·S_{2}\]</p></div>
 <h2>Principio de Pascal</h2>
-<p>La <strong>presión</strong> aplicada a un <strong>fluido confinado</strong> se transmite íntegramente y por igual en todas las direcciones.</p>
+<p>La <strong>presión</strong> aplicada a un <strong>fluido confinado</strong> se transmite íntegramente y por igual en todas las direcciones.</p>
 <p>Este principio se utiliza en la llamada <strong>prensa hidráulica</strong>, que es un dispositivo con dos cilindros de secciones diferentes S<sub>1</sub> y S<sub>2</sub> unidos por un conducto y rellenos de un fluido hidráulico:</p>
 <p><img src="../content/resources/prensa-hid.png" alt="" width="350" height="210" style="display: block; margin-left: auto; margin-right: auto;"></p>
 <p>El principio de Pascal nos dice que la presión en todos los puntos del fluido es la misma, por lo que \(p_{1}=p_{2}\). Por lo tanto, teniendo en cuenta la definición de presión:</p>
@@ -310,7 +356,7 @@
 <div class="marco-formula"><p class="formula-bloque">\[l_{1}·S_{1}=l_{2}·S_{2}\]</p></div>
 <p>Donde l<sub>1</sub> y l<sub>2</sub> son los recorridos del cilindro 1 y 2, respectivamente.</p>
 <h3>Otras aplicaciones del Principio de Pascal</h3>
-<p>Además de la <strong>prensa hidráulica</strong>, el principo de Pascal también tiene otras aplicaciones importantes, como:</p>
+<p>Además de la <strong>prensa hidráulica</strong>, el principio de Pascal también tiene otras aplicaciones importantes, como:</p>
 <ul>
 <li><strong>Sistemas de frenado:</strong> estos sistemas usan el principio de Pascal para transmitir la fuerza de frenado a los neumáticos. Al presionar el pedal del freno, se genera una presión que se transmite por un sistema de tubos con líquido de frenos a los neumáticos, lo que los hace frenar. Debido al principio de Pascal, cuando se aplica presión en un lado del sistema, se aplica la misma presión en los neumáticos.</li>
 <li><strong>Sistemas de riego:</strong> estos sistemas usan presión para impulsar el agua a través de tubos a los campos de cultivo, lo que permite regar de forma uniforme. Debido al principio de Pascal, el agua se mantiene a la misma presión en todo el sistema, independientemente de la altura a la que se encuentre.</li>
@@ -332,7 +378,7 @@
 </ul>
 <h2>Teorema de Bernoulli</h2>
 <p>El teorema de Bernoulli consiste en aplicar el principio de conservación de la energía al flujo de un fluido a través de un conducto.</p>
-<p>En el caso más general, consideramos un conducto con sección variable y altura también variable como el def la figura:</p>
+<p>En el caso más general, consideramos un conducto con sección variable y altura también variable como el de la figura:</p>
 <p><img src="../content/resources/bernoulli.png" alt="" width="500" height="346" style="display: block; margin-left: auto; margin-right: auto;"></p>
 <p>La energía total del fluido es debida a varios efectos:</p>
 <ul>
@@ -359,7 +405,7 @@
 <ul>
 <li><strong>Atomizadores:</strong>&nbsp;dispositivos como los pulverizadores de perfume utilizan el efecto Venturi. Al presionar el pulverizador, se acelera el aire, disminuyendo su presión y succionando el líquido, que se mezcla con el aire y se dispersa en forma de pequeñas gotas.</li>
 <li><strong>Fertirrigación:</strong>&nbsp;un sistema por el cual se disuelve de forma más efectiva un fertilizante en agua para poder regar. No se produce una disolución en sí, sino una inyección directa del soluto en el disolvente, el agua. Lo veremos más adelante al hablar del tubo Venturi.</li>
-<li><strong>Sistemas de aireación:</strong>&nbsp;En acuarios y sistemas de cultivo hidropónicos, se utilizan dispositivos basados en el efecto Venturi para introducir aire) en el agua.</li>
+<li><strong>Sistemas de aireación:</strong>&nbsp;En acuarios y sistemas de cultivo hidropónicos, se utilizan dispositivos basados en el efecto Venturi para introducir aire en el agua.</li>
 <li><strong>Medición de flujos:</strong>&nbsp;Los caudalímetros basados en el principio Venturi miden el caudal de un fluido en un conducto basándose en la variación de presión.</li>
 </ul>
 </div>
@@ -376,7 +422,7 @@
 </button></header>
 <div class="box-content">
 <div id="idevice-msbkixks-n13w3x1k3" class="idevice_node text" data-idevice-path="../idevices/text/" data-idevice-type="text" data-idevice-component-type="json" data-idevice-json-data="{&quot;ideviceId&quot;:&quot;idevice-msbkixks-n13w3x1k3&quot;}">
-<p>Veintiséis problemas sobre los principios que gobiernan los circuitos hidráulicos, con sus resultados: principio de Pascal, ecuación de continuidad, teorema de Bernoulli, efecto Venturi, número de Reynolds y potencia hidráulica.</p><p><a href="../content/resources/coleccion_hidraulica.pdf" target="_blank" rel="noopener noreferrer" download="coleccion_hidraulica.pdf">Colección de problemas de hidráulica (PDF)</a></p>
+<p>Veintisiete problemas sobre los principios que gobiernan los circuitos hidráulicos, con sus resultados: principio de Pascal, ecuación de continuidad, teorema de Bernoulli, efecto Venturi, número de Reynolds y potencia hidráulica.</p><p><a href="../content/resources/coleccion_hidraulica.pdf" target="_blank" rel="noopener noreferrer" download="coleccion_hidraulica.pdf">Colección de problemas de hidráulica (PDF)</a></p>
 </div>
 </div>
 </article>
