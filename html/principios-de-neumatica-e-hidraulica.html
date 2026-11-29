@@ -129,6 +129,7 @@
 </ul>
 <p>En los <strong>fluidos gaseosos</strong>, como el aire utilizado en las instalaciones neumáticas, <strong>la densidad podrá variar mucho</strong> dependiendo de las condiciones de trabajo del gas (en particular, de su presión), ya que <strong>los gases son compresibles</strong> (al aumentar la presión, disminuyen su volumen)</p>
 <p>En los <strong>fluidos líquidos</strong>, como los aceites de las instalaciones oleohidráulicas, para las condiciones de trabajo <strong>la densidad</strong> no sufrirá variaciones medibles, por lo que <strong>se considerará constante</strong> en toda la instalación. <strong>Los fluidos líquidos son incompresibles</strong> en nuestro análisis.</p>
+<p>A veces la densidad de un líquido se da como <strong>densidad relativa</strong>: el número de veces que es más denso que el agua, cuya densidad es 1 000 kg/m<sup>3</sup>. No tiene unidades. Por ejemplo, un aceite de densidad relativa 0,9 tiene ρ = 0,9 · 1 000 kg/m<sup>3</sup> = 900 kg/m<sup>3</sup>.</p>
 <h2>Presión</h2>
 <p>Representa la fuerza F ejercida sobre una superficie S:</p>
 <div class="marco-formula"><p class="formula-bloque">\[p =\frac{ F}{S}\]</p></div>
@@ -243,7 +244,7 @@
 <li><strong>V:</strong> volumen de fluido que atraviesa la sección, en metros cúbicos (<strong>m<sup>3</sup></strong>)</li>
 <li><strong>t:</strong> tiempo considerado, en segundos (<strong>s</strong>)</li>
 </ul>
-<p>En ocasiones, por conveniencia, el caudal se expresa en unidades que no son del SI. En concreto, es frecuente utilizar l/s, l/min o m<sup>3</sup>/h.</p>
+<p>En ocasiones, por conveniencia, el caudal se expresa en unidades que no son del SI. En concreto, es frecuente utilizar L/s, L/min o m<sup>3</sup>/h.</p>
 <p>Cuando el fluido se desplaza por una tubería de sección transversal S y se mueve a una velocidad constante, podemos expresar el caudal en función de la velocidad que lleva el fluido por la tubería:</p>
 <p><img src="../content/resources/caudal-sv.jpeg" width="499" height="235" style="display: block; margin-left: auto; margin-right: auto;"></p>
 <p class="formula-bloque">\[Q=\frac{V}{t}=\frac{S·L}{t}=S·v\]</p>
@@ -322,14 +323,14 @@
 <li><strong>T:</strong> temperatura, en kelvin (<strong>K</strong>)</li>
 <li><strong>R</strong>: constante de los gases. Dependiendo de las unidades utilizadas valdrá:
 <ul>
-<li><strong>\(\text{0,082}\ \frac{\text{atm·l}}{\text{K·mol}}\)</strong> si la presión va en atmósferas y el volumen en litros.</li>
+<li><strong>\(\text{0,082}\ \frac{\text{atm·L}}{\text{K·mol}}\)</strong> si la presión va en atmósferas y el volumen en litros.</li>
 <li><strong>\(\text{8,314}\ \frac{\text{J}}{\text{K·mol}}\)</strong> si la presión va en pascales y el volumen en metros cúbicos (1 J = 1 Pa·m<sup>3</sup>).</li>
 <li>Si te dan la presión en bar, pásala antes a una de esas unidades: 1 bar = 10<sup>5</sup> Pa, y 1 atm = 1,01325 bar.</li>
 </ul>
 </li>
 </ul>
 <div class="bloque bloque-resuelto"><p class="marco-titulo">Ejemplo resuelto. Un depósito de aire que se calienta</p>
-<p>El depósito de un compresor de taller tiene 100 l de capacidad. Con el aire de su interior a 15 °C, el manómetro marca 5 bar. El compresor está parado y la llave cerrada, pero el depósito está junto a un horno de secado y el aire se calienta hasta 40 °C.</p>
+<p>El depósito de un compresor de taller tiene 100 L de capacidad. Con el aire de su interior a 15 °C, el manómetro marca 5 bar. El compresor está parado y la llave cerrada, pero el depósito está junto a un horno de secado y el aire se calienta hasta 40 °C.</p>
 <p><strong>a)</strong> ¿Qué presión marca ahora el manómetro?</p>
 <p><strong>b)</strong> ¿Qué volumen ocuparía todo ese aire a la presión atmosférica y a 20 °C?</p>
 <p><strong><em>Solución</em></strong></p>
@@ -350,9 +351,9 @@
 <p><strong>b)</strong> Ahora cambian a la vez la presión y la temperatura, así que usamos la ecuación general. Partimos del estado inicial del depósito, porque es el mismo aire y sus datos son exactos. «A la presión atmosférica» significa presión manométrica 0, es decir, \(p_{3}=1\ \text{bar}\) absoluto; y \(T_{3}=20+\text{273,15}=\text{293,15}\ \text{K}\).</p>
 <p class="formula-bloque">\[\frac{p_{1}·V_{1}}{T_{1}}=\frac{p_{3}·V_{3}}{T_{3}}\]</p>
 <p class="formula-bloque">\[V_{3}=V_{1}·\frac{p_{1}}{p_{3}}·\frac{T_{3}}{T_{1}}\]</p>
-<p class="formula-bloque">\[V_{3}=100\ \text{l}·\frac{6\ \text{bar}}{1\ \text{bar}}·\frac{\text{293,15}\ \text{K}}{\text{288,15}\ \text{K}}\]</p>
-<p class="formula-bloque">\[V_{3}=\text{610,41}\ \text{l}\]</p>
-<p><strong>Resultado:</strong> ese aire ocuparía 610,41 l, unos 0,61 m<sup>3</sup>. Puedes comprobarlo partiendo del estado a 40 °C con \(p_{2}\) con más decimales (6,5206 bar): sale lo mismo.</p>
+<p class="formula-bloque">\[V_{3}=100\ \text{L}·\frac{6\ \text{bar}}{1\ \text{bar}}·\frac{\text{293,15}\ \text{K}}{\text{288,15}\ \text{K}}\]</p>
+<p class="formula-bloque">\[V_{3}=\text{610,41}\ \text{L}\]</p>
+<p><strong>Resultado:</strong> ese aire ocuparía 610,41 L, unos 0,61 m<sup>3</sup>. Puedes comprobarlo partiendo del estado a 40 °C con \(p_{2}\) con más decimales (6,5206 bar): sale lo mismo.</p>
 </div>
 <p>Para practicar las leyes de los gases tienes los problemas 25 a 28 de la <a href="../content/resources/coleccion_cilindros_neumaticos.pdf" target="_blank" rel="noopener noreferrer" download="coleccion_cilindros_neumaticos.pdf">colección de problemas de cilindros neumáticos (PDF)</a>, en su apartado «Leyes de los gases y presión absoluta».</p>
 </div>
@@ -376,7 +377,7 @@
 <p>Por lo tanto, podemos concluir que:</p>
 <div class="marco-formula"><p class="formula-bloque">\[v_{1}·S_{1}=v_{2}·S_{2}\]</p></div>
 <div class="bloque bloque-resuelto"><p class="marco-titulo">Ejemplo resuelto. Caudal y velocidad en un estrechamiento</p>
-<p>Por una tubería horizontal de 9 cm de diámetro circula agua a 1,6 m/s. Más adelante, la tubería se estrecha hasta 6 cm de diámetro. Calcula el caudal, en l/s y en l/min, y la velocidad del agua en el estrechamiento.</p>
+<p>Por una tubería horizontal de 9 cm de diámetro circula agua a 1,6 m/s. Más adelante, la tubería se estrecha hasta 6 cm de diámetro. Calcula el caudal, en L/s y en L/min, y la velocidad del agua en el estrechamiento.</p>
 <p><strong><em>Solución</em></strong></p>
 <p><strong>Secciones</strong>, con \(S=\pi·D^{2}/4\) y los diámetros en metros:</p>
 <p class="formula-bloque">\[S_{1}=\frac{\pi·\text{0,09}^{2}\ \text{m}^{2}}{4}=\text{6,362}\cdot 10^{-3}\ \text{m}^{2}\]</p>
@@ -384,11 +385,11 @@
 <p><strong>Caudal</strong>, con los datos del tramo ancho:</p>
 <p class="formula-bloque">\[Q=S_{1}·v_{1}=\text{6,362}\cdot 10^{-3}\ \text{m}^{2}·\text{1,6}\ \text{m/s}\]</p>
 <p class="formula-bloque">\[Q=\text{1,0179}\cdot 10^{-2}\ \text{m}^{3}/\text{s}\]</p>
-<p>Como 1 m<sup>3</sup> = 1 000 l, son 10,18 l/s, y multiplicando por 60, 610,7 l/min.</p>
+<p>Como 1 m<sup>3</sup> = 1 000 L, son 10,18 L/s, y multiplicando por 60, 610,7 L/min.</p>
 <p><strong>Velocidad en el estrechamiento.</strong> Por la ley de continuidad, el mismo caudal pasa por la sección estrecha:</p>
 <p class="formula-bloque">\[v_{2}=\frac{Q}{S_{2}}=\frac{\text{1,0179}\cdot 10^{-2}\ \text{m}^{3}/\text{s}}{\text{2,827}\cdot 10^{-3}\ \text{m}^{2}}=\text{3,6}\ \text{m/s}\]</p>
 <p>Con tuberías circulares hay un atajo: como las secciones van con el diámetro al cuadrado, \(v_{2}=v_{1}·(D_{1}/D_{2})^{2}=\text{1,6}·(9/6)^{2}=\text{1,6}·\text{2,25}=\text{3,6}\ \text{m/s}\).</p>
-<p><strong>Resultado:</strong> Q = 10,18 l/s = 610,7 l/min; en el estrechamiento el agua va a 3,6 m/s, más deprisa porque la sección es menor.</p>
+<p><strong>Resultado:</strong> Q = 10,18 L/s = 610,7 L/min; en el estrechamiento el agua va a 3,6 m/s, más deprisa porque la sección es menor.</p>
 </div>
 <h2>Principio de Pascal</h2>
 <p>La <strong>presión</strong> aplicada a un <strong>fluido confinado</strong> se transmite íntegramente y por igual en todas las direcciones.</p>
@@ -428,7 +429,7 @@
 <p>Además de la <strong>prensa hidráulica</strong>, el principio de Pascal se aprovecha siempre que un líquido encerrado transmite la presión de un émbolo pequeño, o de una bomba, a un émbolo o un cilindro mayor:</p>
 <ul>
 <li><strong>Frenos hidráulicos:</strong> al pisar el pedal, un émbolo pequeño (la bomba de freno) presiona el líquido de frenos. Esa presión llega por los tubos, con el mismo valor, a los émbolos de cada rueda: los de las pinzas, que aprietan las pastillas contra los discos, o los de los bombines, que empujan las zapatas contra los tambores. Como esos émbolos son mayores que el de la bomba, la fuerza del pie se multiplica.</li>
-<li><strong>Gatos y elevadores hidráulicos de taller:</strong> con una palanca se bombea aceite desde un émbolo pequeño, y el émbolo grande levanta el coche.</li>
+<li><strong>Gatos y elevadores hidráulicos de taller:</strong> con una palanca se bombea aceite desde un émbolo pequeño, y el émbolo grande levanta el coche. La palanca, a su vez, multiplica la fuerza de la mano por la relación entre sus brazos (<strong>ley de la palanca</strong>): la fuerza sobre el émbolo pequeño es la de la mano multiplicada por la distancia del apoyo a la mano y dividida por la distancia del apoyo al émbolo. Si empujas a 40 cm del apoyo y el émbolo está unido a 5 cm, sobre él actúa 8 veces tu fuerza, y el principio de Pascal la multiplica después otra vez.</li>
 <li><strong>Maquinaria de obra y agrícola:</strong> en excavadoras, grúas o tractores, una bomba da presión al aceite y los cilindros hidráulicos la convierten en fuerzas muy grandes.</li>
 </ul>
 <p>Ojo: el principio de Pascal vale para un líquido <strong>encerrado y en reposo</strong>. Si hay diferencias de altura, la presión cambia con la profundidad (lo ves en la pestaña de presión hidrostática), y si el líquido se mueve, cambia también con la velocidad (teorema de Bernoulli).</p>
@@ -512,7 +513,7 @@
 <p class="formula-bloque">\[S=\frac{\pi·\text{0,02}^{2}\ \text{m}^{2}}{4}=\text{3,142}\cdot 10^{-4}\ \text{m}^{2}\]</p>
 <p class="formula-bloque">\[Q=S·v=\text{3,142}\cdot 10^{-4}\ \text{m}^{2}·\text{7,92}\ \text{m/s}\]</p>
 <p class="formula-bloque">\[Q=\text{2,49}\cdot 10^{-3}\ \text{m}^{3}/\text{s}\]</p>
-<p><strong>Resultado:</strong> el agua sale a 7,92 m/s y el grifo da unos 2,49 l/s (1 m<sup>3</sup> = 1 000 l). Es el caso ideal, sin rozamientos y mientras el nivel siga 3,2 m por encima del grifo; un grifo real da algo menos. En ese caso ideal, la velocidad no depende del líquido: es la misma que alcanzaría un objeto al caer libremente desde 3,2 m.</p>
+<p><strong>Resultado:</strong> el agua sale a 7,92 m/s y el grifo da unos 2,49 L/s (1 m<sup>3</sup> = 1 000 L). Es el caso ideal, sin rozamientos y mientras el nivel siga 3,2 m por encima del grifo; un grifo real da algo menos. En ese caso ideal, la velocidad no depende del líquido: es la misma que alcanzaría un objeto al caer libremente desde 3,2 m.</p>
 </div>
 <h2>Efecto Venturi</h2>
 <p>El efecto Venturi consiste en que un&nbsp;fluido en movimiento dentro de un conducto cerrado <strong>disminuye su&nbsp;presión&nbsp;cuando aumenta la&nbsp;velocidad&nbsp;</strong>al pasar por una zona de <strong>sección menor</strong>.</p>
@@ -543,7 +544,7 @@
 <p class="formula-bloque">\[S_{1}=\frac{\pi·\text{0,1}^{2}\ \text{m}^{2}}{4}=\text{7,854}\cdot 10^{-3}\ \text{m}^{2}\]</p>
 <p class="formula-bloque">\[Q=S_{1}·v_{1}=\text{7,854}\cdot 10^{-3}\ \text{m}^{2}·\text{1,890}\ \text{m/s}\]</p>
 <p class="formula-bloque">\[Q=\text{1,484}\cdot 10^{-2}\ \text{m}^{3}/\text{s}\]</p>
-<p><strong>Resultado:</strong> v<sub>1</sub> = 1,890 m/s en la parte ancha y v<sub>2</sub> = 5,25 m/s en la garganta; el caudal es de unos 14,8 l/s (1 m<sup>3</sup> = 1 000 l). Puedes comprobarlo con la garganta: S<sub>2</sub>·v<sub>2</sub> da el mismo caudal.</p>
+<p><strong>Resultado:</strong> v<sub>1</sub> = 1,890 m/s en la parte ancha y v<sub>2</sub> = 5,25 m/s en la garganta; el caudal es de unos 14,8 L/s (1 m<sup>3</sup> = 1 000 L). Puedes comprobarlo con la garganta: S<sub>2</sub>·v<sub>2</sub> da el mismo caudal.</p>
 </div>
 <h3>Ejemplos de aplicación del efecto Venturi</h3>
 <ul>
