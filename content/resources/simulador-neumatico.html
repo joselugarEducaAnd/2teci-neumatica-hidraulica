@@ -1496,7 +1496,7 @@ class ValveAnd extends ComponentBase {
   }
 
   reset () {
-    this.shift = maxShift * 0.5;
+    this.shift = this.maxShift * 0.5;
     this.color1 = defaultColor;
     this.color2 = defaultColor;
     this.color3 = defaultColor;
@@ -4239,7 +4239,7 @@ function closeConfirm() {
 <!-- ====================================================================
      MODIFICACION (IES El Majuelo, 2026-08-24) del Simulador Neumatico de
      Carlos Felix Pardo Martin (Picuino), distribuido bajo licencia GPL v3.
-     Dos cambios, y solo dos:
+     Tres cambios, y solo tres:
        1) Los circuitos del menu «Ejemplos», que el original descarga por
           red, quedan incrustados en este mismo archivo, para que el menu
           funcione sin conexion.
@@ -4248,7 +4248,12 @@ function closeConfirm() {
           circuito en el propio simulador. Aqui el archivo no se llama
           index.html y va empotrado en un iframe, asi que navegar daria un
           404 y sacaria al alumno del material.
-     El simulador no se altera.
+       3) Errata de esta version del original corregida en
+          ValveAnd.reset(): decia «maxShift» en vez de «this.maxShift», y
+          con una valvula AND en el circuito «Simular > Reiniciar» se
+          cortaba a medias. La version actual del repositorio original ya
+          trae la misma correccion.
+     Fuera de esa palabra, el simulador no se altera.
      Codigo fuente original: https://github.com/picuino/neumatic/
      Licencia: https://www.gnu.org/licenses/gpl-3.0.html
      ==================================================================== -->

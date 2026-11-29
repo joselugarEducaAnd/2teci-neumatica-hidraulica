@@ -71,7 +71,7 @@
 <p><strong>Qué mirar mientras simulas:</strong> las tuberías se dibujan en azul cuando tienen presión y en negro cuando están a escape; los manómetros marcan la presión en bar; y el vástago del cilindro avanza y retrocede de verdad, más deprisa o más despacio según lo que haya en el camino del aire.</p>
 <p><strong>Cómo se usa:</strong> en <em>Ejemplos</em> tienes circuitos ya montados. En <em>Dibujar</em> eliges los componentes y los colocas, y con <em>Tubería</em> los unes. <em>Simular → Iniciar</em> pone el circuito en marcha y <em>Simular → Paso</em> lo avanza poco a poco, que es como mejor se entiende. Para accionar un pulsador o una palanca, haz clic encima; con <em>Editar → Opciones</em> cambias, por ejemplo, la apertura de una estranguladora.</p>
 <iframe src="../content/resources/simulador-neumatico.html" title="Simulador de circuitos neumáticos: montaje y simulación de esquemas con símbolos normalizados" width="100%" height="600" loading="lazy" style="border: 1px solid #c6dccd; border-radius: 6px; display: block;"></iframe>
-<p style="font-size: 0.85em;">Simulador Neumático de Carlos Félix Pardo Martín (Picuino), con licencia GNU GPL v3. Se incluye sin alterar su funcionamiento; solo se han incrustado los circuitos de ejemplo para que no necesite conexión. El aviso de licencia y el enlace al código fuente están en su menú <em>Archivo → Sobre…</em>.</p>
+<p style="font-size: 0.85em;">Simulador Neumático de Carlos Félix Pardo Martín (Picuino), con licencia GNU GPL v3. Se incluye con dos retoques: los circuitos de ejemplo van incrustados, para que no necesite conexión, y se ha corregido un pequeño error que impedía reiniciar los circuitos que llevan válvula de simultaneidad. El aviso de licencia y el enlace al código fuente están en su menú <em>Archivo → Sobre…</em>.</p>
 </div>
 </div>
 </article><article id="block-msbkixkt-simneum002" class="box">
@@ -95,8 +95,14 @@
 <h4>Parte B · Resolver</h4>
 <p>Los dos circuitos de esta parte se montan <strong>desde cero</strong>, con <em>Archivo → Nuevo Esquema</em>. No partas de un ejemplo ni de un archivo que te pase otra persona: el propio simulador te lo indica. En la esquina superior derecha del área de dibujo, donde aparecen las coordenadas, hay un recuadro que se ve <strong>verde mientras el circuito sea tuyo</strong> y se vuelve <strong>blanco en cuanto abres un ejemplo o un archivo ajeno</strong>. En estos dos circuitos tiene que quedarse verde. Al corregir se comparan los archivos de toda la clase, y esa marca viaja dentro del archivo.</p>
 <ol start="4">
-<li><strong>La velocidad, al revés.</strong> Monta un cilindro de doble efecto gobernado por una válvula 5/2 y regula su velocidad con estranguladoras para que <strong>salga despacio y entre deprisa</strong>, justo al contrario que el ejemplo de la parte A. Guárdalo con <em>Archivo → Guardar Esquema → Alumno</em> con el nombre <code>p4.txt</code>.</li>
-<li><strong>Mando a dos manos.</strong> Monta un circuito en el que el cilindro solo avance <strong>si se accionan dos pulsadores a la vez</strong>. Guárdalo igual, con el nombre <code>p5.txt</code>.</li>
+<li><strong>La velocidad, al revés.</strong> Monta un cilindro de doble efecto gobernado por una válvula 5/2 y regula su velocidad para que <strong>salga despacio y entre deprisa</strong>, justo al contrario que el ejemplo de la parte A. Guárdalo con <em>Archivo → Guardar Esquema → Alumno</em> con el nombre <code>p4.txt</code>.</li>
+<li><p><strong>Mando a dos manos.</strong> En una prensa, el vástago baja con fuerza suficiente para aplastar una mano. Por eso se gobierna con dos mandos separados que hay que accionar a la vez: si cada mano está en su mando, ninguna puede estar debajo. Monta un circuito con un cilindro de doble efecto que cumpla estas tres condiciones:</p>
+<ul>
+<li>solo avanza si están accionadas <strong>las dos</strong> válvulas de mando; con una sola, no se mueve;</li>
+<li>al llegar al final de su recorrido, <strong>vuelve solo</strong>, sin que tengas que tocar nada;</li>
+<li>las dos válvulas de mando son <em>Válvula 3/2 manual</em>, no pulsadores.</li>
+</ul>
+<p>Lo de las válvulas manuales es por el simulador: con el ratón solo se puede apretar un pulsador cada vez, y en cuanto lo sueltas vuelve a su posición, así que nunca estarían los dos accionados a la vez. Una válvula manual, en cambio, se queda en la posición en que la dejas: acciona una, luego la otra, y ya están las dos. Guárdalo igual, con el nombre <code>p5.txt</code>.</p></li>
 </ol>
 <h4>Parte C · Documentar</h4>
 <p>La plantilla del informe te lleva por los apartados y es la que marca qué hay que entregar: <strong>rellena todos los suyos</strong>, no solo los que se nombran aquí. Para <strong>cada uno de los dos circuitos que has montado</strong> te pide, entre otras cosas:</p>
