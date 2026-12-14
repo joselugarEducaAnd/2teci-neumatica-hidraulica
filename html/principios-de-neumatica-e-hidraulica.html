@@ -173,9 +173,10 @@
 <p>De la tabla anterior se deduce que la presión, expresada en atm, bar y kp/cm<sup>2</sup> nos da unos valores muy aproximados, por lo que, en algunas ocasiones, se pueden aproximar y considerar 1 atm&nbsp;≈ 1 bar&nbsp;≈ 1&nbsp;kp/cm<sup>2</sup></p>
 <p>La presión de un fluido se puede expresar en términos absolutos pero, muchas veces, se expresa <strong>referida al valor de la presión atmosférica</strong>, ya que es la <strong>diferencia con esa presión</strong> la que puede <strong>realizar un trabajo útil neto</strong> (dado que las instalaciones funcionan sumergidas en la atmósfera y no en el vacío). Por tanto, distinguiremos entre:</p>
 <ul>
-<li><strong>Presión absoluta o barométrica (p<sub>abs</sub>):</strong> la obtenida dividiendo la fuerza neta ejercida por las moléculas del fluido sobre la superficie considerada.</li>
+<li><strong>Presión absoluta o barométrica (p<sub>abs</sub>):</strong> la presión total del fluido, medida desde el vacío (presión cero): la fuerza que ejercen sus moléculas sobre cada unidad de superficie.</li>
 <li><strong>Presión relativa o manométrica (p<sub>man</sub>):</strong> la obtenida al restar a la presión absoluta el valor de la presión atmosférica (p<sub>atm</sub>).</li>
 </ul>
+<p>La figura lo muestra como alturas medidas desde el vacío, que es la línea de abajo: la presión atmosférica (en verde), la absoluta del fluido (en rojo) y, entre las dos, la relativa (en azul), que es solo lo que la absoluta supera a la atmosférica. Por ejemplo, si el manómetro de una rueda marca 2,2 bar, esa es su presión relativa; dentro hay 2,2 + 1,013 ≈ 3,2 bar absolutos. Y una rueda pinchada, con el manómetro en 0, sigue teniendo dentro aire a la presión atmosférica: 1,013 bar absolutos.</p>
 <p><img src="../content/resources/p-relativa.jpeg" alt="" width="400" height="309" style="display: block; margin-left: auto; margin-right: auto;"></p>
 <p>Se cumplirá, por tanto:</p>
 <div class="marco-formula"><p class="formula-bloque">\[p_{man}=p_{abs}-p_{atm}=\frac{F}{S}-1 \ atm\]</p></div>
@@ -207,7 +208,7 @@
 <div class="marco-formula"><p class="formula-bloque">\[Re =\frac{ v\cdot D}{\nu }\]</p></div>
 <p>Cuando las <strong>fuerzas de inercia predominan (Reynolds alto)</strong> en el movimiento del fluido, las diferentes capas del mismo pierden adherencia entre sí y aparecen turbulencias. El fluido tiene un movimiento no estacionario y desordenado. Se dice que el fluido está en <strong>régimen turbulento.</strong></p>
 <p>Por contra, cuando las <strong>fuerzas viscosas son dominantes (Reynolds bajo)</strong>, las diferentes capas del fluido permanecen adheridas entre sí y se mueven de una forma suave, ordenada y continua denominada <strong>régimen laminar</strong>.&nbsp;</p>
-<p>Se ha establecido empíricamente que, para un flujo interno en tubería circular:</p>
+<p>A la forma en que se mueve el fluido, laminar o turbulenta, se la llama <strong>régimen de circulación</strong>, y se decide con el número de Reynolds. Se ha establecido empíricamente que, para un flujo interno en tubería circular:</p>
 <ul>
 <li><strong>Si Re < 2300&nbsp;⇒ régimen laminar.</strong></li>
 <li><strong>Si Re > 4000 ⇒ régimen turbulento.</strong></li>
@@ -225,7 +226,9 @@
 <p class="formula-bloque">\[Re=\frac{v·D}{\nu}\]</p>
 <p class="formula-bloque">\[Re=\frac{\text{2,4}\ \text{m/s}·\text{0,016}\ \text{m}}{\text{0,46}\cdot 10^{-4}\ \text{m}^{2}/\text{s}}=\text{834,8}\]</p>
 <p>El número de Reynolds no tiene unidades: todas se simplifican. Como 834,8 es menor que 2 300, el régimen es <strong>laminar</strong>.</p>
-<p>Si en lugar de ν te dieran la viscosidad dinámica, se usa la otra forma y sale lo mismo. Aquí sería \(\mu=\nu·\rho=\text{0,46}\cdot 10^{-4}·870=\text{0,0400}\ \text{Pa·s}\), y \(Re=\rho·v·D/\mu\) vuelve a dar 834,8.</p>
+<p>Si en lugar de ν te dieran la viscosidad dinámica, se usa la otra forma y sale lo mismo. Aquí sería</p>
+<p class="formula-bloque">\[\mu=\nu·\rho=\text{0,46}\cdot 10^{-4}·870=\text{0,0400}\ \text{Pa·s}\]</p>
+<p>y \(Re=\rho·v·D/\mu\) vuelve a dar 834,8.</p>
 <p><strong>b)</strong> El régimen deja de ser laminar cuando Re llega a 2 300. Despejamos la velocidad:</p>
 <p class="formula-bloque">\[v_{max}=\frac{Re·\nu}{D}\]</p>
 <p class="formula-bloque">\[v_{max}=\frac{2\,300·\text{0,46}\cdot 10^{-4}\ \text{m}^{2}/\text{s}}{\text{0,016}\ \text{m}}=\text{6,61}\ \text{m/s}\]</p>
@@ -253,7 +256,7 @@
 <p>Podemos calcular la potencia necesaria para mover un fluido en función de su caudal:</p>
 <p class="formula-bloque">\[P=\frac{W}{t}=\frac{F·l}{t}=\frac{p·S·l}{t}=\frac{p·V}{t}=p·Q\]</p>
 <div class="marco-formula"><p class="formula-bloque">\[P=p·Q\]</p></div>
-<p>En el caso de querer mover el fluido con una bomba o compresor que tenga un rendimiento&nbsp;η, la potencia absorbida por la máquina será:</p>
+<p>En el caso de querer mover el fluido con una bomba o compresor que tenga un rendimiento&nbsp;η, la potencia que absorbe la máquina, P<sub>abs</sub>, es mayor que la que recibe el fluido, porque una parte se pierde (cuidado: esta P<sub>abs</sub> es una potencia, no la presión absoluta p<sub>abs</sub>):</p>
 <div class="marco-formula"><p class="formula-bloque">\[P_{abs}=\frac{p·Q}{\eta}\]</p></div>
 <div class="bloque bloque-resuelto"><p class="marco-titulo">Ejemplo resuelto. Caudal y potencia de una bomba</p>
 <p>La bomba de un circuito oleohidráulico impulsa aceite por una tubería de 2 cm de diámetro, a una velocidad de 2,5 m/s y con una presión de trabajo de 6 MPa. Su rendimiento es del 70 %. Calcula el caudal en dm<sup>3</sup>/min y la potencia que absorbe la bomba.</p>
@@ -296,7 +299,7 @@
 </div>
 <div class="exe-fx exe-tabs">
 <h2>Ley de Boyle-Mariotte</h2>
-<p>Si consideramos una cantidad fija de <strong>gas perfecto</strong> encerrada en un cilindro en el que provocamos una expansión o una compresión <strong>isotérmica</strong>, es decir, a temperatura constante, se cumple:</p>
+<p>Si consideramos una cantidad fija de <strong>gas perfecto</strong> (o ideal: el modelo de gas que conoces de Física y Química; el aire de una instalación neumática se comporta casi como él) encerrada en un cilindro en el que provocamos una expansión o una compresión <strong>isotérmica</strong>, es decir, a temperatura constante, se cumple:</p>
 <div class="marco-formula"><p class="formula-bloque">\[p_{1}·V_{1}=p_{2}·V_{2}=k\]</p></div>
 <p>Las presiones \(p_{1}\) y \(p_{2}\) son <strong>absolutas</strong>, y \(k\) es una constante (cada ley tiene la suya). Si la presión absoluta se duplica, el volumen se reduce a la mitad.</p>
 <h2>Ley de Charles</h2>
@@ -312,6 +315,7 @@
 <p>Muchas veces cambian a la vez la presión, el volumen y la temperatura del gas. Para una misma cantidad de gas, las tres leyes anteriores se resumen en una sola, la <strong>ecuación general de los gases</strong>:</p>
 <div class="marco-formula"><p class="formula-bloque">\[\frac{p_{1}·V_{1}}{T_{1}}=\frac{p_{2}·V_{2}}{T_{2}}\]</p></div>
 <p>Como siempre, con presiones absolutas y temperaturas en kelvin. Las tres leyes anteriores son casos particulares de esta ecuación: si la temperatura no cambia (\(T_{1}=T_{2}\)), se simplifica y queda la ley de Boyle-Mariotte; si no cambia la presión, la de Charles; y si no cambia el volumen, la de Gay-Lussac. Así que, si recuerdas la ecuación general, te basta con tachar en ella lo que se mantenga constante.</p>
+<p>En neumática esta ecuación sirve para saber cuánto aire libre hay en un depósito o cuánto gasta un cilindro. Ese aire se da <strong>medido en condiciones normales</strong>: a la presión atmosférica, como si estuviera fuera de la instalación. En esta unidad, salvo que se diga otra cosa, las condiciones normales son p<sub>atm</sub> = 1 bar y la misma temperatura que tenía el aire, si el enunciado no da otra (en Física y Química las condiciones normales fijan además la temperatura en 0 °C). El apartado b del ejemplo resuelto del depósito, más abajo, calcula justo eso.</p>
 <h3>Ecuación de los gases perfectos</h3>
 <p>Para una cantidad fija de gas, el cociente \(p·V/T\) no cambia. Su valor depende de cuánto gas haya: es \(n·R\). Así se obtiene la <strong>ecuación de los gases perfectos</strong>:</p>
 <div class="marco-formula"><p class="formula-bloque">\[p·V=n·R·T\]</p></div>
@@ -388,7 +392,8 @@
 <p>Como 1 m<sup>3</sup> = 1 000 L, son 10,18 L/s, y multiplicando por 60, 610,7 L/min.</p>
 <p><strong>Velocidad en el estrechamiento.</strong> Por la ley de continuidad, el mismo caudal pasa por la sección estrecha:</p>
 <p class="formula-bloque">\[v_{2}=\frac{Q}{S_{2}}=\frac{\text{1,0179}\cdot 10^{-2}\ \text{m}^{3}/\text{s}}{\text{2,827}\cdot 10^{-3}\ \text{m}^{2}}=\text{3,6}\ \text{m/s}\]</p>
-<p>Con tuberías circulares hay un atajo: como las secciones van con el diámetro al cuadrado, \(v_{2}=v_{1}·(D_{1}/D_{2})^{2}=\text{1,6}·(9/6)^{2}=\text{1,6}·\text{2,25}=\text{3,6}\ \text{m/s}\).</p>
+<p>Con tuberías circulares hay un atajo: como las secciones van con el diámetro al cuadrado,</p>
+<p class="formula-bloque">\[v_{2}=v_{1}·\left(\frac{D_{1}}{D_{2}}\right)^{2}=\text{1,6}·\left(\frac{9}{6}\right)^{2}=\text{3,6}\ \text{m/s}\]</p>
 <p><strong>Resultado:</strong> Q = 10,18 L/s = 610,7 L/min; en el estrechamiento el agua va a 3,6 m/s, más deprisa porque la sección es menor.</p>
 </div>
 <h2>Principio de Pascal</h2>

@@ -138,7 +138,7 @@
 <p><video width="800" height="240" style="display: block; margin-left: auto; margin-right: auto;" controls="controls">
 <source src="../content/resources/CILINDRO_DOBLE_EFECTO_INTERMITENTE.mp4" type="video/mp4"></video></p>
 <h2>Movimiento alternado de dos cilindros de doble efecto</h2>
-<p>Este circuito se activa mediante una válvula de accionamiento por palanca y enclavamiento.</p>
+<p>Este circuito se activa mediante una válvula de accionamiento por palanca y enclavamiento. Los finales de carrera se nombran aquí con la letra del cilindro y una cifra: A0 y A1 son los del cilindro 1 (A0 detecta el vástago dentro y A1, fuera), y B0 y B1, los del cilindro 2.</p>
 <ul>
 <li>Cuando se activa la palanca, el cilindro 1 avanza y luego se retrae automáticamente al activar el rodillo A1.</li>
 <li>Cuando acaba la retracción, activa A0 lo que provoca que el cilindro 2 avance.</li>
@@ -166,11 +166,11 @@
 <p><img src="../content/resources/ej-el-1.png" alt="" width="600" height="274" style="display: block; margin-left: auto; margin-right: auto;"></p>
 <h2>Cilindro de doble efecto controlado por dos pulsadores eléctricos</h2>
 <p>Queremos que, al accionar el primer pulsador P1, se produzca completamente la salida del vástago. El retroceso del vástago se producirá al accionar el segundo pulsador eléctrico P2.</p>
-<p>La solución es plantea mediante el <strong>mando indirecto</strong>, con dos pulsadores que activan dos relés eléctricos. El funcionamiento es el siguiente:</p>
+<p>La solución se plantea mediante el <strong>mando indirecto</strong>: los pulsadores no alimentan directamente las bobinas de la electroválvula, sino dos relés. Un <strong>relé</strong> es un interruptor que se acciona con una pequeña bobina: cuando le llega corriente, cambia sus contactos y abre o cierra otro circuito. Un contacto <strong>normalmente abierto</strong> del relé está abierto en reposo y se cierra cuando el relé se activa. El funcionamiento es el siguiente:</p>
 <ul>
-<li>Al accionar el pulsador P1, el circuito eléctrico se cierra y se activa el relé K1. Un contacto abierto del relé K1 hace que la bobina Y1 de la electroválvula se active y esto provoca que el vástago del cilindro salga.</li>
+<li>Al accionar el pulsador P1, el circuito eléctrico se cierra y se activa el relé K1. Un contacto normalmente abierto del relé K1 se cierra y hace que la bobina Y1 de la electroválvula se active y esto provoca que el vástago del cilindro salga.</li>
 <li>Tras llegar el cilindro al final de su recorrido, permanecerá en esa posición hasta que actuemos sobre el pulsador P2;</li>
-<li>Al accionar P2, se activará el relé K2 y un contacto abierto de éste se cerrará, con lo que se activará la bobina Y2 de la electroválvula y esto producirá que el cilindro efectúe su movimiento de recogida.</li>
+<li>Al accionar P2, se activará el relé K2 y un contacto normalmente abierto de éste se cerrará, con lo que se activará la bobina Y2 de la electroválvula y esto producirá que el cilindro efectúe su movimiento de recogida.</li>
 </ul>
 <p>El circuito eléctrico es este:</p>
 <p><img src="../content/resources/ej-el-2a.png" alt="" width="500" height="219" style="display: block; margin-left: auto; margin-right: auto;"></p>

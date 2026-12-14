@@ -79,14 +79,14 @@
 <p>Lo primero siempre es identificar los componentes del circuito, empezando por los receptores o actuadores. Hay que ser claro, escueto y sencillo a la hora de describir los elementos:</p>
 <ul>
 <li><strong>1.0.</strong>&nbsp;Cilindro de doble efecto en la posición inicial con el vástago replegado.</li>
-<li><strong>1.1.</strong>&nbsp;Válvula distribuidora 5/2, de pilotaje neumático.</li>
-<li><strong>1.2. y 1.4.&nbsp;</strong>Válvulas de mando 3/2, monoestables, normalmente cerradas (NC), con pilotaje manual mediante pulsador y recuperación por resorte.&nbsp;</li>
-<li><strong>1.3. y 1.6.</strong>&nbsp;Válvulas de mando 3/2, monoestables, normalmente cerradas (NC), con pilotaje mecánico por rodillo y recuperación por resorte.&nbsp;</li>
+<li><strong>1.1.</strong>&nbsp;Válvula distribuidora 5/2, de accionamiento neumático por los dos lados.</li>
+<li><strong>1.2. y 1.4.&nbsp;</strong>Válvulas de mando 3/2, monoestables, normalmente cerradas (NC), con accionamiento manual por pulsador y retorno por resorte.&nbsp;</li>
+<li><strong>1.3. y 1.6.</strong>&nbsp;Válvulas de mando 3/2, monoestables, normalmente cerradas (NC), con accionamiento mecánico por rodillo y retorno por resorte.&nbsp;</li>
 <li><strong>1.8.</strong> Válvula selectora (OR)</li>
 <li><strong>1.10.</strong> Válvula de simultaneidad (AND)</li>
 <li><strong>0.1.</strong> Equipo acondicionador de aire comprimido, formado por tres elementos, un filtro, un regulador y un lubricador (unidad FRL)</li>
 </ul>
-<p><strong>Cómo se numeran.</strong> Los elementos se agrupan en <strong>cadenas</strong>, una por cada actuador. El actuador lleva el número de su cadena seguido de un 0 (<strong>1.0</strong>; un segundo cilindro sería el 2.0) y su válvula distribuidora, seguido de un 1 (<strong>1.1</strong>). Los elementos de señal llevan una segunda cifra que dice <strong>qué movimiento ordenan</strong>: <strong>par</strong> si ordenan el <strong>avance</strong> (1.2, 1.4, 1.6…) e <strong>impar</strong> si ordenan el <strong>retroceso</strong> (1.3, 1.5…), sea cual sea el sitio que ocupan en el dibujo o el momento en que actúan. Lo que alimenta a todo el circuito, como la unidad de mantenimiento, no es de ninguna cadena y se numera <strong>0.1</strong>, 0.2… Compruébalo en la lista de arriba.</p>
+<p><strong>Cómo se numeran.</strong> Los elementos se agrupan en <strong>cadenas</strong>, una por cada actuador. El actuador lleva el número de su cadena seguido de un 0 (<strong>1.0</strong>; un segundo cilindro sería el 2.0) y su válvula distribuidora, seguido de un 1 (<strong>1.1</strong>). Los elementos de señal (las válvulas de mando y las que combinan sus señales, como la OR y la AND) llevan una segunda cifra que dice <strong>qué movimiento ordenan</strong>: <strong>par</strong> si ordenan el <strong>avance</strong> (1.2, 1.4, 1.6…) e <strong>impar</strong> si ordenan el <strong>retroceso</strong> (1.3, 1.5…), sea cual sea el sitio que ocupan en el dibujo o el momento en que actúan. Lo que alimenta a todo el circuito, como la unidad de mantenimiento, no es de ninguna cadena y se numera <strong>0.1</strong>, 0.2… Compruébalo en la lista de arriba.</p>
 <h3>2-Describir el estado inicial del circuito</h3>
 <p>La <strong>válvula AND 1.10 está bloqueada</strong> porque solo le llega presión por uno de sus lados (desde la válvula 1.6, que se encuentra accionada en el instante inicial, ya que las demás válvulas de mando están bloqueadas).</p>
 <p>La <strong>válvula 1.3.</strong> se encuentra en su posición de reposo NC, por lo que también está <strong>bloqueada</strong>.</p>
@@ -100,7 +100,8 @@
 <p>Al accionarse la <strong>válvula 1.1</strong> desde la derecha, <strong>vuelve a su posición inicial</strong>, haciendo que el aire a presión entre por la derecha del cilindro y comience la <strong>retracción</strong> de éste.</p>
 <p>Al retraerse el cilindro, se <strong>activa el rodillo de la válvula 1.6</strong> y <strong>el circuito queda de nuevo en su estado inicial de reposo</strong> hasta que se vuelva a accionar manualmente alguna de las válvulas 1.2 o 1.4.</p>
 <h3>4-Dibujar los cronogramas de los elementos principales del circuito</h3>
-<p>Dibujamos los cronogramas para los casos en que se pulse 1.2 o se pulse 1.4:</p>
+<p>Un <strong>cronograma</strong> dibuja, una debajo de otra, una línea por cada elemento importante del circuito, con el tiempo avanzando hacia la derecha. Así se ve de un vistazo qué ocurre a la vez y qué provoca cada cambio. En las válvulas, la línea está arriba cuando la válvula está accionada (en la 1.1, cuando manda el aire que hace avanzar al cilindro) y abajo cuando está en reposo. En el cilindro, la línea sube mientras el vástago avanza y baja mientras retrocede. Las líneas verticales discontinuas unen cada señal con el cambio que provoca, y la franja de abajo dice en qué fase está el cilindro: reposo, avance o retroceso.</p>
+<p>En el de la figura se pulsa primero 1.2 y, más tarde, 1.4. Fíjate en que en los dos casos ocurre lo mismo: la 1.1 cambia y el cilindro avanza; en cuanto el vástago sale, deja libre el rodillo de la 1.6; al llegar al final acciona un instante la 1.3, la 1.1 vuelve y el cilindro retrocede hasta pisar de nuevo la 1.6.</p>
 <p><img src="../content/resources/cronograma-ejemplo.jpeg" alt="" width="700" height="499" style="display: block; margin-left: auto; margin-right: auto;"></p>
 </div>
 </div>
