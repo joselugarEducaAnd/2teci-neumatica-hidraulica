@@ -69,8 +69,19 @@
 <div id="idevice-msbkixkt-simneum001" class="idevice_node text" data-idevice-path="../idevices/text/" data-idevice-type="text" data-idevice-component-type="json" data-idevice-json-data="{&quot;ideviceId&quot;:&quot;idevice-msbkixkt-simneum001&quot;}">
 <p>Aquí puedes montar un circuito con los mismos símbolos que has visto en esta unidad y verlo funcionar. Es el dibujo del papel, pero moviéndose.</p>
 <p><strong>Qué mirar mientras simulas:</strong> las tuberías se dibujan en azul cuando tienen presión y en negro cuando están a escape; los manómetros marcan la presión en bar; y el vástago del cilindro avanza y retrocede de verdad, más deprisa o más despacio según lo que haya en el camino del aire.</p>
-<p><strong>Cómo se usa:</strong> en <em>Ejemplos</em> tienes circuitos ya montados. En <em>Dibujar</em> eliges los componentes y los colocas, y con <em>Tubería</em> los unes. <em>Simular → Iniciar</em> pone el circuito en marcha y <em>Simular → Paso</em> lo avanza poco a poco, que es como mejor se entiende. Para accionar un pulsador o una palanca, haz clic encima; con <em>Editar → Opciones</em> cambias, por ejemplo, la apertura de una estranguladora.</p>
+<p><strong>Cómo se usa:</strong> en <em>Ejemplos</em> tienes circuitos ya montados. En <em>Dibujar</em> eliges los componentes y los colocas, y con <em>Tubería</em> los unes. <em>Simular → Iniciar</em> pone el circuito en marcha y <em>Simular → Paso</em> lo avanza poco a poco, que es como mejor se entiende. Para accionar un pulsador o una palanca, haz clic encima; con <em>Editar → Opciones</em> cambias, por ejemplo, la apertura de una estranguladora. Debajo del simulador tienes lo que te hará falta para montar un circuito desde cero.</p>
 <iframe src="../content/resources/simulador-neumatico.html" title="Simulador de circuitos neumáticos: montaje y simulación de esquemas con símbolos normalizados" width="100%" height="600" loading="lazy" style="border: 1px solid #c6dccd; border-radius: 6px; display: block;"></iframe>
+<h4>Para montar un circuito desde cero</h4>
+<p>Estas cosas no se ven en los menús y, sin ellas, un circuito bien pensado puede no funcionar:</p>
+<ul>
+<li><strong>Colocar.</strong> Cada clic pone otro componente igual. Cuando tengas los que necesitas, pulsa la tecla Esc. Si te sobra alguno, quítalo con <em>Editar → Borrar</em>.</li>
+<li><strong>Unir.</strong> Cada tubería se hace con dos clics, uno en cada extremo, sobre los cuadraditos negros de las tomas. Siempre es recta: para hacer una esquina, dibuja dos.</li>
+<li><strong>Escapes.</strong> Pon un <em>Escape</em> en cada toma de una válvula por la que el aire tenga que salir a la atmósfera. Si falta, el aire se queda encerrado y el cilindro se para a mitad de camino.</li>
+<li><strong>Válvulas 5/2.</strong> Hay dos. La <em>Válvula 5/2 manual</em> la accionas tú con un clic y se queda como la dejas. La <em>Válvula 5/2 pilotada neum.</em> no tiene mando: cambia cuando le llega presión por uno de sus dos lados, así que necesita otras válvulas que le manden esa señal.</li>
+<li><strong>Regular el caudal.</strong> La <em>Válvula estranguladora</em> (en <em>Válvulas aux.</em>) frena el aire en los dos sentidos. Para que frene solo en uno, se le pone al lado, en paralelo, una <em>Válvula antirretorno</em>, que lo deja pasar libremente en el otro: las dos juntas hacen de estranguladora unidireccional. <em>Editar → Voltear</em> cambia el sentido de la antirretorno. La apertura se cambia con <em>Editar → Opciones</em>, en la casilla <em>Conductance</em>: va de 10 (casi cerrada) a 1000 (muy abierta) y empieza en 100.</li>
+<li><strong>Final de carrera.</strong> Se dibuja con dos piezas: la <em>Válvula 3/2 con rodillo</em>, que se conecta al circuito, y el <em>Rodillo de válvula</em>, que se coloca donde tiene que tocarlo la punta del vástago. Las dos tienen que llevar la misma referencia (<em>Reference</em>, de tres caracteres como mucho). Fíjate en las parejas del ejemplo <em>Válvula 5/2 + Rodillo + Caudal</em>.</li>
+</ul>
+<p>Al usar <em>Dibujar</em> o <em>Editar</em> la simulación se para: vuelve a pulsar <em>Simular → Iniciar</em>.</p>
 <p style="font-size: 0.85em;">Simulador Neumático de Carlos Félix Pardo Martín (Picuino), con licencia GNU GPL v3. Se incluye con cinco retoques, todos señalados en su código: los circuitos de ejemplo van incrustados, para que no necesite conexión, y se abren dentro del propio simulador; los nombres de los ejemplos salen en español; uno de los ejemplos está modificado respecto del original; y se ha corregido un pequeño error que impedía reiniciar los circuitos que llevan válvula de simultaneidad. El aviso de licencia y el enlace al código fuente están en su menú <em>Archivo → Sobre…</em>.</p>
 </div>
 </div>
@@ -83,40 +94,47 @@
 <div class="box-content">
 <div id="idevice-msbkixkt-simneum002" class="idevice_node text" data-idevice-path="../idevices/text/" data-idevice-type="text" data-idevice-component-type="json" data-idevice-json-data="{&quot;ideviceId&quot;:&quot;idevice-msbkixkt-simneum002&quot;}">
 <div class="bloque bloque-actividad">
-<p>Se entrega en Moodle, en la tarea <strong>Práctica · Simulación de circuitos neumáticos</strong>: dos archivos de esquema y un informe en PDF.</p>
-<p><strong>El informe se escribe sobre esta plantilla:</strong> haz tu propia copia desde el enlace y complétala.</p>
+<p>Se entrega en Moodle, en la tarea <strong>Práctica · Simulación de circuitos neumáticos</strong>: dos archivos de esquema (<code>p4.txt</code> y <code>p5.txt</code>) y un informe en PDF.</p>
+<p><strong>El informe se escribe sobre esta plantilla:</strong> haz tu propia copia desde el enlace, con tu cuenta de educaand, y complétala. La copia se guarda sola en tu Drive.</p>
 <p style="text-align: center; font-size: 1.15em;"><strong><a href="https://docs.google.com/document/d/1nOCUh31YPFS6aBsG2taHEa_g3tbHxIZKAgpr8JEpHCE/copy" target="_blank" rel="noopener noreferrer">▶ Copiar la plantilla del informe</a></strong></p>
+<h4>Guardar sin perder nada</h4>
+<p>Si cierras o recargas la página, el circuito desaparece. Y lo que se queda en el ordenador del aula, en Descargas o en el Escritorio, se pierde al apagarlo. Así que, antes de irte de cada sesión:</p>
+<ul>
+<li><strong>Guarda los esquemas</strong> con <em>Archivo → Guardar Esquema → Alumno</em>. En la ventana que se abre, cambia <code>neumatic.txt</code> por <code>p4.txt</code> o <code>p5.txt</code>; si tu navegador lo descarga sin preguntar, cámbiale el nombre después. Elige siempre <em>Alumno</em>: con la otra opción, el archivo deja de constar como tuyo.</li>
+<li><strong>Súbelos a la tarea de Moodle</strong>, aunque no estén terminados. Admite los tres archivos y, mientras siga abierta, puedes cambiar los que ya hayas subido. Si algún día no te deja, guárdalos en el Drive de tu cuenta de educaand. En la sesión siguiente, descárgalos y ábrelos con <em>Archivo → Abrir Esquema</em>.</li>
+<li><strong>Pega las imágenes en la plantilla</strong> en cuanto las guardes, porque esta tarea de Moodle no admite imágenes.</li>
+</ul>
 <h4>Parte A · Interpretar</h4>
 <ol>
 <li>Abre <em>Ejemplos → Simple → Válvula 3/2</em> y ponlo en marcha. Acciona el pulsador y suéltalo. Explica qué hace el cilindro en cada caso y qué devuelve el vástago a su posición, ya que no hay aire empujándolo de vuelta.</li>
 <li>Abre <em>Ejemplos → Doble → Válvula 5/2 manual</em>. Explica en qué se diferencia del anterior y por qué aquí el retroceso también se hace con aire a presión.</li>
-<li>Abre <em>Ejemplos → Doble → Válvula 5/2 + Rodillo + Caudal</em>. El cilindro va y viene solo. Míralo con atención: <strong>no tarda lo mismo en salir que en entrar</strong>. Di qué componente lo provoca, qué hace que el ciclo se repita sin tocar nada y qué ocurriría si cerraras del todo ese componente. Compruébalo con <em>Editar → Opciones</em>: el simulador no deja cerrarlo por completo, así que ciérralo todo lo que te deje, mira qué pasa y razona qué pasaría si se cerrara del todo.</li>
+<li>Abre <em>Ejemplos → Doble → Válvula 5/2 + Rodillo + Caudal</em>. El cilindro va y viene solo. Míralo con atención: <strong>no tarda lo mismo en salir que en entrar</strong>. Di qué componente lo provoca, qué hace que el ciclo se repita sin tocar nada y qué ocurriría si cerraras del todo ese componente. Compruébalo con <em>Editar → Opciones</em>: el simulador no deja cerrarlo por completo, así que ciérralo todo lo que te deje (10), vuelve a ponerlo en marcha, espera al menos un minuto antes de sacar conclusiones y razona qué pasaría si se cerrara del todo.</li>
 </ol>
 <h4>Parte B · Resolver</h4>
 <p>Los dos circuitos de esta parte se montan <strong>desde cero</strong>, con <em>Archivo → Nuevo Esquema</em>. No partas de un ejemplo ni de un archivo que te pase otra persona: el propio simulador te lo indica. En la esquina superior derecha del área de dibujo, donde aparecen las coordenadas, hay un recuadro que se ve <strong>verde mientras el circuito sea tuyo</strong> y se vuelve <strong>blanco en cuanto abres un ejemplo o un archivo ajeno</strong>. En estos dos circuitos tiene que quedarse verde. Al corregir se comparan los archivos de toda la clase, y esa marca viaja dentro del archivo.</p>
 <ol start="4">
-<li><strong>La velocidad, al revés.</strong> Monta un cilindro de doble efecto gobernado por una válvula 5/2 y regula su velocidad para que <strong>salga despacio y entre deprisa</strong>, justo al contrario que el ejemplo de la parte A. Guárdalo con <em>Archivo → Guardar Esquema → Alumno</em> con el nombre <code>p4.txt</code>.</li>
+<li><strong>La velocidad, al revés.</strong> Monta un cilindro de doble efecto gobernado por una válvula 5/2 y regula su velocidad para que <strong>salga despacio y entre deprisa</strong>, justo al contrario que el ejemplo de la parte A. Puedes usar cualquiera de las dos válvulas 5/2 del simulador. Para saber si la diferencia es suficiente, cuenta los segundos que dura cada carrera. Como orientación, en el ejemplo de la parte A la lenta dura algo más del doble que la rápida: si tu salida dura al menos el doble que tu entrada, se ve sin dudar. Si no, cambia la regulación y vuelve a probar. Guárdalo con el nombre <code>p4.txt</code>.</li>
 <li><p><strong>Arranque con dos condiciones.</strong> En muchas máquinas el cilindro no debe arrancar con una sola orden: tienen que cumplirse dos condiciones a la vez, por ejemplo que la pieza esté colocada y que se haya dado la marcha. Monta un circuito con un cilindro de doble efecto que cumpla estos tres requisitos:</p>
 <ul>
 <li>solo avanza si están accionadas <strong>las dos</strong> válvulas de mando, la de «pieza colocada» y la de «marcha»; con una sola, no se mueve;</li>
 <li>el retroceso no lo ordenas tú con otra válvula: lo da el propio vástago al <strong>llegar al final de su recorrido</strong>, y se produce en cuanto dejas de accionar una de las dos válvulas de mando. Mientras sigan las dos accionadas, el vástago se queda fuera;</li>
 <li>las dos válvulas de mando son <em>Válvula 3/2 manual</em>, no pulsadores.</li>
 </ul>
-<p>Lo de las válvulas manuales es por el simulador: con el ratón solo se puede apretar un pulsador cada vez, y en cuanto lo sueltas vuelve a su posición, así que nunca estarían los dos accionados a la vez. Una válvula manual, en cambio, se queda en la posición en que la dejas: acciona una, luego la otra, y ya están las dos. Guárdalo igual, con el nombre <code>p5.txt</code>.</p></li>
+<p>Lo de las válvulas manuales es por el simulador: con el ratón solo se puede apretar un pulsador cada vez, y en cuanto lo sueltas vuelve a su posición, así que nunca estarían los dos accionados a la vez. Una válvula manual, en cambio, se queda en la posición en que la dejas: acciona una, luego la otra, y ya están las dos. Antes de darlo por bueno, prueba los cuatro casos (ninguna accionada, solo una, solo la otra y las dos) y comprueba que, con el vástago fuera, vuelve al soltar una. Guárdalo igual, con el nombre <code>p5.txt</code>.</p></li>
 </ol>
 <h4>Parte C · Documentar</h4>
 <p>La plantilla del informe te lleva por los apartados y es la que marca qué hay que entregar: <strong>rellena todos los suyos</strong>, no solo los que se nombran aquí. Para <strong>cada uno de los dos circuitos que has montado</strong> te pide, entre otras cosas:</p>
 <ul>
-<li>la <strong>lista de componentes</strong> con su nombre técnico —no «la caja de la izquierda», sino «válvula 5/2 de accionamiento manual»—;</li>
+<li>la <strong>lista de componentes</strong> con su nombre técnico —no «la caja de la izquierda», sino «válvula 5/2 de accionamiento manual»—. Incluye todos los símbolos que hayas colocado, también los compresores y los escapes; las tuberías, no;</li>
 <li>el <strong>funcionamiento paso a paso</strong>: qué ocurre al accionar, por dónde entra el aire, por dónde escapa y qué papel cumple cada componente en ese recorrido;</li>
-<li>una <strong>imagen del circuito</strong>, que se obtiene con <em>Archivo → Guardar Imagen</em>;</li>
+<li>una <strong>imagen del circuito</strong>, que se obtiene con <em>Archivo → Guardar Imagen</em>. Sácala en reposo, como se dibujan los esquemas: suelta las válvulas manuales, espera a que el vástago entre y guárdala. Sale también la parte vacía del área de dibujo, así que, una vez pegada en el documento, recórtala (haz clic en ella y usa el icono de recorte) hasta que se lean los símbolos y se puedan seguir las tuberías;</li>
 <li>y, en el primero, <strong>en qué se nota</strong> que la velocidad está invertida.</li>
 </ul>
-<p>El último apartado de la plantilla recoge las respuestas de la parte A. Cuando lo tengas todo, exporta el informe a PDF y súbelo a Moodle con los dos archivos de esquema.</p>
+<p>El último apartado de la plantilla recoge las respuestas de la parte A. Cuando lo tengas todo, descarga el informe en PDF (en el documento, <em>Archivo → Descargar</em>) y súbelo a la tarea de Moodle. Antes de salir, comprueba que están los tres archivos: <code>p4.txt</code>, <code>p5.txt</code> y el PDF.</p>
 </div>
 <div class="bloque bloque-nota">
 <p class="bloque-titulo">Lo que este simulador no hace</p>
-<p>Trabaja con una presión fija y no permite dar medidas al cilindro, así que <strong>no sirve para calcular</strong> fuerzas, caudales ni consumos: eso se hace con las fórmulas, como en los problemas de la unidad. Tampoco tiene temporizadores, válvulas 5/3 ni mando eléctrico, de modo que los circuitos de control eléctrico de la página anterior se estudian sobre el esquema y el vídeo, no en el simulador.</p>
+<p>No permite dar medidas al cilindro, así que <strong>no sirve para calcular</strong> fuerzas, caudales ni consumos: eso se hace con las fórmulas, como en los problemas de la unidad. Tampoco tiene temporizadores, válvulas 5/3 ni mando eléctrico, de modo que los circuitos de control eléctrico de la página anterior se estudian sobre el esquema y el vídeo, no en el simulador.</p>
 </div>
 </div>
 </div>

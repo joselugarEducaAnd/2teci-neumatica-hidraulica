@@ -219,13 +219,32 @@
 </div>
 </div>
 <p><strong>¿Aguanta el vástago esa fuerza?</strong> La fuerza del cilindro la transmite el vástago, y en él se reparte sobre su sección, \(S_{v}=\frac{\pi·d^{2}}{4}\). Eso crea en el vástago una <strong>tensión</strong> \(\sigma=\frac{F}{S_{v}}\), en pascales, la misma magnitud que estudiaste en los ensayos de materiales. Esa tensión no puede superar la <strong>tensión admisible</strong> del material del vástago, \(\sigma_{adm}\), que da el fabricante: para elegir un vástago se comprueba que \(\sigma\le\sigma_{adm}\), y para dimensionarlo se despeja la sección mínima, \(S_{v}=\frac{F}{\sigma_{adm}}\), y de ella el diámetro.</p>
+<h1>Elegir un diámetro normalizado</h1>
+<p>Los cilindros, los vástagos y los tubos no se fabrican de cualquier diámetro, sino solo de los que recoge una serie: los <strong>diámetros normalizados</strong>. Por ejemplo, en muchos cilindros neumáticos de la norma ISO 15552 el émbolo mide 32, 40, 50, 63, 80, 100 o 125 mm. Por eso, el diámetro que sale de un cálculo casi nunca se puede comprar, y hay que elegir uno de la lista, que en los problemas te da el enunciado. No elijas el más parecido: piensa antes si el que has calculado es un mínimo o un máximo.</p>
+<ul>
+<li>Si es un <strong>mínimo</strong>, elige el <strong>inmediatamente superior</strong>. Le pasa al émbolo que tiene que dar una fuerza y al vástago que tiene que aguantarla: con un diámetro menor, no cumplirían.</li>
+<li>Si es un <strong>máximo</strong>, elige el <strong>inmediatamente inferior</strong>. Le pasa, por ejemplo, al tubo en el que Re no debe pasar de un valor cuando la velocidad es un dato: con un diámetro mayor, Re lo supera. Si el máximo fuera de 17,4 mm y hubiera tubos de 12, 16 y 20 mm, elegirías el de 16 mm.</li>
+</ul>
+<p>Como justificación, escribe el diámetro calculado, el elegido y la comprobación hecha con el elegido.</p>
+<div class="bloque bloque-resuelto"><p class="marco-titulo">Ejemplo resuelto. El émbolo de una mordaza neumática</p>
+<p>Una mordaza sujeta piezas con un cilindro de doble efecto que tiene que empujar con 950 N en el avance. La red da 7 bar y el rozamiento es el 8 % de la fuerza teórica. Elige el émbolo entre los de 32, 40, 50 y 63 mm.</p>
+<p><strong><em>Solución</em></strong></p>
+<p><strong>Datos:</strong> F<sub>avance</sub> = 950 N; p = 7 bar = 7·10<sup>5</sup> Pa; rozamiento del 8 %.</p>
+<p><strong>1. Diámetro calculado.</strong> Queda el 92 % de la fuerza teórica. Se despeja D:</p>
+<p class="formula-bloque">\[F_{avance}=\text{0,92}·p·\frac{\pi·D^{2}}{4}\;\Rightarrow\;D=\sqrt{\frac{4·F_{avance}}{\text{0,92}·\pi·p}}\]</p>
+<p class="formula-bloque">\[D=\sqrt{\frac{4·950\ \text{N}}{\text{0,92}·\pi·7\cdot 10^{5}\ \text{Pa}}}=\text{0,0433}\ \text{m}=\text{43,3}\ \text{mm}\]</p>
+<p><strong>2. Elección.</strong> Es un mínimo, así que se elige el inmediatamente superior, 50 mm, aunque el de 40 mm esté más cerca.</p>
+<p><strong>3. Comprobación.</strong> Con 50 mm:</p>
+<p class="formula-bloque">\[F_{avance}=\text{0,92}·7\cdot 10^{5}\ \text{Pa}·\frac{\pi·\text{0,05}^{2}\ \text{m}^{2}}{4}=\text{1 264,5}\ \text{N}\]</p>
+<p><strong>Resultado:</strong> émbolo de 50 mm, que empuja con 1 264,5 N, más de los 950 N necesarios. Con el de 40 mm serían solo 809,3 N.</p>
+</div>
 <h1>Elegir un compresor</h1>
 <p>En algunos problemas hay que elegir, de una tabla, el compresor adecuado y justificar la elección. Un compresor se elige por dos datos:</p>
 <ul>
 <li><strong>Presión máxima:</strong> tiene que superar la presión de trabajo que necesita la instalación.</li>
 <li><strong>Caudal:</strong> los fabricantes dan el <strong>caudal de aire aspirado</strong>, que es el aire que el compresor toma de la atmósfera, medido en condiciones normales. Por eso se compara con el consumo de la instalación <strong>en condiciones normales</strong>, nunca con el caudal a la presión de trabajo.</li>
 </ul>
-<p>Entre los compresores que cumplen las dos condiciones se elige el más pequeño, pero dejando algo de margen: un compresor real da algo menos aire del que aspira y no debe trabajar sin parar. Uno mucho mayor, en cambio, cuesta más y gasta más energía sin necesidad.</p>
+<p>Entre los compresores que cumplen las dos condiciones se elige el más pequeño, pero dejando algo de margen: un compresor real da algo menos aire del que aspira y no debe trabajar sin parar. Uno mucho mayor, en cambio, cuesta más y gasta más energía sin necesidad. En un problema, si el enunciado no dice cuánto margen hace falta, elige el más pequeño de la tabla que cumpla las dos condiciones y di cuánto caudal le sobra.</p>
 <div class="bloque bloque-resuelto"><p class="marco-titulo">Ejemplo resuelto. Elegir el compresor de una estación de marcado</p>
 <p>Una estación de marcado de piezas usa un cilindro de doble efecto que tiene que empujar con 1 000 N en el avance. El émbolo mide 40 mm, el vástago 16 mm y la carrera 150 mm, y el cilindro completa 25 ciclos por minuto. El rozamiento es despreciable.</p>
 <p><strong>a)</strong> Calcula la presión mínima de trabajo.</p>
@@ -279,7 +298,9 @@
 </button></header>
 <div class="box-content">
 <div id="idevice-msbkixks-j4ylmajyg" class="idevice_node text" data-idevice-path="../idevices/text/" data-idevice-type="text" data-idevice-component-type="json" data-idevice-json-data="{&quot;ideviceId&quot;:&quot;idevice-msbkixks-j4ylmajyg&quot;}">
-<p>Veintiocho problemas de cilindros de simple y doble efecto y de leyes de los gases, con sus resultados: fuerza, dimensionado del émbolo y del vástago, consumo de aire y caudal, y leyes de los gases con presión absoluta.</p><p><a href="../content/resources/coleccion_cilindros_neumaticos.pdf" target="_blank" rel="noopener noreferrer" download="coleccion_cilindros_neumaticos.pdf">Colección de problemas de cilindros neumáticos (PDF)</a></p>
+<p>Veintiocho problemas de cilindros de simple y doble efecto y de leyes de los gases, con sus resultados: fuerza, dimensionado del émbolo y del vástago, consumo de aire y caudal, y leyes de los gases con presión absoluta.</p>
+<p><strong>Antes de empezar.</strong> Salvo que el enunciado diga otra cosa, la presión de la red es relativa y la atmosférica vale 1 bar. Da cada resultado final con su unidad y con al menos tres cifras significativas, y escribe los pasos intermedios con una o dos cifras más, como en los ejemplos resueltos. En el examen se aplica lo mismo.</p>
+<p><a href="../content/resources/coleccion_cilindros_neumaticos.pdf" target="_blank" rel="noopener noreferrer" download="coleccion_cilindros_neumaticos.pdf">Colección de problemas de cilindros neumáticos (PDF)</a></p>
 </div>
 </div>
 </article>
