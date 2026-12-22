@@ -60,9 +60,45 @@
 <p style="text-align: center;"><iframe width="560" height="314" src="https://www.youtube.com/embed/Wee85cI6wwQ" allowfullscreen="allowfullscreen" referrerpolicy="strict-origin-when-cross-origin"></iframe></p>
 <h1 style="text-align: left;">Normalización en circuitos neumáticos</h1>
 <p style="text-align: left;">Cuando diseñamos un circuito neumático tenemos que pensar cómo conectar los diferentes elementos del circuito entre sí y dibujar el esquema del mismo. Los circuitos neumáticos se esquematizan utilizando la simbología que hemos ido viendo al estudiar los componentes por separado. Sin embargo, además de los símbolos, es muy importante la correcta <strong>identificación</strong> de los diferentes elementos en el circuito, así como su <strong>distribución</strong> dentro del esquema.</p>
-<p style="text-align: left;">En este vídeo tienes las <strong>normas más importantes</strong> que hay que seguir a la hora de <strong>diseñar</strong> un circuito neumático:</p>
-<p style="text-align: left;"><video width="800" height="600" style="display: block; margin-left: auto; margin-right: auto;" controls="controls">
-<source src="../content/resources/NORMAS_EN_CIRCUITOS_NEUMATICOS.mp4" type="video/mp4"></video></p>
+<p style="text-align: left;">Las normas que tienes que conocer dicen tres cosas: <strong>dónde</strong> se coloca cada elemento, <strong>qué número</strong> lleva y <strong>cómo</strong> se dibuja. Las vamos a ver con este circuito de dos cilindros:</p>
+<figure style="margin: 1em auto; max-width: 900px;"><a href="../content/resources/normas-circuito-niveles.png" target="_blank" rel="noopener" title="Ampliar el circuito por niveles"><img src="../content/resources/normas-circuito-niveles.png" alt="Esquema neumático de dos cilindros ordenado en cinco niveles. Arriba, los actuadores 1.0 y 2.0, con las marcas de los finales de carrera 2.3, 2.2 y 1.3 junto a los vástagos. Debajo, los reguladores de caudal 1.03 y 2.02. Después, las válvulas distribuidoras 5/2 1.1 y 2.1. Más abajo, las válvulas de señal 3/2: el pulsador 1.2 y los finales de carrera 1.3, 2.2 y 2.3, este último dibujado ya accionado. Abajo del todo, la unidad de mantenimiento 0.1." width="900" height="558" style="display: block; margin-left: auto; margin-right: auto;"></a><figcaption>Circuito de dos cilindros ordenado por niveles. <a href="../content/resources/normas-circuito-niveles.png" target="_blank" rel="noopener">Ampliar</a></figcaption></figure>
+<h3>Dónde se coloca cada elemento</h3>
+<p>El esquema se ordena por <strong>niveles</strong>: el aire entra por abajo y sube hasta los cilindros, que van arriba. Cada cilindro tiene debajo los elementos que lo gobiernan. Si hay varios, se colocan de izquierda a derecha, normalmente en el orden en que se mueven. El esquema no copia el sitio que ocupa cada pieza en la máquina: lo que importa es que se entienda.</p>
+<table class="tabla-datos">
+<thead><tr><th>Nivel, de arriba abajo</th><th>Qué se dibuja</th><th>Número</th></tr></thead>
+<tbody>
+<tr><td><strong>Actuadores</strong> (elementos de trabajo)</td><td>Los cilindros, mejor en horizontal</td><td>1.0, 2.0, 3.0…</td></tr>
+<tr><td><strong>Regulación</strong></td><td>Los reguladores de caudal y las válvulas de escape rápido</td><td>1.02, 1.04… si actúan en el avance<br>1.03, 1.05… si actúan en el retroceso</td></tr>
+<tr><td><strong>Distribuidoras</strong> (órganos de gobierno)</td><td>La válvula que manda el aire a cada cilindro</td><td>1.1, 2.1, 3.1…</td></tr>
+<tr><td><strong>Señal</strong> (captadores de información)</td><td>Las válvulas de mando (pulsadores y finales de carrera) y, justo encima de ellas, las válvulas OR y AND que combinan sus señales</td><td>1.2, 1.4, 1.6… si ordenan el avance<br>1.3, 1.5, 1.7… si ordenan el retroceso</td></tr>
+<tr><td><strong>Alimentación</strong></td><td>La unidad de mantenimiento y lo que da servicio a todo el circuito</td><td>0.1, 0.2…</td></tr>
+</tbody>
+</table>
+<h3>Qué número lleva cada elemento</h3>
+<ul>
+<li>El <strong>número de delante del punto</strong> dice a qué cilindro manda. Si es un <strong>0</strong>, el elemento es de todo el circuito.</li>
+<li>El <strong>número de detrás del punto</strong> dice qué hace: <strong>0</strong>, es el propio cilindro; <strong>1</strong>, es su distribuidora; <strong>par</strong>, ordena el avance; <strong>impar</strong> a partir del 3, ordena el retroceso. El 1.10 se lee «uno punto diez»: es par, así que ordena el avance.</li>
+<li>Los elementos de <strong>regulación</strong> llevan un <strong>0 justo detrás del punto</strong>, y la última cifra sigue la misma regla de pares e impares. En la figura, el 2.02 hace más lento el avance del cilindro 2.0, y el 1.03, el retroceso del 1.0.</li>
+<li>Si una válvula de mando envía el aire directamente al cilindro, hace de distribuidora y lleva su número (<strong>1.1</strong>, 2.1…).</li>
+</ul>
+<p><strong>El número depende de a quién manda, no de dónde está.</strong> En la figura, el final de carrera 2.2 lo pisa el vástago del cilindro 1.0. Aun así, empieza por 2, porque su señal hace avanzar al cilindro 2.0.</p>
+<h3>Cómo se dibuja</h3>
+<figure style="margin: 1em auto; max-width: 800px;"><a href="../content/resources/normas-detalles-dibujo.png" target="_blank" rel="noopener" title="Ampliar los detalles de dibujo"><img src="../content/resources/normas-detalles-dibujo.png" alt="Cuatro detalles de dibujo. Tipo de línea: continua para el aire que mueve el cilindro o alimenta, discontinua para el pilotaje. Uniones: con punto, los tubos están conectados; sin punto, solo se cruzan. Finales de carrera: una raya con su número junto al vástago, y una flecha al lado si solo actúa en un sentido. Posición inicial: válvula sin accionar, con los tubos en la casilla del muelle, y válvula pisada desde el principio, con los tubos en la otra casilla." width="800" height="576" style="display: block; margin-left: auto; margin-right: auto;"></a><figcaption>Cuatro detalles que hay que dibujar bien. <a href="../content/resources/normas-detalles-dibujo.png" target="_blank" rel="noopener">Ampliar</a></figcaption></figure>
+<ul>
+<li><strong>Líneas.</strong> Los tubos se dibujan con líneas horizontales y verticales, con los menos cruces posibles. La línea es continua si lleva el aire que mueve el cilindro o que alimenta las válvulas, y discontinua si solo lleva la orden de cambio a otra válvula (pilotaje).</li>
+<li><strong>Uniones.</strong> Un punto relleno indica que los tubos están conectados. Si dos líneas se cruzan sin punto, no hay unión.</li>
+<li><strong>Finales de carrera.</strong> La válvula se dibuja abajo, en el nivel de señal. Junto al vástago solo se pone una raya con su número, en el sitio donde la pisa. Si solo actúa cuando el vástago pasa en un sentido, se añade una flecha.</li>
+<li><strong>Posición inicial.</strong> El circuito se dibuja listo para empezar: con presión y antes de que nadie pulse nada. Por eso casi todas las válvulas aparecen sin accionar. La excepción es el final de carrera que el vástago ya está pisando al principio, como el 2.3 de la figura: se dibuja accionado, con la pieza que lo pisa al lado.</li>
+</ul>
+<div class="bloque bloque-nota">
+<p class="bloque-titulo">Si ves otros números en un plano</p>
+<p>La numeración 1.0, 1.1, 1.2… es la que usamos en clase y en el examen, y es muy habitual en los libros de texto. La norma internacional de esquemas neumáticos, la ISO 1219-2, utiliza otros códigos, que puedes encontrarte en planos de empresas:</p>
+<ul>
+<li><strong>Con letras</strong> (edición de 1995): 1A1 es un actuador del circuito 1, 1V1 una válvula y 1S1 un sensor o final de carrera.</li>
+<li><strong>Sin esas letras</strong> (edición de 2012, la vigente): 1-P2.3 es el componente 3 del circuito 2 de la instalación 1; la P indica que es neumática.</li>
+</ul>
+<p>No tienes que aprendértelos. También verás esquemas en los que los reguladores empiezan en 1.01: es otra costumbre, y en ellos la última cifra puede no indicar si actúan en el avance o en el retroceso.</p>
+</div>
 </div>
 </div>
 </article><article id="block-msbkixks-xt4dyzf1t" class="box">
@@ -75,6 +111,7 @@
 <div id="idevice-msbkixks-rxqc2q447" class="idevice_node text" data-idevice-path="../idevices/text/" data-idevice-type="text" data-idevice-component-type="json" data-idevice-json-data="{&quot;ideviceId&quot;:&quot;idevice-msbkixks-rxqc2q447&quot;}">
 <p>Para analizar un circuito neumático dado, hay que seguir una serie de pasos. Los vamos a ver mediante un ejemplo para fijar ideas. Se trata de analizar el siguiente circuito neumático:</p>
 <p><img src="../content/resources/analisis-circuito.gif" width="700" height="520" style="display: block; margin-left: auto; margin-right: auto;"></p>
+<p>En este esquema, buena parte de las líneas de señal está dibujada con trazo continuo, algo que verás a menudo. Según la norma, todas las que van de las válvulas de mando a la 1.1 serían discontinuas.</p>
 <h3>1-Identificar los elementos del circuito</h3>
 <p>Lo primero siempre es identificar los componentes del circuito, empezando por los receptores o actuadores. Hay que ser claro, escueto y sencillo a la hora de describir los elementos:</p>
 <ul>
@@ -86,8 +123,7 @@
 <li><strong>1.10.</strong> Válvula de simultaneidad (AND)</li>
 <li><strong>0.1.</strong> Equipo acondicionador de aire comprimido, formado por tres elementos, un filtro, un regulador y un lubricador (unidad FRL)</li>
 </ul>
-<p><strong>Cómo se numeran.</strong> Los elementos se agrupan en <strong>cadenas</strong>, una por cada actuador. El actuador lleva el número de su cadena seguido de un 0 (<strong>1.0</strong>; un segundo cilindro sería el 2.0) y su válvula distribuidora, seguido de un 1 (<strong>1.1</strong>). Los elementos de señal (las válvulas de mando y las que combinan sus señales, como la OR y la AND) llevan una segunda cifra que dice <strong>qué movimiento ordenan</strong>: <strong>par</strong> si ordenan el <strong>avance</strong> (1.2, 1.4, 1.6…) e <strong>impar</strong> si ordenan el <strong>retroceso</strong> (1.3, 1.5…), sea cual sea el sitio que ocupan en el dibujo o el momento en que actúan. Lo que alimenta a todo el circuito, como la unidad de mantenimiento, no es de ninguna cadena y se numera <strong>0.1</strong>, 0.2… Compruébalo en la lista de arriba.</p>
-<p>Hay dos casos que no salen en este circuito. Lo que está entre la válvula distribuidora y el cilindro, como un regulador de caudal, suele llevar un 0 delante de la segunda cifra (<strong>1.01</strong>, 1.02…). Y si una válvula de mando alimenta directamente al cilindro, hace de distribuidora y lleva el <strong>1.1</strong>.</p>
+<p><strong>Comprueba los números</strong> con las reglas del apartado anterior. Las válvulas de mando 1.2, 1.4 y 1.6, la OR 1.8 y la AND 1.10 llevan número par, porque todas intervienen en la orden de avance. La 1.3 es impar, porque ordena el retroceso. Y la unidad de mantenimiento es la 0.1, porque alimenta a todo el circuito.</p>
 <h3>2-Describir el estado inicial del circuito</h3>
 <p>La <strong>válvula AND 1.10 está bloqueada</strong> porque solo le llega presión por uno de sus lados (desde la válvula 1.6, que se encuentra accionada en el instante inicial, ya que las demás válvulas de mando están bloqueadas).</p>
 <p>La <strong>válvula 1.3.</strong> se encuentra en su posición de reposo NC, por lo que también está <strong>bloqueada</strong>.</p>
