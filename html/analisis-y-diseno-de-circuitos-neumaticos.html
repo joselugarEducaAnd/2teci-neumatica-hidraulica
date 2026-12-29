@@ -11,7 +11,8 @@
 <meta name="description" content="Neumática e hidráulica. Tecnología e Ingeniería II.">
 <script>document.querySelector("html").classList.add("js");</script><script src="../libs/jquery/jquery.min.js"> </script><script src="../libs/common_i18n.js"> </script><script src="../libs/common.js"> </script><script src="../libs/exe_export.js"> </script><script src="../libs/bootstrap/bootstrap.bundle.min.js"> </script><link rel="stylesheet" href="../libs/bootstrap/bootstrap.min.css">
 <script src="../idevices/text/text.js"></script><link rel="stylesheet" href="../idevices/text/text.css">
-<link rel="stylesheet" href="../content/css/base.css"><script src="../theme/style.js"> </script><script src="../theme/zzz-majuelo.js"> </script><link rel="stylesheet" href="../theme/style.css"><link rel="stylesheet" href="../theme/zzz-majuelo.css">
+<script src="../libs/exe_effects/exe_effects.js"> </script>
+<link rel="stylesheet" href="../libs/exe_effects/exe_effects.css"><link rel="stylesheet" href="../content/css/base.css"><script src="../theme/style.js"> </script><script src="../theme/zzz-majuelo.js"> </script><link rel="stylesheet" href="../theme/style.css"><link rel="stylesheet" href="../theme/zzz-majuelo.css">
 <script src="../libs/exe_math/tex-mml-svg.js"> </script>
 </head>
 <body class="exe-export exe-web-site">
@@ -57,7 +58,7 @@
 <div id="idevice-msbkixks-yalyff2ie" class="idevice_node text" data-idevice-path="../idevices/text/" data-idevice-type="text" data-idevice-component-type="json" data-idevice-json-data="{&quot;ideviceId&quot;:&quot;idevice-msbkixks-yalyff2ie&quot;}">
 <style>.exe-content{--chrome:#2c6046;--chrome-osc:#1d4531;--chrome-tinte:#e8f0eb;--chrome-linea:#c6dccd;}</style>
 <p>En este vídeo tienes un resumen de todos los componentes básicos de un circuito neumático. Nos servirá para recapitular y repasar todo lo estudiado. El circuito en sí consiste en controlar un cilindro de doble efecto con una válvula 5/2, pero es interesante por la explicación detallada que da de cada componente:</p>
-<p style="text-align: center;"><iframe width="560" height="314" src="https://www.youtube.com/embed/Wee85cI6wwQ" allowfullscreen="allowfullscreen" referrerpolicy="strict-origin-when-cross-origin"></iframe></p>
+<p style="text-align: center;"><iframe title="Vídeo: Componentes básicos de un circuito neumático" width="560" height="314" src="https://www.youtube.com/embed/Wee85cI6wwQ" allowfullscreen="allowfullscreen" referrerpolicy="strict-origin-when-cross-origin"></iframe></p>
 <h1 style="text-align: left;">Normalización en circuitos neumáticos</h1>
 <p style="text-align: left;">Cuando diseñamos un circuito neumático tenemos que pensar cómo conectar los diferentes elementos del circuito entre sí y dibujar el esquema del mismo. Los circuitos neumáticos se esquematizan utilizando la simbología que hemos ido viendo al estudiar los componentes por separado. Sin embargo, además de los símbolos, es muy importante la correcta <strong>identificación</strong> de los diferentes elementos en el circuito, así como su <strong>distribución</strong> dentro del esquema.</p>
 <p style="text-align: left;">Las normas que tienes que conocer dicen tres cosas: <strong>dónde</strong> se coloca cada elemento, <strong>qué número</strong> lleva y <strong>cómo</strong> se dibuja. Las vamos a ver con este circuito de dos cilindros:</p>
@@ -110,7 +111,7 @@
 <div class="box-content">
 <div id="idevice-msbkixks-rxqc2q447" class="idevice_node text" data-idevice-path="../idevices/text/" data-idevice-type="text" data-idevice-component-type="json" data-idevice-json-data="{&quot;ideviceId&quot;:&quot;idevice-msbkixks-rxqc2q447&quot;}">
 <p>Para analizar un circuito neumático dado, hay que seguir una serie de pasos. Los vamos a ver mediante un ejemplo para fijar ideas. Se trata de analizar el siguiente circuito neumático:</p>
-<p><img src="../content/resources/analisis-circuito.gif" width="700" height="520" style="display: block; margin-left: auto; margin-right: auto;"></p>
+<p><img alt="Circuito del ejemplo. Los pulsadores 1.2 y 1.4 van a la OR 1.8. La OR y el rodillo 1.6, pisado por el vástago, van a la AND 1.10, que manda el avance de la 5/2 1.1. El rodillo 1.3 manda el retroceso. Arriba, el cilindro 1.0." src="../content/resources/analisis-circuito.gif" width="700" height="520" style="display: block; margin-left: auto; margin-right: auto;"></p>
 <p>En este esquema, buena parte de las líneas de señal está dibujada con trazo continuo, algo que verás a menudo. Según la norma, todas las que van de las válvulas de mando a la 1.1 serían discontinuas.</p>
 <h3>1-Identificar los elementos del circuito</h3>
 <p>Lo primero siempre es identificar los componentes del circuito, empezando por los receptores o actuadores. Hay que ser claro, escueto y sencillo a la hora de describir los elementos:</p>
@@ -125,7 +126,7 @@
 </ul>
 <p><strong>Comprueba los números</strong> con las reglas del apartado anterior. Las válvulas de mando 1.2, 1.4 y 1.6, la OR 1.8 y la AND 1.10 llevan número par, porque todas intervienen en la orden de avance. La 1.3 es impar, porque ordena el retroceso. Y la unidad de mantenimiento es la 0.1, porque alimenta a todo el circuito.</p>
 <h3>2-Describir el estado inicial del circuito</h3>
-<p>La <strong>válvula AND 1.10 está bloqueada</strong> porque solo le llega presión por uno de sus lados (desde la válvula 1.6, que se encuentra accionada en el instante inicial, ya que las demás válvulas de mando están bloqueadas).</p>
+<p>A la <strong>válvula AND 1.10</strong> solo le llega presión por un lado. Se la da la 1.6, porque el vástago está dentro y pisa su rodillo. Por el otro lado no le llega nada, porque nadie ha pulsado 1.2 ni 1.4. Como la AND necesita las dos, no deja pasar el aire.</p>
 <p>La <strong>válvula 1.3.</strong> se encuentra en su posición de reposo NC, por lo que también está <strong>bloqueada</strong>.</p>
 <p>Por lo tanto,<strong> la válvula 5/2 permanece en reposo</strong> (no le llega presión a ninguno de sus accionamientos) y el cilindro se encuentra retraído al recibir presión por su lado derecho.</p>
 <h3>3-Explicar lo que sucede a partir de la señal que desencadena el funcionamiento del circuito</h3>
@@ -139,7 +140,7 @@
 <h3>4-Dibujar los cronogramas de los elementos principales del circuito</h3>
 <p>Un <strong>cronograma</strong> dibuja, una debajo de otra, una línea por cada elemento importante del circuito, con el tiempo avanzando hacia la derecha. Así se ve de un vistazo qué ocurre a la vez y qué provoca cada cambio. En las válvulas, la línea está arriba cuando la válvula está accionada (en la 1.1, cuando manda el aire que hace avanzar al cilindro) y abajo cuando está en reposo. En el cilindro, la línea sube mientras el vástago avanza y baja mientras retrocede. Las líneas verticales discontinuas unen cada señal con el cambio que provoca, y la franja de abajo dice en qué fase está el cilindro: reposo, avance o retroceso. Dibuja una línea por cada válvula de mando, otra para la distribuidora y otra para el cilindro; las válvulas OR y AND no la necesitan, porque solo combinan señales que ya están dibujadas.</p>
 <p>En el de la figura se pulsa primero 1.2 y, más tarde, 1.4. Fíjate en que en los dos casos ocurre lo mismo: la 1.1 cambia y el cilindro avanza; en cuanto el vástago sale, deja libre el rodillo de la 1.6; al llegar al final acciona un instante la 1.3, la 1.1 vuelve y el cilindro retrocede hasta pisar de nuevo la 1.6.</p>
-<p><img src="../content/resources/cronograma-ejemplo.jpeg" alt="" width="700" height="499" style="display: block; margin-left: auto; margin-right: auto;"></p>
+<p><img alt="Cronograma de 1.2, 1.4, 1.3, 1.6, 1.1 y 1.0. Dos veces: se pulsa 1.2 o 1.4, la 1.1 cambia, el cilindro avanza y suelta la 1.6; al llegar al final pisa la 1.3, la 1.1 vuelve y el cilindro retrocede." src="../content/resources/cronograma-ejemplo.jpeg" width="700" height="499" style="display: block; margin-left: auto; margin-right: auto;"></p>
 </div>
 </div>
 </article><article id="block-msbkixks-hh4mwonp8" class="box">
@@ -150,13 +151,38 @@
 </button></header>
 <div class="box-content">
 <div id="idevice-msbkixks-svqs3ljdz" class="idevice_node text" data-idevice-path="../idevices/text/" data-idevice-type="text" data-idevice-component-type="json" data-idevice-json-data="{&quot;ideviceId&quot;:&quot;idevice-msbkixks-svqs3ljdz&quot;}">
-<p>Para cada uno de los siguientes circuitos, numera los diferentes elementos según normas (di qué número le corresponde a cada letra) y analiza su funcionamiento con los cuatro pasos del ejemplo. Si un circuito no encaja del todo en las reglas de numeración, elige una numeración coherente con ellas y explícala. Hazlos en tu cuaderno: son para practicar y no se entregan.</p>
+<p>Estos tres circuitos practican lo que te pide el problema 5 del examen: numerar los elementos y explicar qué pasa. Hazlos en el cuaderno, en orden, con los cuatro pasos del ejemplo. No se entregan. Si un circuito no encaja del todo en las reglas de numeración, elige una numeración coherente con ellas y explícala. Cuando termines uno, abre su solución.</p>
+<p><strong>Está bien si</strong> has numerado todos los elementos y has contado qué válvula cambia primero, por qué cámara del cilindro entra el aire y qué hace que el circuito vuelva al principio.</p>
 <h1>Circuito 1</h1>
-<p><img src="../content/resources/ejer-ana-1.png" width="352" height="345" style="display: block; margin-left: auto; margin-right: auto;"></p>
+<p><img alt="Circuito 1. Arriba, D, con dos tomas. A y B, de dos casillas y con muelle, reciben aire del compresor. A va a la toma izquierda de D; B, a la derecha a través de C." src="../content/resources/ejer-ana-1.png" width="352" height="345" style="display: block; margin-left: auto; margin-right: auto;"></p>
+<div class="exe-fx exe-accordion">
+<h2>Solución del circuito 1</h2>
+<p><strong>Elementos.</strong> D es el cilindro de doble efecto, 1.0. A es una 3/2 NC de accionamiento manual y retorno por muelle: la numeramos 1.2, porque su aire hace avanzar el vástago. B es una 3/2 NA de palanca y retorno por muelle: la numeramos 1.3, porque su aire lo hace retroceder. C es un regulador de caudal unidireccional, 1.02, porque frena el avance. El compresor es el 0.1. Este circuito no encaja del todo en las reglas. A y B envían el aire directamente al cilindro, así que a las dos les tocaría el 1.1. Como no puede haber dos 1.1, usamos el par para la que hace avanzar y el impar para la que hace retroceder.</p>
+<p><strong>Estado inicial.</strong> A está cerrada y comunica la cámara izquierda con el escape. B está abierta y da presión a la cámara derecha. El vástago está dentro.</p>
+<p><strong>Avance.</strong> Hay que accionar A y B a la vez. A da presión a la cámara izquierda y B pone la derecha a escape. El aire que sale de la derecha tiene que pasar por el estrangulamiento de C, así que el vástago sale despacio. Si accionas solo A, las dos cámaras quedan a presión: el vástago empuja hacia fuera con muy poca fuerza, porque solo cuenta la superficie que ocupa el vástago. Si accionas solo B, las dos quedan a escape y no se mueve.</p>
+<p><strong>Retroceso.</strong> Al soltar las dos, vuelven por su muelle. El aire entra en la cámara derecha por la antirretorno de C, sin freno, y el vástago entra deprisa.</p>
+<p><strong>Cronograma.</strong> La línea de D sube, despacio, mientras A y B están arriba, se queda arriba y baja, deprisa, al soltarlas.</p>
+</div>
 <h1>Circuito 2</h1>
-<p><img src="../content/resources/ejer-ana-2.png" alt="" width="494" height="441" style="display: block; margin-left: auto; margin-right: auto;"></p>
+<p><img alt="Circuito 2. Las válvulas A y B van a las dos entradas de D, que manda el lado izquierdo de E. La válvula C manda el derecho. E alimenta el cilindro F." src="../content/resources/ejer-ana-2.png" width="494" height="441" style="display: block; margin-left: auto; margin-right: auto;"></p>
+<div class="exe-fx exe-accordion">
+<h2>Solución del circuito 2</h2>
+<p><strong>Elementos.</strong> F es el cilindro de doble efecto, 1.0. E es una 4/2 biestable de accionamiento neumático, 1.1. A es una 3/2 NC de accionamiento manual y retorno por muelle, 1.2. B es una 3/2 NA de palanca y retorno por muelle, 1.4. D es una válvula de simultaneidad (AND), 1.6. C es una 3/2 NC de pedal y retorno por muelle, 1.3, porque ordena el retroceso. El compresor es el 0.1.</p>
+<p><strong>Estado inicial.</strong> B está abierta, así que a la AND ya le llega presión por la derecha. Por la izquierda no le llega nada, porque A está cerrada, y la AND no deja pasar el aire. E da presión a la cámara derecha: el vástago está dentro.</p>
+<p><strong>Avance.</strong> Al accionar A, la AND tiene presión por los dos lados y manda aire al lado izquierdo de E. E cambia, el aire entra por la cámara izquierda y el vástago sale. Aunque sueltes A, E se queda como está, porque es biestable. La palanca B sirve de bloqueo: si está accionada, corta su señal y el cilindro no arranca aunque acciones A.</p>
+<p><strong>Retroceso.</strong> Al pisar el pedal C, llega aire al lado derecho de E, que vuelve a su posición inicial, y el vástago entra. Si en ese momento sigues accionando A, E recibe presión por los dos lados y no cambia.</p>
+<p><strong>Cronograma.</strong> La línea de E sube con A y baja con C. La de F sube cuando sube la de E y baja cuando baja la de E.</p>
+</div>
 <h1>Circuito 3</h1>
-<p><img src="../content/resources/ejer-ana-3.png" alt="" width="417" height="352" style="display: block; margin-left: auto; margin-right: auto;"></p>
+<p><img alt="Circuito 3. Del compresor sale un tubo a A, de dos casillas. De A va a B y, desde ahí, a C y a la única toma de D, que lleva un muelle dentro." src="../content/resources/ejer-ana-3.png" width="417" height="352" style="display: block; margin-left: auto; margin-right: auto;"></p>
+<div class="exe-fx exe-accordion">
+<h2>Solución del circuito 3</h2>
+<p><strong>Elementos.</strong> D es el cilindro de simple efecto con retorno por muelle, 1.0. A es una 3/2 NC de palanca con enclavamiento: es la 1.1, porque manda el aire directamente al cilindro. B es un regulador de caudal unidireccional, 1.02, porque frena el avance. C es un depósito de aire; le damos el 1.04, porque también retrasa el avance. El compresor es el 0.1.</p>
+<p><strong>Estado inicial.</strong> A está cerrada y comunica el circuito con el escape. El muelle mantiene el vástago dentro.</p>
+<p><strong>Avance.</strong> Al mover la palanca, A se queda abierta por el enclavamiento. El aire pasa poco a poco por el estrangulamiento de B y llena a la vez el depósito C y la cámara del cilindro. La presión sube despacio. Cuando vence al muelle, el vástago empieza a salir: sale con retraso y despacio.</p>
+<p><strong>Retroceso.</strong> Al volver a mover la palanca, A comunica con el escape. El aire sale por la antirretorno de B, sin freno, y el muelle mete el vástago deprisa.</p>
+<p><strong>Cronograma.</strong> La línea de D empieza a subir un rato después que la de A y baja en cuanto A vuelve.</p>
+</div>
 </div>
 </div>
 </article>

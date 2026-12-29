@@ -94,6 +94,21 @@
 <div class="box-content">
 <div id="idevice-msbkixkt-simneum002" class="idevice_node text" data-idevice-path="../idevices/text/" data-idevice-type="text" data-idevice-component-type="json" data-idevice-json-data="{&quot;ideviceId&quot;:&quot;idevice-msbkixkt-simneum002&quot;}">
 <div class="bloque bloque-actividad">
+<p><strong>Qué vas a hacer y para qué.</strong> Hasta ahora has calculado cilindros con fórmulas. En esta práctica los pones en marcha: primero explicas tres circuitos ya montados y después montas dos tú. Sirve para comprobar que entiendes por dónde va el aire, que es algo que no se ve en un cálculo. Es individual y vale el 15 % del criterio 4.3; el examen vale el 85 %. Antes de empezar, mira los vídeos de «Ejemplos de circuitos».</p>
+<table class="tabla-datos">
+<thead>
+<tr><th scope="col">Cuándo</th><th scope="col">Qué haces</th><th scope="col">Dónde queda</th></tr>
+</thead>
+<tbody>
+<tr><td><strong>Sesión 1</strong></td><td>Copias la plantilla del informe</td><td>tu Drive</td></tr>
+<tr><td><strong>Sesión 1</strong></td><td>Parte A: pones en marcha tres ejemplos y explicas qué hacen (preguntas 1, 2 y 3)</td><td>último apartado de la plantilla</td></tr>
+<tr><td><strong>Sesión 1</strong></td><td>Parte B, pregunta 4: montas el circuito que sale despacio y entra deprisa</td><td><code>p4.txt</code></td></tr>
+<tr><td><strong>Sesión 2</strong></td><td>Parte B, pregunta 5: montas el arranque con dos condiciones</td><td><code>p5.txt</code></td></tr>
+<tr><td><strong>Sesión 2</strong></td><td>Parte C: explicas tus dos circuitos en el informe</td><td>informe en PDF</td></tr>
+<tr><td><strong>Al acabar</strong></td><td>Subes los tres archivos a Moodle</td><td>tarea de la práctica</td></tr>
+</tbody>
+</table>
+<p>Los archivos se llaman <code>p4</code> y <code>p5</code> por el número de la pregunta.</p>
 <p>Se entrega en Moodle, en la tarea <strong>Práctica · Simulación de circuitos neumáticos</strong>: dos archivos de esquema (<code>p4.txt</code> y <code>p5.txt</code>) y un informe en PDF.</p>
 <p><strong>El informe se escribe sobre esta plantilla:</strong> haz tu propia copia desde el enlace, con tu cuenta de educaand, y complétala. La copia se guarda sola en tu Drive.</p>
 <p style="text-align: center; font-size: 1.15em;"><strong><a href="https://docs.google.com/document/d/1nOCUh31YPFS6aBsG2taHEa_g3tbHxIZKAgpr8JEpHCE/copy" target="_blank" rel="noopener noreferrer">▶ Copiar la plantilla del informe</a></strong></p>
@@ -108,29 +123,41 @@
 <ol>
 <li>Abre <em>Ejemplos → Simple → Válvula 3/2</em> y ponlo en marcha. Acciona el pulsador y suéltalo. Explica qué hace el cilindro en cada caso y qué devuelve el vástago a su posición, ya que no hay aire empujándolo de vuelta.</li>
 <li>Abre <em>Ejemplos → Doble → Válvula 5/2 manual</em>. Explica en qué se diferencia del anterior y por qué aquí el retroceso también se hace con aire a presión.</li>
-<li>Abre <em>Ejemplos → Doble → Válvula 5/2 + Rodillo + Caudal</em>. El cilindro va y viene solo. Míralo con atención: <strong>no tarda lo mismo en salir que en entrar</strong>. Di qué componente lo provoca, qué hace que el ciclo se repita sin tocar nada y qué ocurriría si cerraras del todo ese componente. Compruébalo con <em>Editar → Opciones</em>: el simulador no deja cerrarlo por completo, así que ciérralo todo lo que te deje (10), vuelve a ponerlo en marcha, espera al menos un minuto antes de sacar conclusiones y razona qué pasaría si se cerrara del todo.</li>
+<li>Abre <em>Ejemplos → Doble → Válvula 5/2 + Rodillo + Caudal</em>. El cilindro va y viene solo. Míralo con atención: <strong>no tarda lo mismo en salir que en entrar</strong>.
+<ol style="list-style-type: lower-alpha;">
+<li>Di qué componente hace que tarde distinto. Si hay varios iguales, di cuál.</li>
+<li>Di qué hace que el ciclo se repita solo.</li>
+<li>Antes de tocar nada, escribe qué crees que pasaría si cerraras del todo ese componente.</li>
+<li>Compruébalo: en <em>Editar → Opciones</em> pon la apertura en 10, que es el mínimo que deja el simulador. Ponlo en marcha y espera al menos un minuto y medio.</li>
+<li>Explica qué has visto y qué pasaría si se pudiera cerrar del todo.</li>
+</ol>
+</li>
 </ol>
 <h4>Parte B · Resolver</h4>
 <p>Los dos circuitos de esta parte se montan <strong>desde cero</strong>, con <em>Archivo → Nuevo Esquema</em>. No partas de un ejemplo ni de un archivo que te pase otra persona: el propio simulador te lo indica. En la esquina superior derecha del área de dibujo, donde aparecen las coordenadas, hay un recuadro que se ve <strong>verde mientras el circuito sea tuyo</strong> y se vuelve <strong>blanco en cuanto abres un ejemplo o un archivo ajeno</strong>. En estos dos circuitos tiene que quedarse verde. Al corregir se comparan los archivos de toda la clase, y esa marca viaja dentro del archivo.</p>
 <ol start="4">
-<li><strong>La velocidad, al revés.</strong> Monta un cilindro de doble efecto gobernado por una válvula 5/2 y regula su velocidad para que <strong>salga despacio y entre deprisa</strong>, justo al contrario que el ejemplo de la parte A. Puedes usar cualquiera de las dos válvulas 5/2 del simulador. Para saber si la diferencia es suficiente, cuenta los segundos que dura cada carrera. Como orientación, en el ejemplo de la parte A la lenta dura algo más del doble que la rápida: si tu salida dura al menos el doble que tu entrada, se ve sin dudar. Si no, cambia la regulación y vuelve a probar. Guárdalo con el nombre <code>p4.txt</code>.</li>
+<li><strong>La velocidad, al revés.</strong> Monta un cilindro de doble efecto gobernado por una válvula 5/2 y regula su velocidad para que <strong>salga despacio y entre deprisa</strong>, justo al contrario que el ejemplo de la parte A. Puedes usar cualquiera de las dos válvulas 5/2 del simulador. Para saber si la diferencia es suficiente, cuenta los segundos que dura cada carrera. No cuentes la primera salida: al arrancar, puede que el aire todavía no la frene. Como orientación, en el ejemplo de la parte A la carrera lenta dura casi cuatro veces lo que la rápida, contando solo mientras el vástago se mueve. No hace falta tanto: si tu salida dura al menos el doble que tu entrada, se ve sin dudar. Si no, cambia la regulación y vuelve a probar. Guárdalo con el nombre <code>p4.txt</code>.</li>
 <li><p><strong>Arranque con dos condiciones.</strong> En muchas máquinas el cilindro no debe arrancar con una sola orden: tienen que cumplirse dos condiciones a la vez, por ejemplo que la pieza esté colocada y que se haya dado la marcha. Monta un circuito con un cilindro de doble efecto que cumpla estos tres requisitos:</p>
 <ul>
 <li>solo avanza si están accionadas <strong>las dos</strong> válvulas de mando, la de «pieza colocada» y la de «marcha»; con una sola, no se mueve;</li>
 <li>el retroceso no lo ordenas tú con otra válvula: lo da el propio vástago al <strong>llegar al final de su recorrido</strong>, y se produce en cuanto dejas de accionar una de las dos válvulas de mando. Mientras sigan las dos accionadas, el vástago se queda fuera;</li>
 <li>las dos válvulas de mando son <em>Válvula 3/2 manual</em>, no pulsadores.</li>
 </ul>
-<p>Lo de las válvulas manuales es por el simulador: con el ratón solo se puede apretar un pulsador cada vez, y en cuanto lo sueltas vuelve a su posición, así que nunca estarían los dos accionados a la vez. Una válvula manual, en cambio, se queda en la posición en que la dejas: acciona una, luego la otra, y ya están las dos. Antes de darlo por bueno, prueba los cuatro casos (ninguna accionada, solo una, solo la otra y las dos) y comprueba que, con el vástago fuera, vuelve al soltar una. Guárdalo igual, con el nombre <code>p5.txt</code>.</p></li>
+<div class="marco marco-nota"><p><strong>Por qué no usamos pulsadores.</strong> Con el ratón solo se puede apretar un pulsador cada vez, y en cuanto lo sueltas vuelve a su posición: nunca estarían los dos accionados a la vez. Una válvula manual, en cambio, se queda en la posición en que la dejas: acciona una, luego la otra, y ya están las dos.</p></div>
+<p>Antes de darlo por bueno, prueba los cuatro casos (ninguna accionada, solo una, solo la otra y las dos) y comprueba que, con el vástago fuera, vuelve al soltar una. Guárdalo igual, con el nombre <code>p5.txt</code>.</p></li>
 </ol>
 <h4>Parte C · Documentar</h4>
-<p>La plantilla del informe te lleva por los apartados y es la que marca qué hay que entregar: <strong>rellena todos los suyos</strong>, no solo los que se nombran aquí. Para <strong>cada uno de los dos circuitos que has montado</strong> te pide, entre otras cosas:</p>
+<p>En la plantilla tienes que rellenar todo esto.</p>
+<p>De <strong>cada uno de los dos circuitos</strong> que has montado:</p>
 <ul>
-<li>la <strong>lista de componentes</strong> con su nombre técnico —no «la caja de la izquierda», sino «válvula 5/2 de accionamiento manual»—. Incluye todos los símbolos que hayas colocado, también los compresores y los escapes; las tuberías, no;</li>
+<li>la <strong>lista de componentes</strong> con su nombre técnico —no «la caja de la izquierda», sino «válvula 5/2 de accionamiento manual»—. Incluye todos los símbolos que hayas colocado, también los compresores y los escapes; las tuberías, no. Di también para qué sirve cada uno;</li>
 <li>el <strong>funcionamiento paso a paso</strong>: qué ocurre al accionar, por dónde entra el aire, por dónde escapa y qué papel cumple cada componente en ese recorrido;</li>
-<li>una <strong>imagen del circuito</strong>, que se obtiene con <em>Archivo → Guardar Imagen</em>. Sácala en reposo, como se dibujan los esquemas: suelta las válvulas manuales, espera a que el vástago entre y guárdala. Sale también la parte vacía del área de dibujo, así que, una vez pegada en el documento, recórtala (haz clic en ella y usa el icono de recorte) hasta que se lean los símbolos y se puedan seguir las tuberías;</li>
-<li>y, en el primero, <strong>en qué se nota</strong> que la velocidad está invertida.</li>
+<li>una <strong>imagen del circuito</strong>, que se obtiene con <em>Archivo → Guardar Imagen</em>. Sácala en reposo, como se dibujan los esquemas: suelta las válvulas manuales, espera a que el vástago entre y guárdala. Sale también la parte vacía del área de dibujo, así que, una vez pegada en el documento, recórtala (haz clic en ella y usa el icono de recorte) hasta que se lean los símbolos y se puedan seguir las tuberías.</li>
 </ul>
-<p>El último apartado de la plantilla recoge las respuestas de la parte A. Cuando lo tengas todo, descarga el informe en PDF (en el documento, <em>Archivo → Descargar</em>) y súbelo a la tarea de Moodle. Antes de salir, comprueba que están los tres archivos: <code>p4.txt</code>, <code>p5.txt</code> y el PDF.</p>
+<p><strong>Solo del primero:</strong> en qué se nota que la velocidad está invertida, qué componente lo consigue, en qué dirección deja pasar el aire libremente y qué verías si lo cerraras del todo.</p>
+<p><strong>Solo del segundo:</strong> qué pasa en los cuatro casos de las válvulas de mando (ninguna accionada, solo una, solo la otra y las dos), qué provoca el retroceso, qué ocurre si el vástago llega al final y siguen las dos accionadas, y por qué la 5/2 tiene que ser biestable y qué pasaría con una monoestable.</p>
+<p>En el <strong>último apartado</strong>, tus respuestas de la parte A.</p>
+<p>Cuando lo tengas todo, descarga el informe en PDF (en el documento, <em>Archivo → Descargar</em>) y súbelo a la tarea de Moodle. Antes de salir, comprueba que están los tres archivos: <code>p4.txt</code>, <code>p5.txt</code> y el PDF.</p>
 </div>
 <div class="bloque bloque-nota">
 <p class="bloque-titulo">Lo que este simulador no hace</p>

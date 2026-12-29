@@ -173,23 +173,27 @@
 <p>De la tabla anterior se deduce que la presión, expresada en atm, bar y kp/cm<sup>2</sup> nos da unos valores muy aproximados, por lo que, en algunas ocasiones, se pueden aproximar y considerar 1 atm&nbsp;≈ 1 bar&nbsp;≈ 1&nbsp;kp/cm<sup>2</sup></p>
 <p>La presión de un fluido se puede expresar en términos absolutos pero, muchas veces, se expresa <strong>referida al valor de la presión atmosférica</strong>, ya que es la <strong>diferencia con esa presión</strong> la que puede <strong>realizar un trabajo útil neto</strong> (dado que las instalaciones funcionan sumergidas en la atmósfera y no en el vacío). Por tanto, distinguiremos entre:</p>
 <ul>
-<li><strong>Presión absoluta o barométrica (p<sub>abs</sub>):</strong> la presión total del fluido, medida desde el vacío (presión cero): la fuerza que ejercen sus moléculas sobre cada unidad de superficie.</li>
+<li><strong>Presión absoluta (p<sub>abs</sub>):</strong> la presión total del fluido, medida desde el vacío, que es la presión cero. No la confundas con la barométrica, que es otro nombre de la atmosférica: la que mide un barómetro.</li>
 <li><strong>Presión relativa o manométrica (p<sub>man</sub>):</strong> la obtenida al restar a la presión absoluta el valor de la presión atmosférica (p<sub>atm</sub>).</li>
 </ul>
 <p>La figura lo muestra como alturas medidas desde el vacío, que es la línea de abajo: la presión atmosférica (en verde), la absoluta del fluido (en rojo) y, entre las dos, la relativa (en azul), que es solo lo que la absoluta supera a la atmosférica. Por ejemplo, si el manómetro de una rueda marca 2,2 bar, esa es su presión relativa; dentro hay 2,2 + 1,013 ≈ 3,2 bar absolutos. Y una rueda pinchada, con el manómetro en 0, sigue teniendo dentro aire a la presión atmosférica: 1,013 bar absolutos.</p>
-<p><img src="../content/resources/p-relativa.jpeg" alt="" width="400" height="309" style="display: block; margin-left: auto; margin-right: auto;"></p>
+<p><img alt="Escala de presiones medida desde el vacío, que está abajo. A media altura, la presión atmosférica, 1 atm; más arriba, la absoluta. La relativa es el tramo entre las dos." src="../content/resources/p-relativa.jpeg" width="400" height="309" style="display: block; margin-left: auto; margin-right: auto;"></p>
 <p>Se cumplirá, por tanto:</p>
-<div class="marco-formula"><p class="formula-bloque">\[p_{man}=p_{abs}-p_{atm}=\frac{F}{S}-1 \ atm\]</p></div>
+<div class="marco-formula"><p class="formula-bloque">\[p_{man}=p_{abs}-p_{atm}\]</p></div>
 <h3>Presión de vapor</h3>
 <p>Es la presión que ejercen las moléculas de un líquido al vaporizarse sobre la superficie del líquido. Esta presión depende de la temperatura. Si la presión de vapor se iguala a la del ambiente, el fluido hierve (cambia de fase).</p>
 <h3>Cavitación</h3>
-<p>Fenómeno que produce que en un fluido se forme una bolsa de vapor (de ese fluido) que vuelve a condensarse. Este fenómeno erosiona las partes metálicas que tiene a su alrededor, al someterlas a grandes gradientes de presión, por lo que es indeseable. Se produce cuando la presión en algún punto del fluido es inferior a la presión de vapor, algo que hay que evitar al diseñar la instalación.</p>
+<p>Si en un punto la presión baja por debajo de la presión de vapor, el líquido <strong>hierve ahí, aunque esté frío</strong>, y se forman burbujas. Cuando las burbujas llegan a una zona de más presión, se aplastan de golpe. Esos golpes van arrancando metal de la bomba o de la tubería. Eso es la <strong>cavitación</strong>, y por eso hay que evitarla al diseñar la instalación.</p>
+<figure class="figure" style="display:block;text-align:center;margin:1em auto">
+<p><a href="../content/resources/foto_cavitacion.jpg" target="_blank" rel="noopener" title="Ampliar la imagen"><img alt="Hélice metálica de tres palas. Una de ellas tiene el borde lleno de agujeros pequeños, como picado." src="../content/resources/foto_cavitacion.jpg" style="width:100%;max-width:600px"/></a></p>
+<figcaption>Hélice de una moto de agua dañada por la cavitación. Las burbujas han arrancado metal en el borde, que es donde la pala va más deprisa. Foto: Erik Axdahl, <a href="https://commons.wikimedia.org/wiki/File:Cavitation_Propeller_Damage.JPG" target="_blank" rel="noopener">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.5/deed.es" target="_blank" rel="noopener">CC BY-SA 2.5</a>. <a href="../content/resources/foto_cavitacion.jpg" target="_blank" rel="noopener" title="Ampliar la imagen">Ampliar</a></figcaption>
+</figure>
 <h2>Viscosidad</h2>
 <p>Es debida al roce entre las moléculas de un fluido. Por lo tanto, representa una medida de la <strong>resistencia del fluido a su movimiento.</strong> En todos los líquidos, <strong>la viscosidad disminuye con el aumento de la temperatura</strong>.</p>
 <p>La viscosidad de un fluido se suele medir mediante alguna de estas dos magnitudes:</p>
 <ul>
-<li><strong>Viscosidad dinámica (μ):</strong> se mide en <strong>p</strong><span style="font-size: 1.05em;"><strong>ascales-segundo (Pa·s)</strong> </span><span style="font-size: 1.05em;">en el Sistema Internacional. Sin embargo, por tradición, es muy habitual tener la viscosidad expresada en una unidad propia del sistema cegesimal, llamada <strong>poise (P)</strong>. La equivalencia con el Sistema Internacional es la siguiente:&nbsp;</span><strong style="text-align: center; font-size: 1.05em;">1 P = 0,1 Pa·s</strong></li>
-<li><strong style="text-align: center; font-size: 1.05em;">Viscosidad cinemática (ν): </strong>no es más que la viscosidad dinámica dividida entre la densidad del fluido: <strong>\(\nu =\frac{\mu}{\rho }\)</strong>. En el Sistema Internacional se mide en <strong>metros cuadrados por segundo (m<sup>2</sup>/s)</strong>, aunque también es habitual expresarla en una unidad del sistema cegesimal llamada <strong>stokes (St)</strong>. La equivalencia es: <strong>1 St = 1 cm<sup>2</sup>/s = 0,0001 m<sup>2</sup>/s</strong></li>
+<li><strong>Viscosidad dinámica (μ):</strong> en el Sistema Internacional se mide en <strong>pascales-segundo (Pa·s)</strong>, pero es muy habitual darla en otra unidad, el <strong>poise (P)</strong>: <strong>1 P = 0,1 Pa·s</strong>.</li>
+<li><strong>Viscosidad cinemática (ν):</strong> es la dinámica dividida entre la densidad del fluido: <strong>\(\nu =\frac{\mu}{\rho }\)</strong>. En el Sistema Internacional se mide en <strong>m<sup>2</sup>/s</strong>, pero es muy habitual darla en <strong>stokes (St)</strong>: <strong>1 St = 1 cm<sup>2</sup>/s = 0,0001 m<sup>2</sup>/s</strong>.</li>
 </ul>
 <h3>Número de Reynolds (Re)</h3>
 <p>El <strong>número de Reynolds (Re)</strong> es un valor adimensional que relaciona las <strong>fuerzas de inercia</strong> que tienden a mover un fluido con las <strong>fuerzas resistentes o viscosas</strong>, que tienden a detenerlo:</p>
@@ -235,9 +239,9 @@
 <p><strong>Resultado:</strong> a) Re = 834,8: régimen laminar; b) hasta unos 6,61 m/s.</p>
 </div>
 <p>En este vídeo puedes ampliar información sobre el régimen laminar y, sobre todo, el <strong>régimen turbulento</strong>:</p>
-<p style="text-align: center;"><iframe width="560" height="314" src="https://www.youtube.com/embed/3bkh3HkKL8w" allowfullscreen="allowfullscreen" referrerpolicy="strict-origin-when-cross-origin"></iframe></p>
+<p style="text-align: center;"><iframe title="Vídeo: Régimen laminar y régimen turbulento" width="560" height="314" src="https://www.youtube.com/embed/3bkh3HkKL8w" allowfullscreen="allowfullscreen" referrerpolicy="strict-origin-when-cross-origin"></iframe></p>
 <p style="text-align: left;">Os dejo otro vídeo centrado esta vez en el <strong>flujo laminar</strong>:</p>
-<p style="text-align: center;"><iframe width="560" height="314" src="https://www.youtube.com/embed/y7Hyc3MRKno" allowfullscreen="allowfullscreen" referrerpolicy="strict-origin-when-cross-origin"></iframe></p>
+<p style="text-align: center;"><iframe title="Vídeo: Flujo laminar" width="560" height="314" src="https://www.youtube.com/embed/y7Hyc3MRKno" allowfullscreen="allowfullscreen" referrerpolicy="strict-origin-when-cross-origin"></iframe></p>
 <h2>Caudal</h2>
 <p>El caudal r<span style="font-size: 1.05em;">epresenta el volumen de un fluido </span><span style="font-size: 1.05em;">V </span><span style="font-size: 1.05em;">que pasa por una sección </span><span style="font-size: 1.05em;">S</span><span style="font-size: 1.05em;">, transversal a la&nbsp;</span><span style="font-size: 1.05em;">corriente, en una unidad de tiempo </span><span style="font-size: 1.05em;">t:</span></p>
 <div class="marco-formula"><p class="formula-bloque">\[Q=\frac{V}{t}\]</p></div>
@@ -249,7 +253,7 @@
 </ul>
 <p>En ocasiones, por conveniencia, el caudal se expresa en unidades que no son del SI. En concreto, es frecuente utilizar L/s, L/min o m<sup>3</sup>/h.</p>
 <p>Cuando el fluido se desplaza por una tubería de sección transversal S y se mueve a una velocidad constante, podemos expresar el caudal en función de la velocidad que lleva el fluido por la tubería:</p>
-<p><img src="../content/resources/caudal-sv.jpeg" width="499" height="235" style="display: block; margin-left: auto; margin-right: auto;"></p>
+<p><img alt="Tubería con una rebanada de fluido de sección S y longitud L que avanza. Su volumen es S por L." src="../content/resources/caudal-sv.jpeg" width="499" height="235" style="display: block; margin-left: auto; margin-right: auto;"></p>
 <p class="formula-bloque">\[Q=\frac{V}{t}=\frac{S·L}{t}=S·v\]</p>
 <div class="marco-formula"><p class="formula-bloque">\[Q=S·v\]</p></div>
 <h3>Potencia necesaria para mover un fluido</h3>
@@ -286,8 +290,7 @@
 </button></header>
 <div class="box-content">
 <div id="idevice-msbkixks-ecrze7tzr" class="idevice_node text" data-idevice-path="../idevices/text/" data-idevice-type="text" data-idevice-component-type="json" data-idevice-json-data="{&quot;ideviceId&quot;:&quot;idevice-msbkixks-ecrze7tzr&quot;}">
-<p>Los fluidos cumplen una serie de principios físicos que nos permiten calcular cómo será su evolución y el valor de algunas de sus propiedades a partir de otras. Algunos de estos principios son de aplicación para cualquier tipo de fluido, pero otros son exclusivos de líquidos (pues requieren que la densidad sea constante) o de gases.</p>
-<p>En esta sección veremos algunos principios físicos propios de los gases. Antes, una regla que vale para todas estas leyes:</p>
+<p>Con estas leyes podrás calcular cómo cambian la presión, el volumen o la velocidad de un fluido. Unas valen solo para gases y otras, solo para líquidos. Empezamos por las de los gases. Antes, una regla que vale para todas ellas:</p>
 <div class="bloque bloque-nota"><p class="marco-titulo">Leyes de los gases: presión absoluta y temperatura en kelvin</p>
 <p>Las leyes de los gases relacionan la presión que tiene realmente el gas con su volumen y su temperatura. Por eso, cada vez que apliques una de ellas:</p>
 <ul>
@@ -301,6 +304,10 @@
 <h2>Ley de Boyle-Mariotte</h2>
 <p>Si consideramos una cantidad fija de <strong>gas perfecto</strong> (o ideal: el modelo de gas que conoces de Física y Química; el aire de una instalación neumática se comporta casi como él) encerrada en un cilindro en el que provocamos una expansión o una compresión <strong>isotérmica</strong>, es decir, a temperatura constante, se cumple:</p>
 <div class="marco-formula"><p class="formula-bloque">\[p_{1}·V_{1}=p_{2}·V_{2}=k\]</p></div>
+<figure class="figure" style="display:block;text-align:center;margin:1em auto">
+<p><a href="../content/resources/bomba_bici.jpg" target="_blank" rel="noopener" title="Ampliar la imagen"><img alt="Una mano empuja el mango de una bomba de bicicleta de mano, delante de una rueda." src="../content/resources/bomba_bici.jpg" style="width:100%;max-width:560px"/></a></p>
+<figcaption>Tapa la salida de una bomba y empuja: el mismo aire ocupa menos sitio y su presión sube. Imagen generada con IA (Gemini), recortada y revisada por mí. <a href="../content/resources/bomba_bici.jpg" target="_blank" rel="noopener" title="Ampliar la imagen">Ampliar</a></figcaption>
+</figure>
 <p>Las presiones \(p_{1}\) y \(p_{2}\) son <strong>absolutas</strong>, y \(k\) es una constante (cada ley tiene la suya). Si la presión absoluta se duplica, el volumen se reduce a la mitad.</p>
 <h2>Ley de Charles</h2>
 <p>Si consideramos una cantidad fija de <strong>gas perfecto</strong> encerrada en un cilindro en el que provocamos una expansión o una compresión <strong>isobárica</strong>, es decir, a presión constante, se cumple:</p>
@@ -374,7 +381,7 @@
 <div class="exe-fx exe-tabs">
 <h2>Ley de continuidad</h2>
 <p>Considerando a los líquidos como <strong>incompresibles</strong> y con <strong>densidades constantes</strong>, la ley de continuidad nos dice que <strong>por cada sección de un tubo pasará siempre el mismo caudal</strong>.</p>
-<p><img src="../content/resources/continuidad.png" width="401" height="163" style="display: block; margin-left: auto; margin-right: auto;"></p>
+<p><img alt="Tubería que se estrecha. En la parte ancha, de sección S1, la flecha de la velocidad v1 es corta; en la estrecha, S2, la de v2 es más larga." src="../content/resources/continuidad.png" width="520" height="208" style="display: block; margin-left: auto; margin-right: auto;"></p>
 <p>En efecto, los caudales serán: \(Q_{1}=\frac{V_{1}}{t}\) y \(Q_{2}=\frac{V_{2}}{t}\).</p>
 <p>Como el líquido es incompresible, V<sub>1</sub> = V<sub>2</sub>. Por lo tanto, <strong>Q<sub>1</sub> = Q<sub>2</sub></strong>.</p>
 <p>También vimos antes que el caudal puede ponerse en función de la velocidad del fluido y la sección de paso: \(Q = v·S\).</p>
@@ -399,7 +406,7 @@
 <h2>Principio de Pascal</h2>
 <p>La <strong>presión</strong> aplicada a un <strong>fluido confinado</strong> se transmite íntegramente y por igual en todas las direcciones.</p>
 <p>Este principio se utiliza en la llamada <strong>prensa hidráulica</strong>, que es un dispositivo con dos cilindros de secciones diferentes S<sub>1</sub> y S<sub>2</sub> unidos por un conducto y rellenos de un fluido hidráulico:</p>
-<p><img src="../content/resources/prensa-hid.png" alt="" width="350" height="210" style="display: block; margin-left: auto; margin-right: auto;"></p>
+<p><img alt="Prensa hidráulica: la fuerza F1 baja el émbolo pequeño, S1, y el líquido empuja hacia arriba el grande, S2, con la fuerza F2." src="../content/resources/prensa-hid.png" width="350" height="210" style="display: block; margin-left: auto; margin-right: auto;"></p>
 <p>El principio de Pascal nos dice que la presión en todos los puntos del fluido es la misma, por lo que \(p_{1}=p_{2}\). Por lo tanto, teniendo en cuenta la definición de presión:</p>
 <div class="marco-formula"><p class="formula-bloque">\[\frac{F_{1}}{S_{1}}=\frac{F_{2}}{S_{2}}\]</p></div>
 <p>Despejando, podemos ver que <strong>la relación entre las fuerzas en ambos cilindros es la misma que la relación entre las secciones</strong>:</p>
@@ -437,10 +444,14 @@
 <li><strong>Gatos y elevadores hidráulicos de taller:</strong> con una palanca se bombea aceite desde un émbolo pequeño, y el émbolo grande levanta el coche. La palanca, a su vez, multiplica la fuerza de la mano por la relación entre sus brazos (<strong>ley de la palanca</strong>): la fuerza sobre el émbolo pequeño es la de la mano multiplicada por la distancia del apoyo a la mano y dividida por la distancia del apoyo al émbolo. Si empujas a 40 cm del apoyo y el émbolo está unido a 5 cm, sobre él actúa 8 veces tu fuerza, y el principio de Pascal la multiplica después otra vez.</li>
 <li><strong>Maquinaria de obra y agrícola:</strong> en excavadoras, grúas o tractores, una bomba da presión al aceite y los cilindros hidráulicos la convierten en fuerzas muy grandes.</li>
 </ul>
+<figure class="figure" style="display:block;text-align:center;margin:1em auto">
+<p><a href="../content/resources/foto_gato_botella.jpg" target="_blank" rel="noopener" title="Ampliar la imagen"><img alt="Gato hidráulico usado: un cuerpo ancho con el émbolo grande arriba y, a su lado, una bomba pequeña con un tubo para la palanca." src="../content/resources/foto_gato_botella.jpg" style="width:100%;max-width:320px"/></a></p>
+<figcaption>Gato de botella. La palanca entra en el tubo de la derecha y mueve el émbolo pequeño; el grande es el que sube por el centro. Foto: Rasbak, <a href="https://commons.wikimedia.org/wiki/File:Hydraulic_botle_jack.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/deed.es" target="_blank" rel="noopener">CC BY-SA 3.0</a>. <a href="../content/resources/foto_gato_botella.jpg" target="_blank" rel="noopener" title="Ampliar la imagen">Ampliar</a></figcaption>
+</figure>
 <p>Ojo: el principio de Pascal vale para un líquido <strong>encerrado y en reposo</strong>. Si hay diferencias de altura, la presión cambia con la profundidad (lo ves en la pestaña de presión hidrostática), y si el líquido se mueve, cambia también con la velocidad (teorema de Bernoulli).</p>
 <h2>Presión hidrostática</h2>
 <p>En el caso de tener un <strong>fluido en reposo</strong>, la presión total en un punto será la que haya <strong>en la superficie del fluido</strong>, más la debida al <strong>peso del propio fluido que esté por encima</strong>.</p>
-<p><img src="../content/resources/p-hidrostatica.png" width="300" height="275" style="display: block; margin-left: auto; margin-right: auto;"></p>
+<p><img alt="Depósito con un líquido de densidad ρ. En la superficie, la presión pa; a una profundidad h, la presión p." src="../content/resources/p-hidrostatica.png" width="300" height="275" style="display: block; margin-left: auto; margin-right: auto;"></p>
 <p>Por consiguiente, <strong>la presión depende de la profundidad</strong> a la que nos encontremos:</p>
 <div class="marco-formula"><p class="formula-bloque">\[p=p_{a}+\rho·g·h\]</p></div>
 <p>Donde:</p>
@@ -471,7 +482,7 @@
 <h2>Teorema de Bernoulli</h2>
 <p>El teorema de Bernoulli consiste en aplicar el principio de conservación de la energía al flujo de un fluido a través de un conducto.</p>
 <p>En el caso más general, consideramos un conducto con sección variable y altura también variable como el de la figura:</p>
-<p><img src="../content/resources/bernoulli.png" alt="" width="500" height="346" style="display: block; margin-left: auto; margin-right: auto;"></p>
+<p><img alt="Conducto que sube y se ensancha. En el punto 1, sección S1, velocidad v1 y altura h1; en el 2, S2, v2 y h2, medidas desde el mismo suelo." src="../content/resources/bernoulli.png" width="500" height="346" style="display: block; margin-left: auto; margin-right: auto;"></p>
 <p>La energía total del fluido es debida a varios efectos:</p>
 <ul>
 <li>Energía <strong>potencial</strong>: \(m·g·h\)</li>
@@ -522,9 +533,9 @@
 </div>
 <h2>Efecto Venturi</h2>
 <p>El efecto Venturi consiste en que un&nbsp;fluido en movimiento dentro de un conducto cerrado <strong>disminuye su&nbsp;presión&nbsp;cuando aumenta la&nbsp;velocidad&nbsp;</strong>al pasar por una zona de <strong>sección menor</strong>.</p>
-<p>En ciertas condiciones, cuando el aumento de velocidad es muy grande, se llegan a producir grandes diferencias de presión y entonces, si en este punto del conducto se introduce el extremo de otro conducto, se produce una <strong>aspiración</strong> del fluido de este conducto, que se <strong>mezclará</strong> con el que circula por el primer conducto.</p>
+<p>Si la velocidad aumenta mucho, la presión en el estrechamiento baja mucho. Si ahí conectas otro tubo, el fluido de ese tubo es <strong>aspirado</strong> y se mezcla con el principal. Así funciona un pulverizador de perfume.</p>
 <p>El efecto Venturi puede explicarse directamente utilizando el teorema de Bernoulli y la ley de continuidad. Supongamos el sistema de la figura:</p>
-<p><img src="../content/resources/Venturifixed2.png" alt="" width="599" height="294" style="display: block; margin-left: auto; margin-right: auto;">Si aplicamos el teorema de Bernoulli en los dos puntos 1 y 2, teniendo en cuenta que la tubería es horizontal (se eliminan los términos debidos a la energía potencial):</p>
+<p><a href="../content/resources/Venturifixed2.png" target="_blank" rel="noopener" title="Ampliar la imagen"><img alt="Tubo que se estrecha en el centro. En la zona ancha, la velocidad es menor y el líquido sube más por el tubo vertical; en la estrecha, la velocidad es mayor y sube menos, porque la presión es menor." src="../content/resources/Venturifixed2.png" width="640" height="314" style="display: block; margin-left: auto; margin-right: auto;"></a><a href="../content/resources/Venturifixed2.png" target="_blank" rel="noopener" title="Ampliar la imagen" style="display:block;text-align:center;font-size:.85em">Ampliar</a>Si aplicamos el teorema de Bernoulli en los dos puntos 1 y 2, teniendo en cuenta que la tubería es horizontal (se eliminan los términos debidos a la energía potencial):</p>
 <p class="formula-bloque">\[p_{1}+\frac{1}{2}\rho·v_{1}^{2}=p_{2}+\frac{1}{2}\rho·v_{2}^{2}\]</p>
 <p>Reorganizando, tenemos que:</p>
 <p class="formula-bloque">\[p_{1}-p_{2}=\frac{1}{2}\rho·v_{2}^{2}-\frac{1}{2}\rho·v_{1}^{2}\]</p>
@@ -554,7 +565,7 @@
 <h3>Ejemplos de aplicación del efecto Venturi</h3>
 <ul>
 <li><strong>Atomizadores:</strong>&nbsp;dispositivos como los pulverizadores de perfume utilizan el efecto Venturi. Al presionar el pulverizador, se acelera el aire, disminuyendo su presión y succionando el líquido, que se mezcla con el aire y se dispersa en forma de pequeñas gotas.</li>
-<li><strong>Fertirrigación:</strong>&nbsp;un sistema por el cual se disuelve de forma más efectiva un fertilizante en agua para poder regar. No se produce una disolución en sí, sino una inyección directa del soluto en el disolvente, el agua.</li>
+<li><strong>Fertirrigación:</strong> el agua de riego pasa por un estrechamiento y aspira sola el fertilizante, sin necesidad de otra bomba.</li>
 <li><strong>Sistemas de aireación:</strong>&nbsp;En acuarios y sistemas de cultivo hidropónicos, se utilizan dispositivos basados en el efecto Venturi para introducir aire en el agua.</li>
 <li><strong>Medición de flujos:</strong>&nbsp;Los caudalímetros basados en el principio Venturi miden el caudal de un fluido en un conducto basándose en la variación de presión.</li>
 </ul>
@@ -575,6 +586,7 @@
 <p>Veintisiete problemas sobre los principios que gobiernan los circuitos hidráulicos, con sus resultados: principio de Pascal, ecuación de continuidad, teorema de Bernoulli, efecto Venturi, número de Reynolds y potencia hidráulica.</p>
 <p><strong>Antes de empezar.</strong> Los valores de g, de la densidad del agua y de la presión atmosférica están al principio de la colección; no cambies 9,81 m/s<sup>2</sup> por 10. Da cada resultado final con su unidad y con al menos tres cifras significativas, y escribe los pasos intermedios con una o dos cifras más, para no arrastrar el redondeo. Por ejemplo, si en el ejemplo resuelto de la bomba redondearas la sección a 3·10<sup>−4</sup> m<sup>2</sup>, el caudal saldría 45 dm<sup>3</sup>/min en lugar de 47,1. En el examen se aplica lo mismo.</p>
 <p><a href="../content/resources/coleccion_hidraulica.pdf" target="_blank" rel="noopener noreferrer" download="coleccion_hidraulica.pdf">Colección de problemas de hidráulica (PDF)</a></p>
+<p>Y para practicar con enunciados reales: <a href="../content/resources/problemas_pau_neumatica_hidraulica.pdf" target="_blank" rel="noopener noreferrer" download="problemas_pau_neumatica_hidraulica.pdf">Problemas de neumática e hidráulica de la PAU desde 2024, con sus resultados (PDF)</a></p>
 </div>
 </div>
 </article>
