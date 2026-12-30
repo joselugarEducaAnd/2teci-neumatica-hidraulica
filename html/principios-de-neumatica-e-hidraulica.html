@@ -176,7 +176,7 @@
 <li><strong>Presión absoluta (p<sub>abs</sub>):</strong> la presión total del fluido, medida desde el vacío, que es la presión cero. No la confundas con la barométrica, que es otro nombre de la atmosférica: la que mide un barómetro.</li>
 <li><strong>Presión relativa o manométrica (p<sub>man</sub>):</strong> la obtenida al restar a la presión absoluta el valor de la presión atmosférica (p<sub>atm</sub>).</li>
 </ul>
-<p>La figura lo muestra como alturas medidas desde el vacío, que es la línea de abajo: la presión atmosférica (en verde), la absoluta del fluido (en rojo) y, entre las dos, la relativa (en azul), que es solo lo que la absoluta supera a la atmosférica. Por ejemplo, si el manómetro de una rueda marca 2,2 bar, esa es su presión relativa; dentro hay 2,2 + 1,013 ≈ 3,2 bar absolutos. Y una rueda pinchada, con el manómetro en 0, sigue teniendo dentro aire a la presión atmosférica: 1,013 bar absolutos.</p>
+<p>La figura lo muestra como alturas medidas desde el vacío, que es la línea de abajo: la presión atmosférica (en verde), la absoluta del fluido (en rojo) y, entre las dos, la relativa (en azul), que es solo lo que la absoluta supera a la atmosférica. Por ejemplo, si el manómetro de una rueda marca 2,2 bar, esa es su presión relativa; dentro hay 2,2 + 1,013 = 3,213 bar absolutos. Y una rueda pinchada, con el manómetro en 0, sigue teniendo dentro aire a la presión atmosférica: 1,013 bar absolutos.</p>
 <p><img alt="Escala de presiones medida desde el vacío, que está abajo. A media altura, la presión atmosférica, 1 atm; más arriba, la absoluta. La relativa es el tramo entre las dos." src="../content/resources/p-relativa.jpeg" width="400" height="309" style="display: block; margin-left: auto; margin-right: auto;"></p>
 <p>Se cumplirá, por tanto:</p>
 <div class="marco-formula"><p class="formula-bloque">\[p_{man}=p_{abs}-p_{atm}\]</p></div>
@@ -231,12 +231,12 @@
 <p class="formula-bloque">\[Re=\frac{\text{2,4}\ \text{m/s}·\text{0,016}\ \text{m}}{\text{0,46}\cdot 10^{-4}\ \text{m}^{2}/\text{s}}=\text{834,8}\]</p>
 <p>El número de Reynolds no tiene unidades: todas se simplifican. Como 834,8 es menor que 2 300, el régimen es <strong>laminar</strong>.</p>
 <p>Si en lugar de ν te dieran la viscosidad dinámica, se usa la otra forma y sale lo mismo. Aquí sería</p>
-<p class="formula-bloque">\[\mu=\nu·\rho=\text{0,46}\cdot 10^{-4}·870=\text{0,0400}\ \text{Pa·s}\]</p>
+<p class="formula-bloque">\[\mu=\nu·\rho=\text{0,46}\cdot 10^{-4}·870=\text{0,04002}\ \text{Pa·s}\]</p>
 <p>y \(Re=\rho·v·D/\mu\) vuelve a dar 834,8.</p>
 <p><strong>b)</strong> El régimen deja de ser laminar cuando Re llega a 2 300. Despejamos la velocidad:</p>
 <p class="formula-bloque">\[v_{max}=\frac{Re·\nu}{D}\]</p>
-<p class="formula-bloque">\[v_{max}=\frac{2\,300·\text{0,46}\cdot 10^{-4}\ \text{m}^{2}/\text{s}}{\text{0,016}\ \text{m}}=\text{6,61}\ \text{m/s}\]</p>
-<p><strong>Resultado:</strong> a) Re = 834,8: régimen laminar; b) hasta unos 6,61 m/s.</p>
+<p class="formula-bloque">\[v_{max}=\frac{2\,300·\text{0,46}\cdot 10^{-4}\ \text{m}^{2}/\text{s}}{\text{0,016}\ \text{m}}=\text{6,6125}\ \text{m/s}\]</p>
+<p><strong>Resultado:</strong> a) Re = 834,8: régimen laminar; b) hasta 6,6125 m/s.</p>
 </div>
 <p>En este vídeo puedes ampliar información sobre el régimen laminar y, sobre todo, el <strong>régimen turbulento</strong>:</p>
 <p style="text-align: center;"><iframe title="Vídeo: Régimen laminar y régimen turbulento" width="560" height="314" src="https://www.youtube.com/embed/3bkh3HkKL8w" allowfullscreen="allowfullscreen" referrerpolicy="strict-origin-when-cross-origin"></iframe></p>
@@ -277,7 +277,7 @@
 <p class="formula-bloque">\[P_{util}=\text{4 712,4}\ \text{W}\]</p>
 <p class="formula-bloque">\[P_{abs}=\frac{P_{util}}{\eta}=\frac{\text{4 712,4}\ \text{W}}{\text{0,70}}=\text{6 732,0}\ \text{W}\]</p>
 <p>(Las unidades cuadran: 1 Pa · 1 m<sup>3</sup>/s = 1 N·m/s = 1 W.)</p>
-<p><strong>Resultado:</strong> Q = 47,12 dm<sup>3</sup>/min; la bomba absorbe 6 732 W, unos 6,73 kW, de los que 4,71 kW llegan al aceite.</p>
+<p><strong>Resultado:</strong> Q = 47,12 dm<sup>3</sup>/min; la bomba absorbe 6 732 W, unos 6,732 kW, de los que 4,712 kW llegan al aceite.</p>
 </div>
 </div>
 </div>
@@ -353,18 +353,18 @@
 <p><strong>a)</strong> El aire sigue encerrado en el depósito, así que su volumen no cambia: es una transformación a volumen constante y se aplica la ley de Gay-Lussac.</p>
 <p class="formula-bloque">\[\frac{p_{1}}{T_{1}}=\frac{p_{2}}{T_{2}}\;\Rightarrow\;p_{2}=p_{1}·\frac{T_{2}}{T_{1}}\]</p>
 <p class="formula-bloque">\[p_{2}=6\ \text{bar}·\frac{\text{313,15}\ \text{K}}{\text{288,15}\ \text{K}}\]</p>
-<p class="formula-bloque">\[p_{2}=\text{6,52}\ \text{bar}\]</p>
+<p class="formula-bloque">\[p_{2}=\text{6,521}\ \text{bar}\]</p>
 <p>La ley da la presión absoluta. El manómetro marca la relativa, así que le restamos la atmosférica:</p>
 <p class="formula-bloque">\[p_{man,2}=p_{2}-p_{atm}\]</p>
-<p class="formula-bloque">\[p_{man,2}=\text{6,52}\ \text{bar}-1\ \text{bar}=\text{5,52}\ \text{bar}\]</p>
-<p><strong>Resultado:</strong> el manómetro marca 5,52 bar.</p>
-<p>Si hubieras metido en la ley la lectura del manómetro y los grados Celsius, te saldría 5 · 40/15 = 13,3 bar: el manómetro pasaría de 5 a más de 13 bar por calentar el aire 25 grados, y eso no ocurre. <strong>En las leyes de los gases, presión absoluta y temperatura en kelvin, siempre.</strong></p>
+<p class="formula-bloque">\[p_{man,2}=\text{6,521}\ \text{bar}-1\ \text{bar}=\text{5,521}\ \text{bar}\]</p>
+<p><strong>Resultado:</strong> el manómetro marca 5,521 bar.</p>
+<p>Si hubieras metido en la ley la lectura del manómetro y los grados Celsius, te saldría 5 · 40/15 = 13,33 bar: el manómetro pasaría de 5 a más de 13 bar por calentar el aire 25 grados, y eso no ocurre. <strong>En las leyes de los gases, presión absoluta y temperatura en kelvin, siempre.</strong></p>
 <p><strong>b)</strong> Ahora cambian a la vez la presión y la temperatura, así que usamos la ecuación general. Partimos del estado inicial del depósito, porque es el mismo aire y sus datos son exactos. «A la presión atmosférica» significa presión manométrica 0, es decir, \(p_{3}=1\ \text{bar}\) absoluto; y \(T_{3}=20+\text{273,15}=\text{293,15}\ \text{K}\).</p>
 <p class="formula-bloque">\[\frac{p_{1}·V_{1}}{T_{1}}=\frac{p_{3}·V_{3}}{T_{3}}\]</p>
 <p class="formula-bloque">\[V_{3}=V_{1}·\frac{p_{1}}{p_{3}}·\frac{T_{3}}{T_{1}}\]</p>
 <p class="formula-bloque">\[V_{3}=100\ \text{L}·\frac{6\ \text{bar}}{1\ \text{bar}}·\frac{\text{293,15}\ \text{K}}{\text{288,15}\ \text{K}}\]</p>
 <p class="formula-bloque">\[V_{3}=\text{610,41}\ \text{L}\]</p>
-<p><strong>Resultado:</strong> ese aire ocuparía 610,41 L, unos 0,61 m<sup>3</sup>. Puedes comprobarlo partiendo del estado a 40 °C con \(p_{2}\) con más decimales (6,5206 bar): sale lo mismo.</p>
+<p><strong>Resultado:</strong> ese aire ocuparía 610,41 L, unos 0,6104 m<sup>3</sup>. Puedes comprobarlo partiendo del estado a 40 °C con \(p_{2}\) con más decimales (6,5206 bar): sale lo mismo.</p>
 </div>
 <p>Para practicar las leyes de los gases tienes los problemas 25 a 28 de la <a href="../content/resources/coleccion_cilindros_neumaticos.pdf" target="_blank" rel="noopener noreferrer" download="coleccion_cilindros_neumaticos.pdf">colección de problemas de cilindros neumáticos (PDF)</a>, en su apartado «Leyes de los gases y presión absoluta».</p>
 </div>
@@ -429,12 +429,12 @@
 <p class="formula-bloque">\[F_{2}=125\ \text{N}·36=\text{4 500}\ \text{N}\]</p>
 <p>Aquí los diámetros pueden ir en centímetros, porque en el cociente las unidades se simplifican. Para la presión, en cambio, hace falta la sección en m<sup>2</sup>:</p>
 <p class="formula-bloque">\[S_{1}=\frac{\pi·\text{0,02}^{2}\ \text{m}^{2}}{4}=\text{3,142}\cdot 10^{-4}\ \text{m}^{2}\]</p>
-<p class="formula-bloque">\[p=\frac{F_{1}}{S_{1}}=\frac{125\ \text{N}}{\text{3,142}\cdot 10^{-4}\ \text{m}^{2}}=\text{3,98}\cdot 10^{5}\ \text{Pa}\]</p>
-<p>Es decir, unos 3,98 bar. Es presión manométrica: la que el émbolo añade al aceite por encima de la atmosférica, que también actúa por fuera de los dos émbolos y se compensa.</p>
+<p class="formula-bloque">\[p=\frac{F_{1}}{S_{1}}=\frac{125\ \text{N}}{\text{3,1416}\cdot 10^{-4}\ \text{m}^{2}}=\text{3,979}\cdot 10^{5}\ \text{Pa}\]</p>
+<p>Es decir, unos 3,979 bar. Es presión manométrica: la que el émbolo añade al aceite por encima de la atmosférica, que también actúa por fuera de los dos émbolos y se compensa.</p>
 <p><strong>b)</strong> El volumen de aceite que sale del cilindro pequeño es el que entra en el grande:</p>
 <p class="formula-bloque">\[l_{1}·S_{1}=l_{2}·S_{2}\;\Rightarrow\;l_{1}=l_{2}·\frac{S_{2}}{S_{1}}=l_{2}·\left(\frac{D_{2}}{D_{1}}\right)^{2}\]</p>
 <p class="formula-bloque">\[l_{1}=3\ \text{cm}·36=108\ \text{cm}=\text{1,08}\ \text{m}\]</p>
-<p><strong>Resultado:</strong> F<sub>2</sub> = 4 500 N, con el aceite a unos 3,98·10<sup>5</sup> Pa de presión manométrica; el émbolo pequeño tiene que recorrer 1,08 m (en una prensa real, repartidos en varios bombeos).</p>
+<p><strong>Resultado:</strong> F<sub>2</sub> = 4 500 N, con el aceite a unos 3,979·10<sup>5</sup> Pa de presión manométrica; el émbolo pequeño tiene que recorrer 1,08 m (en una prensa real, repartidos en varios bombeos).</p>
 <p>Fíjate en que el trabajo es el mismo en los dos émbolos: 125 N · 1,08 m = 135 J y 4 500 N · 0,03 m = 135 J. La prensa multiplica la fuerza, pero no la energía: lo que se gana en fuerza se pierde en recorrido.</p>
 </div>
 <h3>Otras aplicaciones del principio de Pascal</h3>
@@ -477,7 +477,7 @@
 <p><strong>b)</strong> Ahora la superficie del agua está a 0,5 bar = 50 000 Pa por encima de la atmosférica. Trabajando todo en presión manométrica, con p<sub>a,man</sub> la presión manométrica en la superficie:</p>
 <p class="formula-bloque">\[p_{man}=p_{a,man}+\rho·g·h\]</p>
 <p class="formula-bloque">\[p_{man}=\text{50 000}\ \text{Pa}+\text{58 860}\ \text{Pa}=\text{108 860}\ \text{Pa}\]</p>
-<p><strong>Resultado:</strong> a) el manómetro marca 58 860 Pa (unos 0,59 bar) y la presión absoluta es de 160 160 Pa; b) el manómetro marca 108 860 Pa (unos 1,09 bar).</p>
+<p><strong>Resultado:</strong> a) el manómetro marca 58 860 Pa (0,5886 bar) y la presión absoluta es de 160 160 Pa; b) el manómetro marca 108 860 Pa (1,0886 bar).</p>
 </div>
 <h2>Teorema de Bernoulli</h2>
 <p>El teorema de Bernoulli consiste en aplicar el principio de conservación de la energía al flujo de un fluido a través de un conducto.</p>
@@ -510,7 +510,7 @@
 <p class="formula-bloque">\[p_{2}=p_{1}+\frac{1}{2}·\rho·(v_{1}^{2}-v_{2}^{2})-\rho·g·(h_{2}-h_{1})\]</p>
 <p class="formula-bloque">\[p_{2}=\text{144 800}\ \text{Pa}-1\,000\ \tfrac{\text{kg}}{\text{m}^{3}}·\text{9,81}\ \tfrac{\text{m}}{\text{s}^{2}}·3\ \text{m}\]</p>
 <p class="formula-bloque">\[p_{2}=\text{144 800}\ \text{Pa}-\text{29 430}\ \text{Pa}=\text{115 370}\ \text{Pa}\]</p>
-<p><strong>Resultado:</strong> a) 144 800 Pa (144,8 kPa); b) 115 370 Pa (115,4 kPa). Subir el agua 3 m le cuesta otros 29 430 Pa de presión.</p>
+<p><strong>Resultado:</strong> a) 144 800 Pa (144,8 kPa); b) 115 370 Pa (115,37 kPa). Subir el agua 3 m le cuesta otros 29 430 Pa de presión.</p>
 </div>
 <h3>Salida de un líquido por un orificio: teorema de Torricelli</h3>
 <p>Un caso particular muy útil del teorema de Bernoulli es el de un depósito abierto que se vacía por un orificio situado una altura h por debajo de la superficie libre. Tomamos el punto 1 en la superficie y el punto 2 en el orificio:</p>
@@ -525,11 +525,11 @@
 <p>Un depósito abierto tiene un grifo de 2 cm de diámetro situado 3,2 m por debajo de la superficie del agua. Con el grifo abierto del todo, ¿a qué velocidad sale el agua y qué caudal da?</p>
 <p><strong><em>Solución</em></strong></p>
 <p class="formula-bloque">\[v=\sqrt{2·g·h}=\sqrt{2·\text{9,81}\ \text{m/s}^{2}·\text{3,2}\ \text{m}}\]</p>
-<p class="formula-bloque">\[v=\sqrt{\text{62,78}}\ \text{m/s}=\text{7,92}\ \text{m/s}\]</p>
+<p class="formula-bloque">\[v=\sqrt{\text{62,784}}\ \text{m/s}=\text{7,924}\ \text{m/s}\]</p>
 <p class="formula-bloque">\[S=\frac{\pi·\text{0,02}^{2}\ \text{m}^{2}}{4}=\text{3,142}\cdot 10^{-4}\ \text{m}^{2}\]</p>
-<p class="formula-bloque">\[Q=S·v=\text{3,142}\cdot 10^{-4}\ \text{m}^{2}·\text{7,92}\ \text{m/s}\]</p>
-<p class="formula-bloque">\[Q=\text{2,49}\cdot 10^{-3}\ \text{m}^{3}/\text{s}\]</p>
-<p><strong>Resultado:</strong> el agua sale a 7,92 m/s y el grifo da unos 2,49 L/s (1 m<sup>3</sup> = 1 000 L). Es el caso ideal, sin rozamientos y mientras el nivel siga 3,2 m por encima del grifo; un grifo real da algo menos. En ese caso ideal, la velocidad no depende del líquido: es la misma que alcanzaría un objeto al caer libremente desde 3,2 m.</p>
+<p class="formula-bloque">\[Q=S·v=\text{3,1416}\cdot 10^{-4}\ \text{m}^{2}·\text{7,9236}\ \text{m/s}\]</p>
+<p class="formula-bloque">\[Q=\text{2,489}\cdot 10^{-3}\ \text{m}^{3}/\text{s}\]</p>
+<p><strong>Resultado:</strong> el agua sale a 7,924 m/s y el grifo da unos 2,489 L/s (1 m<sup>3</sup> = 1 000 L). Es el caso ideal, sin rozamientos y mientras el nivel siga 3,2 m por encima del grifo; un grifo real da algo menos. En ese caso ideal, la velocidad no depende del líquido: es la misma que alcanzaría un objeto al caer libremente desde 3,2 m.</p>
 </div>
 <h2>Efecto Venturi</h2>
 <p>El efecto Venturi consiste en que un&nbsp;fluido en movimiento dentro de un conducto cerrado <strong>disminuye su&nbsp;presión&nbsp;cuando aumenta la&nbsp;velocidad&nbsp;</strong>al pasar por una zona de <strong>sección menor</strong>.</p>
@@ -555,12 +555,12 @@
 <p class="formula-bloque">\[\text{12 000}\ \text{Pa}=\frac{1}{2}·1\,000\ \tfrac{\text{kg}}{\text{m}^{3}}·\text{6,716}·v_{1}^{2}\]</p>
 <p class="formula-bloque">\[v_{1}^{2}=\frac{\text{12 000}}{\text{3 358}}\ \tfrac{\text{m}^{2}}{\text{s}^{2}}=\text{3,574}\ \tfrac{\text{m}^{2}}{\text{s}^{2}}\]</p>
 <p class="formula-bloque">\[v_{1}=\sqrt{\text{3,574}}\ \text{m/s}=\text{1,890}\ \text{m/s}\]</p>
-<p class="formula-bloque">\[v_{2}=\text{2,778}·\text{1,890}\ \text{m/s}=\text{5,25}\ \text{m/s}\]</p>
+<p class="formula-bloque">\[v_{2}=\text{2,7778}·\text{1,8904}\ \text{m/s}=\text{5,251}\ \text{m/s}\]</p>
 <p><strong>3. Caudal</strong>, con la parte ancha:</p>
 <p class="formula-bloque">\[S_{1}=\frac{\pi·\text{0,1}^{2}\ \text{m}^{2}}{4}=\text{7,854}\cdot 10^{-3}\ \text{m}^{2}\]</p>
-<p class="formula-bloque">\[Q=S_{1}·v_{1}=\text{7,854}\cdot 10^{-3}\ \text{m}^{2}·\text{1,890}\ \text{m/s}\]</p>
-<p class="formula-bloque">\[Q=\text{1,484}\cdot 10^{-2}\ \text{m}^{3}/\text{s}\]</p>
-<p><strong>Resultado:</strong> v<sub>1</sub> = 1,890 m/s en la parte ancha y v<sub>2</sub> = 5,25 m/s en la garganta; el caudal es de unos 14,8 L/s (1 m<sup>3</sup> = 1 000 L). Puedes comprobarlo con la garganta: S<sub>2</sub>·v<sub>2</sub> da el mismo caudal.</p>
+<p class="formula-bloque">\[Q=S_{1}·v_{1}=\text{7,854}\cdot 10^{-3}\ \text{m}^{2}·\text{1,8904}\ \text{m/s}\]</p>
+<p class="formula-bloque">\[Q=\text{1,485}\cdot 10^{-2}\ \text{m}^{3}/\text{s}\]</p>
+<p><strong>Resultado:</strong> v<sub>1</sub> = 1,890 m/s en la parte ancha y v<sub>2</sub> = 5,251 m/s en la garganta; el caudal es de unos 14,85 L/s (1 m<sup>3</sup> = 1 000 L). Puedes comprobarlo con la garganta: S<sub>2</sub>·v<sub>2</sub> da el mismo caudal.</p>
 </div>
 <h3>Ejemplos de aplicación del efecto Venturi</h3>
 <ul>
@@ -584,7 +584,7 @@
 <div class="box-content">
 <div id="idevice-msbkixks-n13w3x1k3" class="idevice_node text" data-idevice-path="../idevices/text/" data-idevice-type="text" data-idevice-component-type="json" data-idevice-json-data="{&quot;ideviceId&quot;:&quot;idevice-msbkixks-n13w3x1k3&quot;}">
 <p>Veintisiete problemas sobre los principios que gobiernan los circuitos hidráulicos, con sus resultados: principio de Pascal, ecuación de continuidad, teorema de Bernoulli, efecto Venturi, número de Reynolds y potencia hidráulica.</p>
-<p><strong>Antes de empezar.</strong> Los valores de g, de la densidad del agua y de la presión atmosférica están al principio de la colección; no cambies 9,81 m/s<sup>2</sup> por 10. Da cada resultado final con su unidad y con al menos tres cifras significativas, y escribe los pasos intermedios con una o dos cifras más, para no arrastrar el redondeo. Por ejemplo, si en el ejemplo resuelto de la bomba redondearas la sección a 3·10<sup>−4</sup> m<sup>2</sup>, el caudal saldría 45 dm<sup>3</sup>/min en lugar de 47,1. En el examen se aplica lo mismo.</p>
+<p><strong>Antes de empezar.</strong> Los valores de g, de la densidad del agua y de la presión atmosférica están al principio de la colección; no cambies 9,81 m/s<sup>2</sup> por 10. Da cada resultado final con su unidad y con cuatro cifras significativas como mínimo; se cuentan desde la primera que no es cero (3,142; 0,03472). Si la parte entera tiene dos o más cifras, pon dos decimales como máximo (45,68; 1 472,73). Si el resultado es exacto, no añadas ceros (0,5; 300). Redondea solo al final: en los pasos intermedios, sigue con el número completo de la calculadora. En los ejemplos resueltos se escriben menos cifras para que se lean bien, pero el cálculo se ha hecho con todas. Por ejemplo, si en el ejemplo resuelto de la bomba redondearas la sección a 3·10<sup>−4</sup> m<sup>2</sup>, el caudal saldría 45 dm<sup>3</sup>/min en lugar de 47,12. En el examen se aplica lo mismo.</p>
 <p><a href="../content/resources/coleccion_hidraulica.pdf" target="_blank" rel="noopener noreferrer" download="coleccion_hidraulica.pdf">Colección de problemas de hidráulica (PDF)</a></p>
 <p>Y para practicar con enunciados reales: <a href="../content/resources/problemas_pau_neumatica_hidraulica.pdf" target="_blank" rel="noopener noreferrer" download="problemas_pau_neumatica_hidraulica.pdf">Problemas de neumática e hidráulica de la PAU desde 2024, con sus resultados (PDF)</a></p>
 </div>
